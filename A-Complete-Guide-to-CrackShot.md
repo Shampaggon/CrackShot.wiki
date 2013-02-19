@@ -460,7 +460,7 @@ The sound played at the victim upon receiving a critical hit.
     Spawn_Entity_On_Hit:
         Enable: <true/false>
         Chance: <percentage>
-        EntityType_Baby_Explode_Amount: <entity-(true/false)-(true/false)-amount>
+        EntityType_Baby_Explode_Amount: <entity-(true/false)-(true/false)-amount>,(...)
         Make_Entities_Target_Victim: <true/false>
         Timed_Death: <ticks>
         Entity_Disable_Drops: <true/false>
@@ -474,6 +474,12 @@ If entities should be spawned should the projectile strike an enemy.
 The percentage chance that entities will be spawned upon impact with an enemy. Must be a value from 1-100, where 100 means a 100% chance of success.
 
 #### EntityType_Baby_Explode_Amount:
+Specify the entity type, whether or not it is a baby, whether or not it will explode upon death, and the amount. You can spawn more than one type of entity by separating them with a comma `,`.
+
+Note: Setting _baby_ to true on a Creeper will spawn a Powered Creeper, on a Zombie will spawn a Villager Zombie, and on a Skeleton will spawn a Wither Skeleton.
+
+Example: `EntityType_Baby_Explode_Amount: PIG-TRUE-TRUE-4` will spawn 4 baby pigs that explode upon death.
+
 #### Make_Entities_Target_Victim:
 If `true`, will make the spawned entities target the victim.
 
@@ -518,9 +524,9 @@ Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The we
     Explosions:
         Enable: <true/false>
         Explosion_No_Grief: <true/false>
-        Explosion_Radius:
+        Explosion_Radius: <amount>
         Explosion_Incendiary: <true/false>
-        Explosion_Delay:
+        Explosion_Delay: <amount>
         On_Impact_With_Anything: <true/false>
 
 #### Enable:
