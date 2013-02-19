@@ -129,7 +129,7 @@ The sound that is played when the weapon is fired.
         Bullet_Spread: <amount>
 
 #### Enable:
-If sneaking should be taken into account.
+Whether or not sneaking should be taken into account.
 
 #### No_Recoil:
 If set to `true`, the player will experience no recoil, that is, the player will not be pushed backwards (or forwards) by the recoil.
@@ -160,13 +160,13 @@ The delay between each shot in the burst.
         Sounds_Shoot_With_No_Ammo: <sound>-<volume>-<pitch>-<delay>,(...)
 
 #### Enable:
-If ammunition should be taken into account.
+Whether or not ammunition should be taken into account.
 
 #### Ammo_Item_ID:
 The ID of the type of item being used as ammunition.
 
 #### Take_Ammo_Per_Shot:
-If ammunition should be taken from the shooter's inventory after each shot.
+Whether or not ammunition should be taken from the shooter's inventory after each shot.
 
 Example: A weapon has `Ammo_Item_ID: 264` and `Take_Ammo_Per_Shot: true`. `264` is the ID for _Diamond_. On each shot, 1 _Diamond_ will be taken from the shooter's inventory. If the shooter has no diamonds, the weapon will not be able to be fired.
 
@@ -190,7 +190,7 @@ Example: A player trying to shoot a weapon while having no ammunition in his inv
         Sounds_Reloading: <sound>-<volume>-<pitch>-<delay>,(...)
 
 #### Enable:
-If reloading should be enabled for this weapon.
+Whether or not reloading should be enabled for this weapon.
 
 #### Reload_Amount:
 This value essentially determines the _magazine capacity_ of the weapon. In other words, how many bullets can this weapon hold and fire before a reload is required? And how many bullets will be restored to the weapon upon a reload?
@@ -252,10 +252,10 @@ The sound of the (...) closing.
         Sounds_Toggle_Zoom: <sound>-<volume>-<pitch>-<delay>,(...)
 
 #### Enable:
-If scopes or iron sights should be enabled on the weapon.
+Whether or not scopes or iron sights should be enabled on the weapon.
 
 #### Night_Vision:
-If the scope is a night-vision scope.
+Whether or not the scope is a night-vision scope.
 
 #### Zoom_Amount:
 The amount of zoom the scope offers. A value between 1-5 is recommended. Any value above 10 _may_ give the player a fairly accurate representation of what it might feel like to be under the influence.
@@ -313,7 +313,7 @@ The sound played when the shield runs out of durability and breaks.
         Sign_Gun_ID: <unique number>
 
 #### Enable:
-If a store for this weapon is able to be created and purchased from.
+Whether or not a store for this weapon is able to be created and purchased from.
 
 #### Price:
 Specify the item-type and amount required for a successful transaction.
@@ -381,7 +381,7 @@ This feature has not yet been added, but will aim to broadcast a different messa
         Sounds_Victim: <sound>,(...)
 
 #### Enable:
-If headshots should be taken into consideration. Applies only to _projectiles_.
+Whether or not headshots should be taken into consideration. Applies only to _projectiles_.
 
 #### Bonus_Damage:
 How much extra damage a headshot will deal.
@@ -408,7 +408,7 @@ The sound played at the victim upon receiving a headshot.
         Sounds_Victim: <sound>,(...)
 
 #### Enable:
-If backstabs should be taken into consideration. Ironically, this applies only to _projectiles_.
+Whether or not backstabs should be taken into consideration. Ironically, this applies only to _projectiles_.
 
 #### Bonus_Damage:
 How much extra damage shooting an entity in the back will deal.
@@ -436,7 +436,7 @@ The sound played at the victim upon receiving a backstab.
         Sounds_Victim: <sound>,(...)
 
 #### Enable:
-If backstabs should be taken into consideration. Ironically, this applies only to _projectiles_.
+Whether or not critical hits should be taken into consideration. Ironically, this applies only to _projectiles_.
 
 #### Bonus_Damage:
 How much extra damage shooting an entity in the back will deal.
@@ -468,7 +468,7 @@ The sound played at the victim upon receiving a critical hit.
         Message_Victim: <message>
 
 #### Enable:
-If entities should be spawned should the projectile strike an enemy.
+Whether or not entities should be spawned should the projectile strike an enemy.
 
 #### Chance:
 The percentage chance that entities will be spawned upon impact with an enemy. Must be a value from 1-100, where 100 means a 100% chance of success.
@@ -503,7 +503,7 @@ The message the victim will receive if entities were successfully spawned.
         Maximum_Damage: <amount>
 
 #### Enable:
-If the flight-time of the projectile should be taken into consideration upon calculating the total damage dealt to a victim.
+Whether or not the flight-time of the projectile should be taken into consideration upon calculating the total damage dealt to a victim.
 
 Uses: Projectiles can be made to deal much more damage the longer it stays in the air, discouraging players from attempting to shoot enemies point-blank. By setting `Bonus_Damage_Per_Tick:` to a negative value, and not providing a value for `Minimum_Damage`, the range of a weapon can be severely limited; _perfect_ for short-ranged shotguns.
 
@@ -558,7 +558,7 @@ By default, the projectile will only trigger an explosion when it strikes a livi
         On_Impact_With_Anything: <true/false>
 
 #### Enable:
-If lightning should strike at the projectile's position upon impact.
+Whether or not lightning should strike at the projectile's position upon impact.
 
 Note: This module is compatible with the `grenade` projectile-type! If this module is enabled, the grenade will use it upon detonation.
 
