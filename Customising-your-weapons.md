@@ -1,19 +1,19 @@
-## **Customizable sounds**
+## **░ Customizable sounds**
 
 
-## **Special variables**
+## **░ Special variables**
 
 
-## **Color codes**
+## **░ Color codes**
 All strings in the configuration support _color codes_. Be sure to make good use of it!
 
-## **Weapon title**
+## **░ Weapon title**
     My_Little_Friend:
 This will be the name used to spawn the item using `/shot get <weapon>`, and will be the same name that appears in the list called by `/shot list`. It must be _unique_, must _not_ contain any spaces, and must always be the very first node of _any_ weapon.
 
 Example: To spawn the weapon above, one would type `/shot get my_little_friend`.
 
-## **Item information**
+## **░ Item information**
     Item_Information:
         Item_Name: <name>
         Item_Type: <itemID>
@@ -47,7 +47,7 @@ The sound that is heard whenever a player either _spawns_ this item using `/shot
 ### Hidden_From_List:
 If true, the weapon will be hidden from the list that appears whenever `/shot list` is called.
 
-## **Shooting**
+## **░ Shooting**
     Shooting:
         Disable: <true/false>
         Right_Click_To_Shoot: <true/false>
@@ -95,7 +95,7 @@ There are four values that you can input: `snowball`, `egg`, `arrow` and `grenad
 Note: _Grenades_ will use the settings defined in the `Explosions:` module.
 
 ### Grenade_Type:
-A value is only necessary if `Projectile_Type:` is set to `grenade`, and will be represent the item-ID of the dropped item.
+A value is only necessary if `Projectile_Type:` is set to `grenade`, and will represent the item-ID of the dropped item.
 
 ### Remove_Arrows_On_Impact:
 If `Projectile_Type:` is set to `arrow`, arrows will be removed _immediately_ upon impact. After all, nobody likes swimming in arrows, especially if a machine-gun has been customized to fire them.
@@ -115,7 +115,154 @@ Remember, this is not _accuracy_, this is _spread_. The closer this value is to 
 ### Reset_Fall_Distance:
 Sometimes a firearm's recoil is so great that you can break falls with it. That's what this node is for. If set to `true`, each time this weapon is fired, the shooter's fall-damage will be cleared.
 
-Clarification: Yes. You can now jump off a cliff, fire your gun at the feet _just_ before you hit the ground, and survive the fall!
+Clarification: Yes. You can now jump off a cliff, fire your gun at the feet _just_ before you hit the ground, and survive the fall.
 
 ### Sounds_Shoot:
 The sound that is played when the weapon is fired.
+
+## **░ Sneak**
+    Sneak:
+        Enable: <true/false>
+        No_Recoil: <true/false>
+        Bullet_Spread: <amount>
+
+### Enable:
+If sneaking should be taken into account.
+
+### No_Recoil:
+If set to `true`, the player will experience no recoil, that is, the player will not be pushed backwards (or forwards) by the recoil.
+
+### Bullet_Spread:
+The spread of the projectiles fired while sneaking.
+
+## **░ Burst fire**
+        Enable: <true/false>
+        Shots_Per_Burst: <amount>
+        Delay_Between_Shots_In_Burst: <ticks>
+
+### Enable:
+If enabled, allows multiple shots to be fired with a _single_ pull of the trigger.
+
+### Shots_Per_Burst:
+The amount of shots fired per burst.
+
+### Delay_Between_Shots_In_Burst:
+The delay between each shot in the burst.
+
+## **░ Ammunition**
+    Ammo:
+        Enable: <true/false>
+        Ammo_Item_ID: <itemID>
+        Take_Ammo_Per_Shot: <true/false>
+        Sounds_Out_Of_Ammo: <sound>-<volume>-<pitch>-<delay>
+        Sounds_Shoot_With_No_Ammo: <sound>-<volume>-<pitch>-<delay>
+
+### Enable:
+If ammunition should be taken into account.
+
+### Ammo_Item_ID:
+The ID of the type of item being used as ammunition.
+
+### Take_Ammo_Per_Shot:
+If ammunition should be taken from the shooter's inventory after each shot.
+
+Example: A weapon has `Ammo_Item_ID: 264` and `Take_Ammo_Per_Shot: true`. `264` is the ID for _Diamond_. On each shot, 1 _Diamond_ will be taken from the shooter's inventory. If the shooter has no diamonds, the weapon will not be able to be fired.
+
+### Sounds_Out_Of_Ammo:
+The sound that is played as soon as the final piece of ammunition is fired.
+
+Example: A weapon has 1 bullet left. Firing this weapon will play the sound specified in `Sounds_Out_Of_Ammo:`, as the shooter has run out of ammunition.
+
+### Sounds_Shoot_With_No_Ammo:
+The sound that is played when a player attempts to shoot a weapon while having no ammunition.
+
+Example: A player trying to shoot a weapon while having no ammunition in his inventory will hear this sound.
+
+## **░ Reloading**
+    Reload:
+        Enable: <true/false>
+        Reload_Amount: <amount>
+        Reload_Bullets_Individually: <true/false>
+        Take_Ammo_On_Reload: <true/false>
+        Reload_Duration: <ticks>
+        Sounds_Reloading: <sound>-<volume>-<pitch>-<delay>
+
+### Enable:
+If reloading should be enabled for this weapon.
+
+### Reload_Amount:
+This value essentially determines the _magazine capacity_ of the weapon. In other words, how many bullets can this weapon hold and fire before a reload is required? And how many bullets will be restored to the weapon upon a reload?
+
+Example: Consider the AK-47 from Call of Duty 4. It has a magazine size of 30 bullets. If one were to replicate that weapon, the value of `Reload_Amount:` would be `30`.
+
+### Reload_Bullets_Individually:
+If set to `true`, will reload bullets one by one. This would generally be used for reloading shotguns, bolt-action rifles, revolvers etc.
+
+### Take_Ammo_On_Reload:
+Similar to the `Take_Ammo_Per_Shot` node of the `Ammo` module. Setting this to `true` will take ammunition from the shooter's inventory upon reload.
+
+Note: This node depends on the information provided in the `Ammo` module.
+
+### Reload_Duration:
+The amount of time in ticks it will take to completely reload the weapon.
+
+### Sounds_Reloading:
+The sounds that are played when a player is reloading.
+
+## **░ Firearm actions (gun mechanics)**
+    Firearm_Action:
+        Type: <slide/bolt/lever/pump/break/revolver>
+        Open_Duration: <ticks>
+        Close_Duration: <ticks>
+        Sound_Open: <sound>-<volume>-<pitch>-<delay>
+        Sound_Close: <sound>-<volume>-<pitch>-<delay>
+
+### Type:
+Input one out of the total six accepted values below. Specifying a firearm-action is not compulsory.
+
+`slide` - Introduces the _slide mechanism_. The weapon will have two states: unlocked `■` and locked `□`. If the weapon runs out of ammo, the slide `■` will lock back `□`. In order to shoot again, the weapon will not only need to be reloaded, but it will need to have the slide released as well, which will place it back into its original position `■`. Suitable for pistols and other semi-automatic/fully-automatic firearms.
+
+`bolt` or `lever` - Bolt-action or lever-action. Introduces three states to the weapon: bullet in firing chamber `■`, shell in firing chamber `□`, and empty firing chamber `_`. Every time a bullet is fired, the bolt/lever is opened and closed to re-chamber a new round. The weapon can only be reloaded when the bolt/lever is in the _open_ position `_`.
+
+`pump` - Pump-action. Exactly the same as `bolt` and `lever` except the weapon does not have to be opened `_` for a reload to occur. Suitable for shotguns.
+
+`break` or `revolver` - Upon reload, the weapon must be opened `□` and then closed `■` after the reload is complete. Suitable for, as you would have guessed, break-action shotguns, "noob-tubes" and revolvers.
+
+### Open_Duration:
+The duration of the (bolt/lever/pump/...) opening. Not needed for `slide`.
+
+### Close_Duration:
+The duration of the (bolt/lever/pump/slide/...) closing.
+
+### Sound_Open:
+The sound of the (...) opening.
+
+### Sound_Close:
+The sound of the (...) closing.
+
+## **░ Scope**
+    Scope:
+        Enable:
+        Night_Vision:
+        Zoom_Amount:
+        Zoom_Bullet_Spread:
+        Zoom_Before_Shooting:
+        Sounds_Toggle_Zoom:
+
+### Enable:
+If scopes or iron sights should be enabled on the weapon.
+
+### Night_Vision:
+If the scope is a night-vision scope.
+
+### Zoom_Amount:
+The amount of zoom the scope offers. A value between 1-5 is recommended. Any value above 10 _may_ give the player a fairly accurate representation of what it might feel like to be under the influence.
+
+### Zoom_Bullet_Spread:
+The amount of spread the fired projectile should have upon being fired.
+
+### Zoom_Before_Shooting:
+If `true`, the player can _only_ shoot if zoomed in.
+
+### Sounds_Toggle_Zoom:
+The sound that is played when the player zooms in.
