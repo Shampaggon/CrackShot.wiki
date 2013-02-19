@@ -455,3 +455,109 @@ The sound played at the shooter upon delivering a critical hit.
 
 #### Sounds_Victim:
 The sound played at the victim upon receiving a critical hit.
+
+## **░ Summon entities**
+    Spawn_Entity_On_Hit:
+        Enable: <true/false>
+        Chance: <percentage>
+        EntityType_Baby_Explode_Amount: <entity-(true/false)-(true/false)-amount>
+        Make_Entities_Target_Victim: <true/false>
+        Timed_Death: <ticks>
+        Entity_Disable_Drops: <true/false>
+        Message_Shooter: <message>
+        Message_Victim: <message>
+
+#### Enable:
+If entities should be spawned should the projectile strike an enemy.
+
+#### Chance:
+The percentage chance that entities will be spawned upon impact with an enemy. Must be a value from 1-100, where 100 means a 100% chance of success.
+
+#### EntityType_Baby_Explode_Amount:
+#### Make_Entities_Target_Victim:
+If `true`, will make the spawned entities target the victim.
+
+#### Timed_Death:
+The time in ticks that the spawned entities will live for before dying.
+
+#### Entity_Disable_Drops:
+If `true`, the spawned entities will not drop any items or experience orbs upon death.
+
+#### Message_Shooter:
+The message the shooter will receive upon successfully spawning entities at the victim's position.
+
+#### Message_Victim:
+The message the victim will receive if entities were successfully spawned.
+
+## **░ Flight time**
+    Damage_Based_On_Flight_Time:
+        Enable: <true/false>
+        Bonus_Damage_Per_Tick: <amount>
+        Minimum_Damage: <amount>
+        Maximum_Damage: <amount>
+
+#### Enable:
+If the flight-time of the projectile should be taken into consideration upon calculating the total damage dealt to a victim.
+
+Uses: Projectiles can be made to deal much more damage the longer it stays in the air, discouraging players from attempting to shoot enemies point-blank. By setting `Bonus_Damage_Per_Tick:` to a negative value, and not providing a value for `Minimum_Damage`, the range of a weapon can be severely limited; _perfect_ for short-ranged shotguns.
+
+#### Bonus_Damage_Per_Tick:
+The extra damage the projectile will deal upon striking a target after each tick. Can be set to a negative value to reduce damage the longer the projectile stays airborne.
+
+#### Minimum_Damage:
+The minimum bonus damage the projectile must exceed to deal any damage at all.
+
+Example: A weapon has `Minimum_Damage: 10` and `Bonus_Damage_Per_Tick: 2`. The weapon fires a projectile that travels for 4 ticks before striking an enemy. During this time, it had gathered a total damage of 8 units. Since 8 falls below the minimum damage of 10, no bonus damage is added to the total damage dealt.
+
+#### Maximum_Damage:
+The maximum bonus damage the projectile can gather.
+
+Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The weapon fires a projectile that travels for 4 ticks before striking an enemy. During this time, it had gathered a total damage of 8 units. Since 8 exceeds the maximum damage of 5, only 5 units of bonus damage is added to the total damage dealt.
+
+## **░ Explosions**
+    Explosions:
+        Enable: <true/false>
+        Explosion_No_Grief: <true/false>
+        Explosion_Radius:
+        Explosion_Incendiary: <true/false>
+        Explosion_Delay:
+        On_Impact_With_Anything: <true/false>
+
+#### Enable:
+If `true`, the projectile will cause an explosion. If the projectile-type is set to `grenade`, this module will be relied upon for the grenade's detonation.
+
+Note: These explosions are compatible with all region-protection plugins such as WorldGuard, Factions, and Towny. If a projectile lands in a region where explosions are disabled, it _will_ be cancelled.
+
+#### Explosion_No_Grief:
+If `true`, the explosion will _not_ destroy any blocks.
+
+#### Explosion_Radius:
+The radius of the explosion. For your own protection, the radius will be capped at 20.
+
+Note: The radius of a TNT block is 4. Recommended values are between 1 and 10.
+
+#### Explosion_Incendiary:
+If the explosion should set things ablaze.
+
+#### Explosion_Delay:
+The delay in ticks before the actual explosion occurs. For ordinary projectiles, this can be used for sticky grenades, which explode in a certain amount of time after hitting a victim. For `grenade` however, this delay determines when the grenade will explode after being thrown.
+
+#### On_Impact_With_Anything:
+By default, the projectile will only trigger an explosion when it strikes a living entity. If this node is set to `true`, the projectile will explode upon impact with _anything_, which includes blocks and entities.
+
+## **░ Lightning**
+    Lightning:
+        Enable: <true/false>
+        No_Damage: <true/false>
+        On_Impact_With_Anything: <true/false>
+
+#### Enable:
+If lightning should strike at the projectile's position upon impact.
+
+Note: This module is compatible with the `grenade` projectile-type!
+
+#### No_Damage:
+If the lightning should deal no damage.
+
+#### On_Impact_With_Anything:
+By default, the projectile will only trigger a lightning-strike when it collides with a living entity. If this node is set to `true`, the projectile will call a lightning-strike upon impact with _anything_, which includes blocks and entities.
