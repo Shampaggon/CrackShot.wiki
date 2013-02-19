@@ -369,4 +369,89 @@ The message the player will receive upon being rejected.
 The message that will be broadcasted to the entire server when a victim is killed by this weapon.
 
 #### Headshot:
-This feature has not yet been added.
+This feature has not yet been added, but will aim to broadcast a different message if the victim was killed by a headshot.
+
+## **░ Headshots**
+    Headshot:
+        Enable: <true/false>
+        Bonus_Damage: <amount>
+        Message_Shooter: <message>
+        Message_Victim: <message>
+        Sounds_Shooter: <sound>,(...)
+        Sounds_Victim: <sound>,(...)
+
+#### Enable:
+If headshots should be taken into consideration. Applies only to _projectiles_.
+
+#### Bonus_Damage:
+How much extra damage a headshot will deal.
+
+#### Message_Shooter:
+The message the shooter will receive upon delivering a headshot.
+
+#### Message_Victim:
+The message the victim will receive upon receiving a headshot.
+
+#### Sounds_Shooter:
+The sound played at the shooter upon delivering a headshot.
+
+#### Sounds_Victim:
+The sound played at the victim upon receiving a headshot.
+
+## **░ Backstabs**
+    Backstab:
+        Enable: <true/false>
+        Bonus_Damage: <amount>
+        Message_Shooter: <message>
+        Message_Victim: <message>
+        Sounds_Shooter: <sound>,(...)
+        Sounds_Victim: <sound>,(...)
+
+#### Enable:
+If backstabs should be taken into consideration. Ironically, this applies only to _projectiles_.
+
+#### Bonus_Damage:
+How much extra damage shooting an entity in the back will deal.
+
+#### Message_Shooter:
+The message the shooter will receive upon delivering a backstab.
+
+#### Message_Victim:
+The message the victim will receive upon receiving a backstab.
+
+#### Sounds_Shooter:
+The sound played at the shooter upon delivering a backstab.
+
+#### Sounds_Victim:
+The sound played at the victim upon receiving a backstab.
+
+## **░ Critical hits**
+    Critical_Hits:
+        Enable: <true/false>
+        Bonus_Damage: <amount>
+        Chance: <percentage>
+        Message_Shooter: <message>
+        Message_Victim: <message>
+        Sounds_Shooter: <sound>,(...)
+        Sounds_Victim: <sound>,(...)
+
+#### Enable:
+If backstabs should be taken into consideration. Ironically, this applies only to _projectiles_.
+
+#### Bonus_Damage:
+How much extra damage shooting an entity in the back will deal.
+
+#### Chance:
+The percentage chance that the shooter will score a critical hit. Must be a value from 1-100, where 100 means a 100% chance of success.
+
+#### Message_Shooter:
+The message the shooter will receive upon delivering a critical hit.
+
+#### Message_Victim:
+The message the victim will receive upon receiving a critical hit.
+
+#### Sounds_Shooter:
+The sound played at the shooter upon delivering a critical hit.
+
+#### Sounds_Victim:
+The sound played at the victim upon receiving a critical hit.
