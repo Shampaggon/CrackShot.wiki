@@ -560,7 +560,7 @@ By default, the projectile will only trigger an explosion when it strikes a livi
 #### Enable:
 If lightning should strike at the projectile's position upon impact.
 
-Note: This module is compatible with the `grenade` projectile-type!
+Note: This module is compatible with the `grenade` projectile-type! If this module is enabled, the grenade will use it upon detonation.
 
 #### No_Damage:
 If the lightning should deal no damage.
