@@ -60,6 +60,7 @@
             Reload_Bullets_Individually:
             Take_Ammo_On_Reload:
             Reload_Duration:
+            Sounds_Out_Of_Ammo:
             Sounds_Reloading:
         Firearm_Action:
             Type:
