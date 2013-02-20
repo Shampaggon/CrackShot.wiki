@@ -239,9 +239,7 @@ Whether or not ammunition should be taken from the shooter's inventory after eac
 Example: A weapon has `Ammo_Item_ID: 264` and `Take_Ammo_Per_Shot: true`. `264` is the ID for _Diamond_. On each shot, 1 _Diamond_ will be taken from the shooter's inventory. If the shooter has no diamonds, the weapon will not be able to be fired.
 
 #### Sounds_Out_Of_Ammo:
-The <A HREF="#sounds">sound(s)</A> played as soon as the final piece of ammunition is fired.
-
-Example: A weapon has 1 bullet left. Firing this weapon will play the sound specified in `Sounds_Out_Of_Ammo:`, as the shooter has run out of ammunition.
+The <A HREF="#sounds">sound(s)</A> played as soon as the final piece of ammunition is fired. In other words, as soon as the player's _inventory_ runs out of the specified ammunition, the sound(s) will be played.
 
 #### Sounds_Shoot_With_No_Ammo:
 The <A HREF="#sounds">sound(s)</A> played when a player attempts to shoot a weapon while having no ammunition.
@@ -255,6 +253,7 @@ Example: A player trying to shoot a weapon while having no ammunition in his inv
         Reload_Bullets_Individually: <true/false>
         Take_Ammo_On_Reload: <true/false>
         Reload_Duration: <ticks>
+        Sounds_Out_Of_Ammo: <sound>,(...)
         Sounds_Reloading: <sound>,(...)
 
 #### Enable:
@@ -275,6 +274,11 @@ Note: This node depends on the information provided in the `Ammo` module.
 
 #### Reload_Duration:
 The amount of time in ticks it will take to completely reload the weapon.
+
+#### Sounds_Out_Of_Ammo:
+The <A HREF="#sounds">sound(s)</A> played as soon as the ammo-reading on the weapon hits 0. 
+
+Note: _Not_ to be confused with `Sounds_Out_Of_Ammo:` of the `Ammo:` module, which refers to the sound that is played when the player's _inventory_ runs out of physical ammunition.
 
 #### Sounds_Reloading:
 The <A HREF="#sounds">sound(s)</A> played when the weapon is being reloaded.
