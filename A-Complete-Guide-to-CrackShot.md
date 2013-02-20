@@ -1,21 +1,54 @@
+## **░ Table of contents**
 <A HREF="#firearm">Firearm actions</A>
 
-## **░ Customizable sounds**
+* <A HREF="#getting">Getting started</A>
+* <A HREF="#sounds">Customizable sounds</A>
+* <A HREF="#variables">Special variables</A>
+* <A HREF="#stacks">Stackable values</A>
 
+* <A HREF="#title">Weapon title</A>
+* <A HREF="#item_info">Item information</A>
+* <A HREF="#firearm">Firearm actions</A>
+* <A HREF="#firearm">Firearm actions</A>
+* <A HREF="#firearm">Firearm actions</A>
+* <A HREF="#firearm">Firearm actions</A>
+* <A HREF="#firearm">Firearm actions</A>
+* <A HREF="#firearm">Firearm actions</A>
+* <A HREF="#firearm">Firearm actions</A>
 
-## **░ Special variables**
+## **░ Getting started** <A NAME="getting">
+This page should only be used as a reference! Attempting to read through everything from top to bottom will be like reading a dictionary. I'd advise playing around with the weapons that are provided by default, as well as having a look at the _complete list of modules_ and using the _table of contents_ to navigate to the module you have interest in using.
 
+## **░ Customizable sounds** <A NAME="sounds">
+_All sounds_ follow this format `SOUND-VOLUME-PITCH-DELAY`, where `SOUND` is the type of sound, `VOLUME` is a value from 0-2 that determines how loud the sound is, `PITCH` is a value from 0-2 that determines the pitch of the sound, and `DELAY` is the delay in ticks before the sound is played. By default, sounds have a `PITCH` of 1.
 
-## **░ Color codes**
-All strings in the configuration support _color codes_. Be sure to make good use of it!
+## **░ Special variables** <A NAME="variables">
+_All strings_, with the exception of custom death messages, can use four special variables which are automatically converted to their corresponding values upon use.
 
-## **░ Weapon title**
+    <shooter> - Will be converted to the shooter's name.
+    <victim> - Will be converted to the victim's name.
+    <damage> - Will be converted to the total damage dealt.
+    <flight> - Will be converted to the total flight time of the projectile.
+
+Example: A weapon has `Message_Shooter: You shot <victim> for <damage> damage! Your name is <shooter>!` in the `Hit_Events:` module. A player named _MrDerp_ shoots another player named _Bieber_ for 20 damage. The message _MrDerp_ receives will be: "You shot Bieber for 20 damage! Your name is MrDerp!".
+
+## **░ Color codes** <A NAME="colors">
+_All strings_ in the configuration support _color codes_ `§<?>`. Be sure to make good use of it!
+
+## **░ Stackable values** <A NAME="stacks">
+In the examples below, you may come across `(...)` in things like `Sounds_Acquired: <sound>-<volume>-<pitch>-<delay>,(...)`, `Firework_Shoot: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)` and `Make_Victim_Run_Commmand: <command>|(...)`.
+
+While at first glance it may appear a little bizarre, `(...)` simply means that the values are _stackable_. That is, _multiple values_ are supported.
+
+Example: `Sounds_Acquired: <sound1>,<sound2>,<sound3>`, `Firework_Shoot: <firework1>,<firework2>`, and `Make_Victim_Run_Commmand: <command1>|<command2>|<command3>` are all acceptable. Just pay extra care to the _separator_ that is required for these values; it will usually be either `,` or `|` unless otherwise specified.
+
+## **░ Weapon title** <A NAME="title">
     My_Little_Friend:
 This will be the name used to spawn the item using `/shot get <weapon>`, will be the name used for permissions `crackshot.<action>.<weapon>`, and will be the same name that appears in the list called by `/shot list`. It must be _unique_, must _not_ contain any spaces, and must always be the very first node of _any_ weapon.
 
 Example: To spawn the weapon above, one would type `/shot get my_little_friend`. Similarly, the permission node to use the weapon would be `crackshot.use.my_little_friend`.
 
-## **░ Item information**
+## **░ Item information** <A NAME="item_info">
     Item_Information:
         Item_Name: <name>
         Item_Type: <itemID>
@@ -336,7 +369,7 @@ Simply place a sign. In the first line, type `[CA]<number>`, where `<number>` is
 If `true`, allows the weapon to be crafted using the custom recipe provided by the user. Remember, players will still need permission `crackshot.craft.<weapon>` to craft the weapon.
 
 #### Shaped:
-Do the items need to be placed in certain slots for this to work? Or can they be placed anywhere?
+Do the items need to be placed in certain slots for this to work (shaped)? Or can they be placed anywhere (not shaped)? For the latter, you would have `Shaped: false`.
 
 #### Ingredients:
 The ingredients, with each slot (from 1-9) containing a certain amount of an item.
@@ -366,7 +399,7 @@ The message the player will receive upon being rejected.
         H̶e̶a̶d̶s̶h̶o̶t̶:̶
 
 #### Normal:
-The message that will be broadcasted to the entire server when a victim is killed by this weapon.
+The message that will be broadcasted to the entire server when a victim is killed by this weapon. These messages _do not_ support the variables `<flight>` and `<damage>`.
 
 #### Headshot:
 This feature has not yet been added, but will aim to broadcast a different message if the victim was killed by a headshot.
@@ -645,7 +678,7 @@ The particle effect(s) spawned at the victim when a backstab is delivered.
 #### Formatting firework effects:
 Specify the _firework type_, which will either be `BALL`, `BALL_LARGE`, `BURST`, `CREEPER` or `STAR`. State whether _trail_ and _flicker_ are enabled using `true` or `false`. Finally, provide a value from 0-255 for R, G and B. These values will determine the color of the firework effect.
 
-Example: `Firework_Headshot: CREEPER-true-true-255-128-64` would create an orange, creeper-type firework that has a trail and flickers.
+Example: `Firework_Headshot: CREEPER-TRUE-TRUE-255-128-64` would create an orange, creeper-type firework that has a trail and flickers.
 
 #### Enable:
 Whether or not fireworks are enabled.
@@ -748,4 +781,4 @@ Example: `Make_Victim_Speak: Ow. <shooter> just shot me!` will make the victim s
 #### Run_Console_Command:
 Runs a console command. Works in the same way as `Make_Victim_Run_Commmand:`, except this time the commands are run by the console.
 
-Example: A weapon with `Run_Console_Command: ban <victim> You've been slapped with the Ban Hammer!` will ban the victim.
+Example: A weapon with `Run_Console_Command: ban <victim> You've been slapped with the Ban Hammer!` will ban anyone that gets shot.
