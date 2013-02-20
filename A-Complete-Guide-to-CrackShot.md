@@ -1,6 +1,6 @@
 ## **░ Table of contents**
-<A HREF="#firearm">Firearm actions</A>
 
+### Getting started
 * <A HREF="#getting">Getting started</A>
 * <A HREF="#delay">Delays for dummies</A>
 * <A HREF="#damage">Damage for dummies</A>
@@ -9,6 +9,7 @@
 * <A HREF="#colors">Color codes</A>
 * <A HREF="#stacks">Stackable values</A>
 
+### Modules
 * <A HREF="#title">Weapon title</A>
 * <A HREF="#item_info">Item information</A>
 * <A HREF="#shooting">Shooting</A>
