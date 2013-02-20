@@ -50,7 +50,7 @@ This page should only be used as a reference! Attempting to read through all the
 #### **Modules and nodes** <A NAME="colors">
 To keep your configuration looking clean, if you are not using a particular module or node, don't leave it sitting there. Remove it, and it won't be taken into account!
 
-Be aware that all nodes that require a _number_ for a value will default to 0. Thus, a value should always be provided for `Bullet_Spread:` and `Zoom_Bullet_Spread:`, unless a bullet spread of 0 is what you are looking for.
+Be aware that all _Bullet_Spread_ nodes will default to 0 if no value is provided. Thus, a value should always be provided for `Bullet_Spread:` and `Zoom_Bullet_Spread:`, unless a bullet spread of 0 is what you are looking for.
 
 #### **Delays for dummies** <A NAME="delay">
 _All delays_ in the configuration are in _ticks_. 20 ticks equate to 1 second.
