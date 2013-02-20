@@ -2,11 +2,14 @@
 <A HREF="#firearm">Firearm actions</A>
 
 * <A HREF="#getting">Getting started</A>
+* <A HREF="#delay">Delays for dummies</A>
+* <A HREF="#damage">Damage for dummies</A>
 * <A HREF="#sounds">Customizable sounds</A>
 * <A HREF="#variables">Special variables</A>
+* <A HREF="#colors">Color codes</A>
 * <A HREF="#stacks">Stackable values</A>
-
 * <A HREF="#title">Weapon title</A>
+
 * <A HREF="#item_info">Item information</A>
 * <A HREF="#firearm">Firearm actions</A>
 * <A HREF="#firearm">Firearm actions</A>
@@ -19,10 +22,21 @@
 ## **░ Getting started** <A NAME="getting">
 This page should only be used as a reference! Attempting to read through everything from top to bottom will be like reading a dictionary. I'd advise playing around with the weapons that are provided by default, as well as having a look at the _complete list of modules_ and using the _table of contents_ to navigate to the module you have interest in using.
 
-## **░ Customizable sounds** <A NAME="sounds">
+#### **Modules and nodes** <A NAME="colors">
+Don't need it? Remove it. No decimals. All nodes that require a number for a value will default to 0.
+
+#### **Delays for dummies** <A NAME="delay">
+_All delays_ in the configuration are in _ticks_. 20 ticks equate to 1 second.
+
+Quiz: How many seconds would 120 ticks equate to? If you answered with anything other than 6 seconds, there might be a problem...
+
+#### **Damage for dummies** <A NAME="damage">
+Whenever a node asks about _damage_, you must remember that 2 units of damage equates to _one heart_. If your mathematics is sub-par, that means healthy players can take 20 units of damage before raging about losing all their equipment.
+
+#### **Customizable sounds** <A NAME="sounds">
 _All sounds_ follow this format `SOUND-VOLUME-PITCH-DELAY`, where `SOUND` is the type of sound, `VOLUME` is a value from 0-2 that determines how loud the sound is, `PITCH` is a value from 0-2 that determines the pitch of the sound, and `DELAY` is the delay in ticks before the sound is played. By default, sounds have a `PITCH` of 1.
 
-## **░ Special variables** <A NAME="variables">
+#### **Special variables** <A NAME="variables">
 _All strings_, with the exception of custom death messages, can use four special variables which are automatically converted to their corresponding values upon use.
 
     <shooter> - Will be converted to the shooter's name.
@@ -32,11 +46,11 @@ _All strings_, with the exception of custom death messages, can use four special
 
 Example: A weapon has `Message_Shooter: You shot <victim> for <damage> damage! Your name is <shooter>!` in the `Hit_Events:` module. A player named _MrDerp_ shoots another player named _Bieber_ for 20 damage. The message _MrDerp_ receives will be: "You shot Bieber for 20 damage! Your name is MrDerp!".
 
-## **░ Color codes** <A NAME="colors">
+#### **Color codes** <A NAME="colors">
 _All strings_ in the configuration support _color codes_ `§<?>`. Be sure to make good use of it!
 
-## **░ Stackable values** <A NAME="stacks">
-In the examples below, you may come across `(...)` in things like `Sounds_Acquired: <sound>-<volume>-<pitch>-<delay>,(...)`, `Firework_Shoot: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)` and `Make_Victim_Run_Commmand: <command>|(...)`.
+#### **Stackable values** <A NAME="stacks">
+In the examples below, you may come across `(...)` in things like `Sounds_Acquired: <sound>,(...)`, `Firework_Shoot: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)` and `Make_Victim_Run_Commmand: <command>|(...)`.
 
 While at first glance it may appear a little bizarre, `(...)` simply means that the values are _stackable_. That is, _multiple values_ are supported.
 
@@ -54,7 +68,7 @@ Example: To spawn the weapon above, one would type `/shot get my_little_friend`.
         Item_Type: <itemID>
         Item_Lore: <line1>|<line2>|<line3>|<line4> ... |<line9001>
         Enchantment_To_Check: <enchantment>-<level>
-        Sounds_Acquired: <sound>-<volume>-<pitch>-<delay>,(...)
+        Sounds_Acquired: <sound>,(...)
         Hidden_From_List: <true/false>
 With the title specified, it's time to move onto the modules! Let's walk through each node in _Item_Information_.
 
@@ -100,7 +114,7 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
             Duration: <ticks>
         Bullet_Spread: <amount>
         Reset_Fall_Distance: <true/false>
-        Sounds_Shoot: <sound>-<volume>-<pitch>-<delay>,(...)
+        Sounds_Shoot: <sound>,(...)
 
 #### Disable:
 If true, shooting will be disabled entirely. Generally, you would only disable shooting if you decide to turn the weapon into a riot shield.
@@ -127,7 +141,7 @@ The number of projectiles that are launched per shot. For shotguns, this would g
 #### Projectile_Type:
 There are four values that you can input: `snowball`, `egg`, `arrow` and `grenade`. _Arrows_ will completely ignore most of the settings and deal damage based on its own velocity. _Eggs_ are not recommended unless you _really_, _really_ like baby-chickens. _Grenades_ will launch a grenade in the form of a dropped item, which will explode after a specified amount of time. In a nutshell, you should stick with using only `snowball` and `grenade`.
 
-Note: _Grenades_ will use the settings defined in the `Explosions:` and `Lightning:` modules.
+Note: When a grenade _explodes_, it will use the settings defined in the `Explosions:` and `Lightning:` modules to determine what it will do.
 
 #### Grenade_Type:
 A value is only necessary if `Projectile_Type:` is set to `grenade`, and will represent the item-ID of the dropped item.
@@ -139,7 +153,7 @@ If `Projectile_Type:` is set to `arrow`, arrows will be removed _immediately_ up
 The speed of the fired projectile(s). A value from 0-100 is recommended. Anything traveling at a speed above 100 would probably enter another dimension.
 
 #### Projectile_Damage:
-The amount of damage each bullet will deal. Remember, 2 units of damage equates to one heart. If your mathematics is sub-par, that means a healthy player can take 20 units of damage before dropping dead.
+The amount of damage each bullet will deal.
 
 #### Projectile_Incendiary:
 Incendiary projectiles will light victims on fire. Provide a duration that determines how long the victims should stay alight for, given that `Enable:` is set to `true`.
@@ -189,8 +203,8 @@ The delay between each shot in the burst.
         Enable: <true/false>
         Ammo_Item_ID: <itemID>
         Take_Ammo_Per_Shot: <true/false>
-        Sounds_Out_Of_Ammo: <sound>-<volume>-<pitch>-<delay>,(...)
-        Sounds_Shoot_With_No_Ammo: <sound>-<volume>-<pitch>-<delay>,(...)
+        Sounds_Out_Of_Ammo: <sound>,(...)
+        Sounds_Shoot_With_No_Ammo: <sound>,(...)
 
 #### Enable:
 Whether or not ammunition should be taken into account.
@@ -220,7 +234,7 @@ Example: A player trying to shoot a weapon while having no ammunition in his inv
         Reload_Bullets_Individually: <true/false>
         Take_Ammo_On_Reload: <true/false>
         Reload_Duration: <ticks>
-        Sounds_Reloading: <sound>-<volume>-<pitch>-<delay>,(...)
+        Sounds_Reloading: <sound>,(...)
 
 #### Enable:
 Whether or not reloading should be enabled for this weapon.
@@ -249,8 +263,8 @@ The sounds that are played when a player is reloading.
         Type: <slide/bolt/lever/pump/break/revolver>
         Open_Duration: <ticks>
         Close_Duration: <ticks>
-        Sound_Open: <sound>-<volume>-<pitch>-<delay>,(...)
-        Sound_Close: <sound>-<volume>-<pitch>-<delay>,(...)
+        Sound_Open: <sound>,(...)
+        Sound_Close: <sound>,(...)
 
 #### Type:
 Input one out of the total six accepted values below. Specifying a firearm-action is not compulsory.
@@ -282,7 +296,7 @@ The sound of the (...) closing.
         Zoom_Amount: <amount>
         Zoom_Bullet_Spread: <amount>
         Zoom_Before_Shooting: <true/false>
-        Sounds_Toggle_Zoom: <sound>-<volume>-<pitch>-<delay>,(...)
+        Sounds_Toggle_Zoom: <sound>,(...)
 
 #### Enable:
 Whether or not scopes or iron sights should be enabled on the weapon.
@@ -310,8 +324,8 @@ The sound that is played when the player zooms in.
         Durability_Based_On_Damage: <true/false>
         Durability_Loss_Per_Hit: <amount>
         Forcefield_Mode: <true/false>
-        Sounds_Blocked: <sound>-<volume>-<pitch>-<delay>,(...)
-        Sounds_Break: <sound>-<volume>-<pitch>-<delay>,(...)
+        Sounds_Blocked: <sound>,(...)
+        Sounds_Break: <sound>,(...)
 
 #### Enable:
 If `true`, allows riot shields to be used. Riot shields are swords that can completely block certain attacks when raised (by holding right-click). Thus, this module only works if the weapon is a _sword_.
@@ -469,10 +483,10 @@ The sound played at the victim upon receiving a backstab.
         Sounds_Victim: <sound>,(...)
 
 #### Enable:
-Whether or not critical hits should be taken into consideration. Ironically, this applies only to _projectiles_.
+Whether or not critical hits should be taken into consideration. Applies only to _projectiles_.
 
 #### Bonus_Damage:
-How much extra damage shooting an entity in the back will deal.
+How much extra damage a critical hit will deal.
 
 #### Chance:
 The percentage chance that the shooter will score a critical hit. Must be a value from 1-100, where 100 means a 100% chance of success.
@@ -493,7 +507,7 @@ The sound played at the victim upon receiving a critical hit.
     Spawn_Entity_On_Hit:
         Enable: <true/false>
         Chance: <percentage>
-        EntityType_Baby_Explode_Amount: <entity-(true/false)-(true/false)-amount>,(...)
+        EntityType_Baby_Explode_Amount: <entity-baby-explode-amount>,(...)
         Make_Entities_Target_Victim: <true/false>
         Timed_Death: <ticks>
         Entity_Disable_Drops: <true/false>
@@ -509,7 +523,7 @@ The percentage chance that entities will be spawned upon impact with an enemy. M
 #### EntityType_Baby_Explode_Amount:
 Specify the entity type, whether or not it is a baby, whether or not it will explode upon death, and the amount. You can spawn more than one type of entity by separating them with a comma `,`.
 
-Note: Setting _baby_ to true on a Creeper will spawn a Powered Creeper, on a Zombie will spawn a Villager Zombie, and on a Skeleton will spawn a Wither Skeleton.
+Note: Setting _baby_ to true on a Creeper will spawn a Powered Creeper, on a Zombie will spawn a Villager Zombie, and on a Skeleton will spawn a Wither Skeleton. An entity that explodes upon death will create an explosion with a radius of 2 (half that of TNT).
 
 Example: `EntityType_Baby_Explode_Amount: PIG-TRUE-TRUE-4` will spawn 4 baby pigs that explode upon death.
 
@@ -571,7 +585,7 @@ Note: These explosions are compatible with all region-protection plugins such as
 If `true`, the explosion will _not_ destroy any blocks.
 
 #### Explosion_Radius:
-The radius of the explosion. For your own protection, the radius will be capped at 20.
+The radius of the explosion. For your own protection, the radius is capped at 20.
 
 Note: The radius of a TNT block is 4. Recommended values are between 1 and 10.
 
@@ -579,10 +593,10 @@ Note: The radius of a TNT block is 4. Recommended values are between 1 and 10.
 If the explosion should set things ablaze.
 
 #### Explosion_Delay:
-The delay in ticks before the actual explosion occurs. For ordinary projectiles, this can be used for sticky grenades, which explode in a certain amount of time after hitting a victim. For `grenade` however, this delay determines when the grenade will explode after being thrown.
+The delay in ticks before the actual explosion occurs. For ordinary projectiles, this can be used for sticky grenades, which explode in a certain amount of time after hitting a victim. For `grenade` however, this delay determines _when_ the grenade will explode after being thrown.
 
 #### On_Impact_With_Anything:
-By default, the projectile will only trigger an explosion when it strikes a living entity. If this node is set to `true`, the projectile will explode upon impact with _anything_, which includes blocks and entities.
+By default, the projectile will only trigger an explosion when it strikes a living entity. If this node is set to `true`, the projectile will explode upon impact with _anything_, which includes blocks and entities. This node does not apply to _grenades_.
 
 ## **░ Lightning**
     Lightning:
@@ -601,7 +615,7 @@ If the lightning should deal no damage.
 #### On_Impact_With_Anything:
 By default, the projectile will only trigger a lightning-strike when it collides with a living entity. If this node is set to `true`, the projectile will call a lightning-strike upon impact with _anything_, which includes blocks and entities.
 
-Note: Setting this node to `true` is not recommended unless the use of the weapon is restricted to a controlled environment, as most region-protection plugins do not block lightning in certain regions. You may risk players killing others with lightning, even in safe-zones.
+Note: Setting this node to `true` is not recommended unless the use of the weapon is restricted to a controlled environment, as most region-protection plugins do not block lightning in certain regions. You may risk players killing each other with lightning, even in safe-zones.
 
 ## **░ Potion effects**
     Potion_Effects:
