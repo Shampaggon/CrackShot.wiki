@@ -1,4 +1,4 @@
-## **░ Table of contents**
+## **░ Table of contents** <A NAME="table_contents">
 
 ### Getting started
 * <A HREF="#getting">Getting started</A>
@@ -39,12 +39,12 @@
 * <A HREF="#extras">Extras</A>
 
 ## **░ Getting started** <A NAME="getting">
-This page should only be used as a reference! Attempting to read through everything from top to bottom will be like reading a dictionary. I'd advise playing around with the weapons that are provided by default, as well as having a look at the _complete list of modules_ and using the _table of contents_ to navigate to the module you have interest in using.
+This page should only be used as a reference! Attempting to read through everything from top to bottom will be like reading a dictionary. I'd advise playing around with the weapons that are provided by default, as well as having a look at the <a href="https://github.com/Shampaggon/CrackShot/wiki/Complete-List-of-Modules" target="_blank">_complete list of modules_</a> and using the <A HREF="#table_contents">_table of contents_</A> to navigate to the module you have interest in using.
 
 #### **Modules and nodes** <A NAME="colors">
 To keep your configuration looking clean, if you are not using a particular module or node, don't leave it sitting there. Remove it, and it won't be taken into account!
 
-Be aware that all nodes that require a number for a value will default to 0.
+Be aware that all nodes that require a _number_ for a value will default to 0. Thus, a value should always be provided for `Bullet_Spread:` and `Zoom_Bullet_Spread:`, unless a bullet spread of 0 is what you are looking for.
 
 #### **Delays for dummies** <A NAME="delay">
 _All delays_ in the configuration are in _ticks_. 20 ticks equate to 1 second.
@@ -57,7 +57,7 @@ Whenever a node asks about _damage_, you must remember that 2 units of damage eq
 #### **Customizable sounds** <A NAME="sounds">
 _All sounds_ follow this format `SOUND-VOLUME-PITCH-DELAY`, where `SOUND` is the type of sound, `VOLUME` is a value from 0-2 that determines how loud the sound is, `PITCH` is a value from 0-2 that determines the pitch of the sound, and `DELAY` is the delay in ticks before the sound is played. By default, sounds have a `PITCH` and `VOLUME` of 1.
 
-#### **Special variables** <A NAME="variables">
+#### **Strings | Special variables** <A NAME="variables">
 _All strings_, with the exception of custom death messages and region-check messages, can use four special variables which are automatically converted to their corresponding values upon use.
 
     <shooter> - Will be converted to the shooter's name.
@@ -67,7 +67,7 @@ _All strings_, with the exception of custom death messages and region-check mess
 
 Example: A weapon has `Message_Shooter: You shot <victim> for <damage> damage! Your name is <shooter>!` in the `Hit_Events:` module. A player named _MrDerp_ shoots another player named _Bieber_ for 20 damage. The message _MrDerp_ receives will be: "You shot Bieber for 20 damage! Your name is MrDerp!".
 
-#### **Color codes** <A NAME="colors">
+#### **Strings | Color codes** <A NAME="colors">
 _All strings_ in the configuration support _color codes_ `§<?>`. Be sure to make good use of it!
 
 #### **Stackable values** <A NAME="stacks">
@@ -736,7 +736,6 @@ The firework effect(s) spawned at the victim when a backstab is delivered.
 ## **░ Special abilities** <A NAME="abilities">
     Abilities:
         Bonus_Drops: <itemID>,(...)
-            A̶d̶d̶_̶D̶i̶r̶e̶c̶t̶l̶y̶_̶I̶n̶t̶o̶_̶I̶n̶v̶:̶
         Reset_Hit_Cooldown: <true/false>
         Knockback: <amount>
         No_Fall_Damage: <true/false>
