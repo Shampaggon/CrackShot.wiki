@@ -1,4 +1,4 @@
-    Weapon:
+    Weapon_Title:
         Item_Information:
             Item_Name:
             Item_Type:
