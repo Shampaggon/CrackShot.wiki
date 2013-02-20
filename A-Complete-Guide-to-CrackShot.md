@@ -726,3 +726,26 @@ The sound played at the victim's position upon being hit.
         Make_Victim_Run_Commmand: <command>|(...)
         Make_Victim_Speak: <message>
         Run_Console_Command: <command>|(...)
+
+#### One_Time_Use:
+Highly recommended for grenades and the like. If `true`, each time the weapon is used, one will be taken out of the player's hand.
+
+Example: _MrDerp_ is holding onto 6 _Frag Grenades_ that have `One_Time_Use:` set to `true`. He right-clicks and throws one of the grenades. He now has 5 _Frag Grenades_ left.
+
+#### Disable_Underwater:
+If `true`, and the player is submerged in water, the weapon will be disabled. However, if the player is _not_ in water, the weapon will be functional. Please note that this does not _break_ the weapon as soon as the player is underwater.
+
+#### Make_Victim_Run_Commmand:
+Makes the victim run a command upon getting hit. Do _not_ provide the slash `/`.
+
+Example: `Make_Victim_Run_Commmand: clear|me I'm getting out of here|quit` will make the victim execute `/clear`, `/me I'm getting out of here` and `/quit` upon being hit.
+
+#### Make_Victim_Speak:
+Makes the victim say something upon getting hit.
+
+Example: `Make_Victim_Speak: Ow. <shooter> just shot me!` will make the victim say "Ow. (shooter's name) just shot me!" upon being hit.
+
+#### Run_Console_Command:
+Runs a console command. Works in the same way as `Make_Victim_Run_Commmand:`, except this time the commands are run by the console.
+
+Example: A weapon with `Run_Console_Command: ban <victim> You've been slapped with the Ban Hammer!` will ban the victim.
