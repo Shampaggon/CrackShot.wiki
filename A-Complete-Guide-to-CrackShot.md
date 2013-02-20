@@ -8,8 +8,8 @@
 * <A HREF="#variables">Special variables</A>
 * <A HREF="#colors">Color codes</A>
 * <A HREF="#stacks">Stackable values</A>
-* <A HREF="#title">Weapon title</A>
 
+* <A HREF="#title">Weapon title</A>
 * <A HREF="#item_info">Item information</A>
 * <A HREF="#firearm">Firearm actions</A>
 * <A HREF="#firearm">Firearm actions</A>
@@ -23,7 +23,9 @@
 This page should only be used as a reference! Attempting to read through everything from top to bottom will be like reading a dictionary. I'd advise playing around with the weapons that are provided by default, as well as having a look at the _complete list of modules_ and using the _table of contents_ to navigate to the module you have interest in using.
 
 #### **Modules and nodes** <A NAME="colors">
-Don't need it? Remove it. No decimals. All nodes that require a number for a value will default to 0.
+To keep your configuration looking clean, if you are not using a particular module or node, don't leave it sitting there. Remove it, and it won't be taken into account!
+
+Be aware that all nodes that require a number for a value will default to 0.
 
 #### **Delays for dummies** <A NAME="delay">
 _All delays_ in the configuration are in _ticks_. 20 ticks equate to 1 second.
@@ -34,7 +36,7 @@ Quiz: How many seconds would 120 ticks equate to? If you answered with anything 
 Whenever a node asks about _damage_, you must remember that 2 units of damage equates to _one heart_. If your mathematics is sub-par, that means healthy players can take 20 units of damage before raging about losing all their equipment.
 
 #### **Customizable sounds** <A NAME="sounds">
-_All sounds_ follow this format `SOUND-VOLUME-PITCH-DELAY`, where `SOUND` is the type of sound, `VOLUME` is a value from 0-2 that determines how loud the sound is, `PITCH` is a value from 0-2 that determines the pitch of the sound, and `DELAY` is the delay in ticks before the sound is played. By default, sounds have a `PITCH` of 1.
+_All sounds_ follow this format `SOUND-VOLUME-PITCH-DELAY`, where `SOUND` is the type of sound, `VOLUME` is a value from 0-2 that determines how loud the sound is, `PITCH` is a value from 0-2 that determines the pitch of the sound, and `DELAY` is the delay in ticks before the sound is played. By default, sounds have a `PITCH` and `VOLUME` of 1.
 
 #### **Special variables** <A NAME="variables">
 _All strings_, with the exception of custom death messages, can use four special variables which are automatically converted to their corresponding values upon use.
@@ -91,7 +93,7 @@ Allows customized weapons to be brought into arenas run by plugins such as MobAr
 Example: The configuration for a particular weapon named _Chuck Norris_ has `Enchantment_To_Check: DAMAGE_ALL-2` and `Item_Type: 352`. Any item that has an item-ID of 352 _as well_ as a level 2 Sharpness (DAMAGE_ALL) enchantment will be automatically converted to _Chuck Norris_ upon use.
 
 #### Sounds_Acquired:
-The sound that is heard whenever a player either _spawns_ this item using `/shot get`, or purchases it through a sign shop.
+The <A HREF="#sounds">sound(s)</A> heard whenever a player either _spawns_ this item using `/shot get`, or purchases it through a sign shop.
 
 #### Hidden_From_List:
 If true, the weapon will be hidden from the list that appears whenever `/shot list` is called.
@@ -167,7 +169,7 @@ Sometimes a firearm's recoil is so great that you can break falls with it. That'
 Clarification: Yes. You can now jump off a cliff, fire your gun at the feet _just_ before you hit the ground, and survive the fall.
 
 #### Sounds_Shoot:
-The sound that is played when the weapon is fired.
+The <A HREF="#sounds">sound(s)</A> played whenever the weapon is fired.
 
 ## **░ Sneak**
     Sneak:
@@ -218,12 +220,12 @@ Whether or not ammunition should be taken from the shooter's inventory after eac
 Example: A weapon has `Ammo_Item_ID: 264` and `Take_Ammo_Per_Shot: true`. `264` is the ID for _Diamond_. On each shot, 1 _Diamond_ will be taken from the shooter's inventory. If the shooter has no diamonds, the weapon will not be able to be fired.
 
 #### Sounds_Out_Of_Ammo:
-The sound that is played as soon as the final piece of ammunition is fired.
+The <A HREF="#sounds">sound(s)</A> played as soon as the final piece of ammunition is fired.
 
 Example: A weapon has 1 bullet left. Firing this weapon will play the sound specified in `Sounds_Out_Of_Ammo:`, as the shooter has run out of ammunition.
 
 #### Sounds_Shoot_With_No_Ammo:
-The sound that is played when a player attempts to shoot a weapon while having no ammunition.
+The <A HREF="#sounds">sound(s)</A> played when a player attempts to shoot a weapon while having no ammunition.
 
 Example: A player trying to shoot a weapon while having no ammunition in his inventory will hear this sound.
 
@@ -256,7 +258,7 @@ Note: This node depends on the information provided in the `Ammo` module.
 The amount of time in ticks it will take to completely reload the weapon.
 
 #### Sounds_Reloading:
-The sounds that are played when a player is reloading.
+The <A HREF="#sounds">sound(s)</A> played when the weapon is being reloaded.
 
 ## **░ Firearm actions (gun mechanics)** <A NAME="firearm">
     Firearm_Action:
@@ -284,10 +286,10 @@ The duration of the (bolt/lever/pump/...) opening. Not needed for `slide`.
 The duration of the (bolt/lever/pump/slide/...) closing.
 
 #### Sound_Open:
-The sound of the (...) opening.
+The <A HREF="#sounds">sound</A> of the (...) opening.
 
 #### Sound_Close:
-The sound of the (...) closing.
+The <A HREF="#sounds">sound</A> of the (...) closing.
 
 ## **░ Scope**
     Scope:
@@ -314,7 +316,7 @@ The amount of spread the fired projectile should have upon being fired.
 If `true`, the player can _only_ shoot if zoomed in.
 
 #### Sounds_Toggle_Zoom:
-The sound that is played when the player zooms in.
+The <A HREF="#sounds">sound(s)</A> played when the player zooms in.
 
 ## **░ Riot shields**
     Riot_Shield:
@@ -348,10 +350,10 @@ The amount of durability that will be deducted from the shield per _hit_ or _uni
 If `true`, the riot shield will block attacks from every direction when raised, including attacks directed towards the back of the player. The player will no longer need to face the threat.
 
 #### Sounds_Blocked:
-The sound played whenever the shield successfully blocks an attack.
+The <A HREF="#sounds">sound(s)</A> played whenever the shield successfully blocks an attack.
 
 #### Sounds_Break:
-The sound played when the shield runs out of durability and breaks.
+The <A HREF="#sounds">sound(s)</A> played when the shield runs out of durability and breaks.
 
 ## **░ Weapon stores**
     SignShops:
@@ -440,10 +442,10 @@ The message the shooter will receive upon delivering a headshot.
 The message the victim will receive upon receiving a headshot.
 
 #### Sounds_Shooter:
-The sound played at the shooter upon delivering a headshot.
+The <A HREF="#sounds">sound(s)</A> played at the shooter upon delivering a headshot.
 
 #### Sounds_Victim:
-The sound played at the victim upon receiving a headshot.
+The <A HREF="#sounds">sound(s)</A> played at the victim upon receiving a headshot.
 
 ## **░ Backstabs**
     Backstab:
@@ -467,10 +469,10 @@ The message the shooter will receive upon delivering a backstab.
 The message the victim will receive upon receiving a backstab.
 
 #### Sounds_Shooter:
-The sound played at the shooter upon delivering a backstab.
+The <A HREF="#sounds">sound(s)</A> played at the shooter upon delivering a backstab.
 
 #### Sounds_Victim:
-The sound played at the victim upon receiving a backstab.
+The <A HREF="#sounds">sound(s)</A> played at the victim upon receiving a backstab.
 
 ## **░ Critical hits**
     Critical_Hits:
@@ -498,10 +500,10 @@ The message the shooter will receive upon delivering a critical hit.
 The message the victim will receive upon receiving a critical hit.
 
 #### Sounds_Shooter:
-The sound played at the shooter upon delivering a critical hit.
+The <A HREF="#sounds">sound(s)</A> played at the shooter upon delivering a critical hit.
 
 #### Sounds_Victim:
-The sound played at the victim upon receiving a critical hit.
+The <A HREF="#sounds">sound(s)</A> played at the victim upon receiving a critical hit.
 
 ## **░ Summon entities**
     Spawn_Entity_On_Hit:
@@ -629,7 +631,7 @@ Specify the event(s) upon which potion effects will be given. `head` for headsho
 Example: A weapon has `Activation: back,crit`. Potion-effects will only be given out if the shooter scores either a backstab or a critical hit.
 
 #### Potion_Effect_Shooter:
-The potion effect that will be given to the _shooter_ upon activation. Specify a potion type, followed by the duration of the effect in ticks, followed by the level. Note that a _level_ of 0 equates to a level 1 potion effect! That means if you input a value of 2 for <level>, the potion effect will be a level III potion effect.
+The potion effect that will be given to the _shooter_ upon activation. Specify a potion type, followed by the duration of the effect in ticks, followed by the level. Note that a _level_ of 0 equates to a level 1 potion effect! That means if you input a value of 2 for _level_, the potion effect will be a level III potion effect.
 
 Example: `Potion_Effect_Victim: SLOW-1200-2,BLINDNESS-60-0` would mean the victim will receive a _Slow III_ potion effect for 60 seconds, and a _Blindness I_ potion effect for 3 seconds.
 
@@ -752,7 +754,7 @@ If `true`, a player holding this weapon upon landing will receive _no_ fall dama
 #### Enable:
 Whether or not normal hits should display messages and/or sounds to the shooter and/or victim.
 
-Note: Use this module _appropriately_, or it will result in the shooter/victim being spammed by messages or unsuitable noises. An example of an appropriate use of this node is for _Semtex_ (sticky) grenades. When successfully hitting and "sticking" to an enemy,the shooter will be informed that an enemy has been successfully "stuck". I also like to play a soft "thoonk" noise to replicate _hit markers_, which indicate that an entity was hit.
+Note: Use this module _appropriately_, or it will result in the shooter/victim being spammed by messages or unsuitable noises. An example of an appropriate use of this node is for _Semtex_ (sticky) grenades. When successfully hitting and "sticking" to an enemy, the shooter will be informed that an enemy has been successfully "stuck". I also like to play a soft "thoonk" noise to replicate _hit markers_, which indicate that an entity was hit.
 
 #### Message_Shooter:
 The message the shooter will receive upon hitting an enemy.
@@ -761,10 +763,10 @@ The message the shooter will receive upon hitting an enemy.
 The message the victim will receive upon being hit.
 
 #### Sounds_Shooter:
-The sound played at the shooter's position upon hitting an enemy.
+The <A HREF="#sounds">sound(s)</A> played at the shooter's position upon hitting an enemy.
 
 #### Sounds_Victim:
-The sound played at the victim's position upon being hit.
+The <A HREF="#sounds">sound(s)</A> played at the victim's position upon being hit.
 
 ## **░ Extras**
     Extras:
