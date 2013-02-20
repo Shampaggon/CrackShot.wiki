@@ -556,9 +556,9 @@ The percentage chance that entities will be spawned upon impact with an enemy. M
 #### EntityType_Baby_Explode_Amount:
 Specify the entity type, whether or not it is a baby, whether or not it will explode upon death, and the amount. You can spawn more than one type of entity by separating them with a comma `,`.
 
-Note: Setting _baby_ to true on a Creeper will spawn a Powered Creeper, on a Zombie will spawn a Villager Zombie, and on a Skeleton will spawn a Wither Skeleton. An entity that explodes upon death will create an explosion with a radius of 2 (half that of TNT).
-
 Example: `EntityType_Baby_Explode_Amount: PIG-TRUE-TRUE-4` will spawn 4 baby pigs that explode upon death.
+
+Note: An entity that explodes upon death will create an explosion with a radius of 2 (half that of TNT).
 
 #### Make_Entities_Target_Victim:
 If `true`, will make the spawned entities target the victim.
