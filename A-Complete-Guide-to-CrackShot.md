@@ -560,6 +560,8 @@ Example: `EntityType_Baby_Explode_Amount: PIG-TRUE-TRUE-4` will spawn 4 baby pig
 
 Note: An entity that explodes upon death will create an explosion with a radius of 2 (half that of TNT).
 
+Trivia: Did you know that _zombies_ and _zombie pigmen_ have baby forms?
+
 #### Make_Entities_Target_Victim:
 If `true`, will make the spawned entities target the victim.
 
