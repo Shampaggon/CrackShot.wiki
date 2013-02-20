@@ -1,3 +1,5 @@
+## **░ All modules for CrackShot v0.8.0**
+
     Weapon_Title:
         Item_Information:
             Item_Name:
