@@ -200,7 +200,7 @@ The <A HREF="#sounds">sound(s)</A> played whenever the weapon is fired.
 Whether or not sneaking should be taken into account.
 
 #### No_Recoil:
-If set to `true`, the player will experience no recoil, that is, the player will not be pushed backwards (or forwards) by the recoil.
+If set to `true`, the player will experience no recoil while sneaking, that is, the player will not be pushed backwards (or forwards) by the recoil.
 
 #### Bullet_Spread:
 The spread of the projectiles fired while sneaking.
