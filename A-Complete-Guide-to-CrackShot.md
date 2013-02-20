@@ -2,6 +2,8 @@
 
 ### Other pages
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/Complete-List-of-Modules" target="_blank">Complete list of modules</a>
+* Sound types
+* Mob types
 
 ### Getting started
 * <A HREF="#getting">Getting started</A>
