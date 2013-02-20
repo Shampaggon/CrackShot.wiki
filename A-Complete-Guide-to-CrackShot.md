@@ -685,7 +685,7 @@ There are 6 types of particle effects to choose from. Their format will be outli
 
 `block_break-<blockID>` Creates a block-break particle effect at the player's position, with the block-type being the ID that you specify.
 
-`flames-<amount>` - Spawns _mob-spawner_ flames at the player's position, with the amount of flames being the amount that you specify.
+`flames-<amount>` - Spawns _mob-spawner_ flames at the player's position. You may specify any number for the amount; it does not cause any visible changes.
 
 Example: A weapon with `Particle_Player_Shoot: flames-10,smoke,block_break-55` will create flame, smoke and the block-break particles of _redstone wire_ whenever the player shoots.
 
