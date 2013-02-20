@@ -94,7 +94,7 @@ The number of projectiles that are launched per shot. For shotguns, this would g
 #### Projectile_Type:
 There are four values that you can input: `snowball`, `egg`, `arrow` and `grenade`. _Arrows_ will completely ignore most of the settings and deal damage based on its own velocity. _Eggs_ are not recommended unless you _really_, _really_ like baby-chickens. _Grenades_ will launch a grenade in the form of a dropped item, which will explode after a specified amount of time. In a nutshell, you should stick with using only `snowball` and `grenade`.
 
-Note: _Grenades_ will use the settings defined in the `Explosions:` module.
+Note: _Grenades_ will use the settings defined in the `Explosions:` and `Lightning:` modules.
 
 #### Grenade_Type:
 A value is only necessary if `Projectile_Type:` is set to `grenade`, and will represent the item-ID of the dropped item.
@@ -363,7 +363,7 @@ The message the player will receive upon being rejected.
 ## **░ Custom death messages**
     Custom_Death_Message:
         Normal: <message>
-        H̶e̶a̶d̶s̶h̶o̶t̶:
+        H̶e̶a̶d̶s̶h̶o̶t̶:̶
 
 #### Normal:
 The message that will be broadcasted to the entire server when a victim is killed by this weapon.
@@ -567,3 +567,162 @@ If the lightning should deal no damage.
 
 #### On_Impact_With_Anything:
 By default, the projectile will only trigger a lightning-strike when it collides with a living entity. If this node is set to `true`, the projectile will call a lightning-strike upon impact with _anything_, which includes blocks and entities.
+
+Note: Setting this node to `true` is not recommended unless the use of the weapon is restricted to a controlled environment, as most region-protection plugins do not block lightning in certain regions. You may risk players killing others with lightning, even in safe-zones.
+
+## **░ Potion effects**
+    Potion_Effects:
+        Activation: <head,back,crit,hit>
+        Potion_Effect_Shooter: <potiontype>-<ticks>-<level>,(...)
+        Potion_Effect_Victim: <potiontype>-<ticks>-<level>,(...)
+
+#### Activation:
+Specify the event(s) upon which potion effects will be given. `head` for headshots, `back` for backstabs, `crit` for critical hits, and `hit` for normal hits.
+
+Example: A weapon has `Activation: back,crit`. Potion-effects will only be given out if the shooter scores either a backstab or a critical hit.
+
+#### Potion_Effect_Shooter:
+The potion effect that will be given to the _shooter_ upon activation. Specify a potion type, followed by the duration of the effect in ticks, followed by the level. Note that a _level_ of 0 equates to a level 1 potion effect! That means if you input a value of 2 for <level>, the potion effect will be a level III potion effect.
+
+Example: `Potion_Effect_Victim: SLOW-1200-2,BLINDNESS-60-0` would mean the victim will receive a _Slow III_ potion effect for 60 seconds, and a _Blindness I_ potion effect for 3 seconds.
+
+#### Potion_Effect_Victim:
+The potion effect that will be given to the _victim_ upon activation. Works in the same way as `Potion_Effect_Shooter:`.
+
+## **░ Particle effects**
+    Particles:
+        Enable: <true/false>
+        Particle_Player_Shoot: <particle-effect>,(...)
+        Particle_Hit: <particle-effect>,(...)
+        Particle_Headshot: <particle-effect>,(...)
+        Particle_Critical: <particle-effect>,(...)
+        Particle_Backstab: <particle-effect>,(...)
+
+#### Formatting your desired particle effect:
+There are 6 types of particle effects to choose from. Their format will be outlined below.
+
+`smoke` - Sends out a puff of smoke.
+
+`lightning` - Strikes lightning at your position. This is just an _effect_, and will deal _no_ damage.
+
+`explosion` - Creates a small "explosion" at your position. This is just an _effect_, and will deal _no_ damage.
+
+`potion_splash-<number>` - Creates a splash-potion breaking effect at the player's position. The number that you specify will determine the color of the splash.
+
+`block_break-<blockID>` Creates a block-break particle effect at the player's position, with the block-type being the ID that you specify.
+
+`flames-<amount>` - Spawns _mob-spawner_ flames at the player's position, with the amount of flames being the amount that you specify.
+
+Example: A weapon with `Particle_Player_Shoot: flames-10,smoke,block_break-55` will create flame, smoke and the block-break particles of _redstone wire_ whenever the player shoots.
+
+#### Enable:
+Whether or not particle effects are enabled.
+
+#### Particle_Player_Shoot:
+The particle effect(s) spawned at the player upon shooting.
+
+#### Particle_Hit:
+The particle effect(s) spawned at the victim upon impact.
+
+#### Particle_Headshot:
+The particle effect(s) spawned at the victim when a headshot is delivered.
+
+#### Particle_Critical:
+The particle effect(s) spawned at the victim when a critical hit is delivered.
+
+#### Particle_Backstab:
+The particle effect(s) spawned at the victim when a backstab is delivered.
+
+## **░ Fireworks**
+    Fireworks:
+        Enable: <true/false>
+        Firework_Shoot: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)
+        Firework_Hit: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)
+        Firework_Headshot: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)
+        Firework_Critical: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)
+        Firework_Backstab: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)
+
+#### Formatting firework effects:
+Specify the _firework type_, which will either be `BALL`, `BALL_LARGE`, `BURST`, `CREEPER` or `STAR`. State whether _trail_ and _flicker_ are enabled using `true` or `false`. Finally, provide a value from 0-255 for R, G and B. These values will determine the color of the firework effect.
+
+Example: `Firework_Headshot: CREEPER-true-true-255-128-64` would create an orange, creeper-type firework that has a trail and flickers.
+
+#### Enable:
+Whether or not fireworks are enabled.
+
+#### Particle_Player_Shoot:
+The firework effect(s) spawned at the player upon shooting.
+
+#### Particle_Hit:
+The firework effect(s) spawned at the victim upon impact.
+
+#### Particle_Headshot:
+The firework effect(s) spawned at the victim when a headshot is delivered.
+
+#### Particle_Critical:
+The firework effect(s) spawned at the victim when a critical hit is delivered.
+
+#### Particle_Backstab:
+The firework effect(s) spawned at the victim when a backstab is delivered.
+
+## **░ Special abilities**
+    Abilities:
+        Bonus_Drops: <itemID>,(...)
+            A̶d̶d̶_̶D̶i̶r̶e̶c̶t̶l̶y̶_̶I̶n̶t̶o̶_̶I̶n̶v̶:̶
+        Reset_Hit_Cooldown: <true/false>
+        Knockback: <amount>
+        No_Fall_Damage: <true/false>
+
+#### Bonus_Drops:
+Killing mobs with this weapon will cause them to drop the item(s) specified. Bonus drops only apply to mobs, not players.
+
+Uses: This ability can be used in conjunction with arena plugins such as MobArena for _Nazi Zombies_ styled arenas, where zombies are killed for their gold ingots, which are then used to purchase better weapons through weapon stores.
+
+Example: A weapon with `Bonus_Drops: 264,98,352` will cause a victim to drop a diamond, a stone brick, and a bone upon death.
+
+#### (Bonus_Drops) Add_Directly_Into_Inv:
+This feature has not yet been implemented. It will aim to add the bonus drops directly into the killer's inventory to prevent others from stealing the loot.
+
+#### Reset_Hit_Cooldown:
+This is a particularly useful ability. You may have realized by now that hitting an entity will grant them invulnerability for a split second. This prevents them from getting hit too many times in one second. Setting this to `true` will reset the temporary invulnerability. If this node is `false`, weapons with a high rate of fire, or weapons like shotguns that fire more than one projectile, would not be as effective.
+
+In a nutshell: This ability is a must-have for most firearms, especially for shotguns, which rely on having more than one projectile hit the enemy at the same time.
+
+#### Knockback:
+The amount of knockback the victim will experience upon being shot by the weapon. A value between 0-10 is recommended, where a value of 10 means... you shoot at an enemy, you blink, and the enemy is not longer visible. Negative values are accepted, and this will simply _pull_ the victim towards you.
+
+#### No_Fall_Damage:
+If `true`, a player holding this weapon upon landing will receive _no_ fall damage.
+
+## **░ Hit events**
+    Hit_Events:
+        Enable: <true/false>
+        Message_Shooter: <message>
+        Message_Victim: <message>
+        Sounds_Shooter: <sound>,(...)
+        Sounds_Victim: <sound>,(...)
+
+#### Enable:
+Whether or not normal hits should display messages and/or sounds to the shooter and/or victim.
+
+Note: Use this module _appropriately_, or it will result in the shooter/victim being spammed by messages or unsuitable noises. An example of an appropriate use of this node is for _Semtex_ (sticky) grenades. When successfully hitting and "sticking" to an enemy,the shooter will be informed that an enemy has been successfully "stuck". I also like to play a soft "thoonk" noise to replicate _hit markers_, which indicate that an entity was hit.
+
+#### Message_Shooter:
+The message the shooter will receive upon hitting an enemy.
+
+#### Message_Victim:
+The message the victim will receive upon being hit.
+
+#### Sounds_Shooter:
+The sound played at the shooter's position upon hitting an enemy.
+
+#### Sounds_Victim:
+The sound played at the victim's position upon being hit.
+
+## **░ Extras**
+    Extras:
+        One_Time_Use: <true/false>
+        Disable_Underwater: <true/false>
+        Make_Victim_Run_Commmand: <command>|(...)
+        Make_Victim_Speak: <message>
+        Run_Console_Command: <command>|(...)
