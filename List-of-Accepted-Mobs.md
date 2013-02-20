@@ -1,4 +1,4 @@
-## **░ All accepted values for mob-type)**
+## **░ All accepted values for mob-type**
 ```Bat
 Blaze
 CaveSpider
