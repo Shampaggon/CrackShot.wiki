@@ -11,13 +11,31 @@
 
 * <A HREF="#title">Weapon title</A>
 * <A HREF="#item_info">Item information</A>
-* <A HREF="#firearm">Firearm actions</A>
-* <A HREF="#firearm">Firearm actions</A>
-* <A HREF="#firearm">Firearm actions</A>
-* <A HREF="#firearm">Firearm actions</A>
-* <A HREF="#firearm">Firearm actions</A>
-* <A HREF="#firearm">Firearm actions</A>
-* <A HREF="#firearm">Firearm actions</A>
+* <A HREF="#shooting">Shooting</A>
+* <A HREF="#sneak">Sneak</A>
+* <A HREF="#burst">Burst fire</A>
+* <A HREF="#ammo">Ammunition</A>
+* <A HREF="#reload">Reloads</A>
+* <A HREF="#firearm">Firearm actions (gun mechanics)</A>
+* <A HREF="#scope">Scopes and iron sights</A>
+* <A HREF="#shield">Riot shields</A>
+* <A HREF="#stores">Weapon stores</A>
+* <A HREF="#crafting">Custom crafting recipes</A>
+* <A HREF="#regions">Region checks</A>
+* <A HREF="#death_messages">Custom death messages</A>
+* <A HREF="#headshot">Headshots</A>
+* <A HREF="#backstabs">Backstabs</A>
+* <A HREF="#Cr1TiKaL">Critical hits</A>
+* <A HREF="#entity">Summon entities</A>
+* <A HREF="#flight_time">Base damage on flight time</A>
+* <A HREF="#kaboom">Explosions</A>
+* <A HREF="#lightning">Lightning</A>
+* <A HREF="#potions">Potion effects</A>
+* <A HREF="#particles">Particle effects</A>
+* <A HREF="#fireworks">Fireworks</A>
+* <A HREF="#abilities">Special abilities</A>
+* <A HREF="#hit_events">Hit events</A>
+* <A HREF="#extras">Extras</A>
 
 ## **░ Getting started** <A NAME="getting">
 This page should only be used as a reference! Attempting to read through everything from top to bottom will be like reading a dictionary. I'd advise playing around with the weapons that are provided by default, as well as having a look at the _complete list of modules_ and using the _table of contents_ to navigate to the module you have interest in using.
@@ -98,7 +116,7 @@ The <A HREF="#sounds">sound(s)</A> heard whenever a player either _spawns_ this 
 #### Hidden_From_List:
 If true, the weapon will be hidden from the list that appears whenever `/shot list` is called.
 
-## **░ Shooting**
+## **░ Shooting** <A NAME="shooting">
     Shooting:
         Disable: <true/false>
         Right_Click_To_Shoot: <true/false>
@@ -130,7 +148,7 @@ Note: In most cases, you would only use right-click to shoot if the weapon is fu
 Players clicking frantically while shooting a weapon may accidentally break blocks. Setting this node to `true` will cancel all block-damage for that particular weapon.
 
 #### Delay_Between_Shots:
-The duration in ticks that the player must wait before the next shot can be fired.
+The <A HREF="#delay">delay</A> in ticks that the player must wait before the next shot can be fired.
 
 #### Recoil_Amount:
 The force by which the shooter will be pushed back for each shot. A negative value will pull the player _forwards_; I'm sure one could use that to their imagination.
@@ -155,7 +173,7 @@ If `Projectile_Type:` is set to `arrow`, arrows will be removed _immediately_ up
 The speed of the fired projectile(s). A value from 0-100 is recommended. Anything traveling at a speed above 100 would probably enter another dimension.
 
 #### Projectile_Damage:
-The amount of damage each bullet will deal.
+The amount of <A HREF="#damage">damage</A> each bullet will deal.
 
 #### Projectile_Incendiary:
 Incendiary projectiles will light victims on fire. Provide a duration that determines how long the victims should stay alight for, given that `Enable:` is set to `true`.
@@ -171,7 +189,7 @@ Clarification: Yes. You can now jump off a cliff, fire your gun at the feet _jus
 #### Sounds_Shoot:
 The <A HREF="#sounds">sound(s)</A> played whenever the weapon is fired.
 
-## **░ Sneak**
+## **░ Sneak** <A NAME="sneak">
     Sneak:
         Enable: <true/false>
         No_Recoil: <true/false>
@@ -186,7 +204,7 @@ If set to `true`, the player will experience no recoil, that is, the player will
 #### Bullet_Spread:
 The spread of the projectiles fired while sneaking.
 
-## **░ Burst fire**
+## **░ Burst fire** <A NAME="burst">
         Enable: <true/false>
         Shots_Per_Burst: <amount>
         Delay_Between_Shots_In_Burst: <ticks>
@@ -198,9 +216,9 @@ If enabled, allows multiple shots to be fired with a _single_ pull of the trigge
 The amount of shots fired per burst.
 
 #### Delay_Between_Shots_In_Burst:
-The delay between each shot in the burst.
+The <A HREF="#delay">delay</A> between each shot in the burst.
 
-## **░ Ammunition**
+## **░ Ammunition** <A NAME="ammo">
     Ammo:
         Enable: <true/false>
         Ammo_Item_ID: <itemID>
@@ -229,7 +247,7 @@ The <A HREF="#sounds">sound(s)</A> played when a player attempts to shoot a weap
 
 Example: A player trying to shoot a weapon while having no ammunition in his inventory will hear this sound.
 
-## **░ Reloading**
+## **░ Reloading** <A NAME="reload">
     Reload:
         Enable: <true/false>
         Reload_Amount: <amount>
@@ -286,12 +304,12 @@ The duration of the (bolt/lever/pump/...) opening. Not needed for `slide`.
 The duration of the (bolt/lever/pump/slide/...) closing.
 
 #### Sound_Open:
-The <A HREF="#sounds">sound</A> of the (...) opening.
+The <A HREF="#sounds">sound(s)</A> of the (...) opening.
 
 #### Sound_Close:
-The <A HREF="#sounds">sound</A> of the (...) closing.
+The <A HREF="#sounds">sound(s)</A> of the (...) closing.
 
-## **░ Scope**
+## **░ Scope** <A NAME="scope">
     Scope:
         Enable: <true/false>
         Night_Vision: <true/false>
@@ -318,7 +336,7 @@ If `true`, the player can _only_ shoot if zoomed in.
 #### Sounds_Toggle_Zoom:
 The <A HREF="#sounds">sound(s)</A> played when the player zooms in.
 
-## **░ Riot shields**
+## **░ Riot shields** <A NAME="shield">
     Riot_Shield:
         Enable: <true/false>
         Do_Not_Block_Projectiles: <true/false>
@@ -339,7 +357,7 @@ If `true`, the shield will not block ranged attacks when raised.
 If `true`, the shield will not block melee attacks when raised.
 
 #### Durability_Based_On_Damage:
-If `true`, `Durability_Loss_Per_Hit:` will take into account the amount of damage the player has blocked.
+If `true`, `Durability_Loss_Per_Hit:` will take into account the amount of <A HREF="#damage">damage</A> the player has blocked.
 
 Example: A player is holding a certain shield that has `Durability_Loss_Per_Hit: 10` and `Durability_Based_On_Damage: true`. This player successfully uses the shield to block 4 units of damage. The shield will have `4X10` units of durability deducted from it.
 
@@ -355,7 +373,7 @@ The <A HREF="#sounds">sound(s)</A> played whenever the shield successfully block
 #### Sounds_Break:
 The <A HREF="#sounds">sound(s)</A> played when the shield runs out of durability and breaks.
 
-## **░ Weapon stores**
+## **░ Weapon stores** <A NAME="stores">
     SignShops:
         Enable: <true/false>
         Price: <itemID-amount>
@@ -375,7 +393,7 @@ This must be a _unique_ number from 1-999. There should not be more than one wea
 #### Setting up a store:
 Simply place a sign. In the first line, type `[CA]<number>`, where `<number>` is the weapon's `Sign_Gun_ID:` value. As long as this first line is correct, and the player has permission to create a store, the player will be receive a `Shop successfully created` message when the sign has been finalized. You may type _anything_ in the 2nd, 3rd and 4th line.
 
-## **░ Custom crafting recipes**
+## **░ Custom crafting recipes** <A NAME="crafting">
     Crafting:
         Enable: <true/false>
         Shaped: <true/false>
@@ -394,7 +412,7 @@ The ingredients, with each slot (from 1-9) containing a certain amount of an ite
 
 Example: The recipe for the image above would be: `Ingredients: 261-1,307-1,12-1,1-1,357-1,58-1,3-1,86-1,352-1`.
 
-## **░ Region checks**
+## **░ Region checks** <A NAME="regions">
     Region_Check:
         Enable: <true/false>
         World_And_Coordinates: <worldname,X1,Y1,Z1,X2,Y2,Z2>|(...)
@@ -409,7 +427,7 @@ Specify the world name. This is generally the name of the world's folder (e.g. T
 #### Message_Of_Denial:
 The message the player will receive upon being rejected.
 
-## **░ Custom death messages**
+## **░ Custom death messages** <A NAME="death_messages">
     Custom_Death_Message:
         Normal: <message>
         H̶e̶a̶d̶s̶h̶o̶t̶:̶
@@ -420,7 +438,7 @@ The message that will be broadcasted to the entire server when a victim is kille
 #### Headshot:
 This feature has not yet been added, but will aim to broadcast a different message if the victim was killed by a headshot.
 
-## **░ Headshots**
+## **░ Headshots** <A NAME="headshot">
     Headshot:
         Enable: <true/false>
         Bonus_Damage: <amount>
@@ -433,7 +451,7 @@ This feature has not yet been added, but will aim to broadcast a different messa
 Whether or not headshots should be taken into consideration. Applies only to _projectiles_.
 
 #### Bonus_Damage:
-How much extra damage a headshot will deal.
+How much extra <A HREF="#damage">damage</A> a headshot will deal.
 
 #### Message_Shooter:
 The message the shooter will receive upon delivering a headshot.
@@ -447,7 +465,7 @@ The <A HREF="#sounds">sound(s)</A> played at the shooter upon delivering a heads
 #### Sounds_Victim:
 The <A HREF="#sounds">sound(s)</A> played at the victim upon receiving a headshot.
 
-## **░ Backstabs**
+## **░ Backstabs** <A NAME="backstabs">
     Backstab:
         Enable: <true/false>
         Bonus_Damage: <amount>
@@ -460,7 +478,7 @@ The <A HREF="#sounds">sound(s)</A> played at the victim upon receiving a headsho
 Whether or not backstabs should be taken into consideration. Ironically, this applies only to _projectiles_.
 
 #### Bonus_Damage:
-How much extra damage shooting an entity in the back will deal.
+How much extra <A HREF="#damage">damage</A> shooting an entity in the back will deal.
 
 #### Message_Shooter:
 The message the shooter will receive upon delivering a backstab.
@@ -474,7 +492,7 @@ The <A HREF="#sounds">sound(s)</A> played at the shooter upon delivering a backs
 #### Sounds_Victim:
 The <A HREF="#sounds">sound(s)</A> played at the victim upon receiving a backstab.
 
-## **░ Critical hits**
+## **░ Critical hits** <A NAME="Cr1TiKaL">
     Critical_Hits:
         Enable: <true/false>
         Bonus_Damage: <amount>
@@ -488,7 +506,7 @@ The <A HREF="#sounds">sound(s)</A> played at the victim upon receiving a backsta
 Whether or not critical hits should be taken into consideration. Applies only to _projectiles_.
 
 #### Bonus_Damage:
-How much extra damage a critical hit will deal.
+How much extra <A HREF="#damage">damage</A> a critical hit will deal.
 
 #### Chance:
 The percentage chance that the shooter will score a critical hit. Must be a value from 1-100, where 100 means a 100% chance of success.
@@ -505,7 +523,7 @@ The <A HREF="#sounds">sound(s)</A> played at the shooter upon delivering a criti
 #### Sounds_Victim:
 The <A HREF="#sounds">sound(s)</A> played at the victim upon receiving a critical hit.
 
-## **░ Summon entities**
+## **░ Summon entities** <A NAME="entity">
     Spawn_Entity_On_Hit:
         Enable: <true/false>
         Chance: <percentage>
@@ -544,7 +562,7 @@ The message the shooter will receive upon successfully spawning entities at the 
 #### Message_Victim:
 The message the victim will receive if entities were successfully spawned.
 
-## **░ Flight time**
+## **░ Flight time** <A NAME="flight_time">
     Damage_Based_On_Flight_Time:
         Enable: <true/false>
         Bonus_Damage_Per_Tick: <amount>
@@ -557,19 +575,19 @@ Whether or not the flight-time of the projectile should be taken into considerat
 Uses: Projectiles can be made to deal much more damage the longer it stays in the air, discouraging players from attempting to shoot enemies point-blank. By setting `Bonus_Damage_Per_Tick:` to a negative value, and not providing a value for `Minimum_Damage`, the range of a weapon can be severely limited; _perfect_ for short-ranged shotguns.
 
 #### Bonus_Damage_Per_Tick:
-The extra damage the projectile will deal upon striking a target after each tick. Can be set to a negative value to reduce damage the longer the projectile stays airborne.
+The extra <A HREF="#damage">damage</A> the projectile will deal upon striking a target after each tick. Can be set to a negative value to reduce damage the longer the projectile stays airborne.
 
 #### Minimum_Damage:
-The minimum bonus damage the projectile must exceed to deal any damage at all.
+The minimum bonus <A HREF="#damage">damage</A> the projectile must exceed to deal any damage at all.
 
 Example: A weapon has `Minimum_Damage: 10` and `Bonus_Damage_Per_Tick: 2`. The weapon fires a projectile that travels for 4 ticks before striking an enemy. During this time, it had gathered a total damage of 8 units. Since 8 falls below the minimum damage of 10, no bonus damage is added to the total damage dealt.
 
 #### Maximum_Damage:
-The maximum bonus damage the projectile can gather.
+The maximum bonus <A HREF="#damage">damage</A> the projectile can gather.
 
 Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The weapon fires a projectile that travels for 4 ticks before striking an enemy. During this time, it had gathered a total damage of 8 units. Since 8 exceeds the maximum damage of 5, only 5 units of bonus damage is added to the total damage dealt.
 
-## **░ Explosions**
+## **░ Explosions** <A NAME="kaboom">
     Explosions:
         Enable: <true/false>
         Explosion_No_Grief: <true/false>
@@ -595,12 +613,12 @@ Note: The radius of a TNT block is 4. Recommended values are between 1 and 10.
 If the explosion should set things ablaze.
 
 #### Explosion_Delay:
-The delay in ticks before the actual explosion occurs. For ordinary projectiles, this can be used for sticky grenades, which explode in a certain amount of time after hitting a victim. For `grenade` however, this delay determines _when_ the grenade will explode after being thrown.
+The <A HREF="#delay">delay</A> in ticks before the actual explosion occurs. For ordinary projectiles, this can be used for sticky grenades, which explode in a certain amount of time after hitting a victim. For `grenade` however, this delay determines _when_ the grenade will explode after being thrown.
 
 #### On_Impact_With_Anything:
 By default, the projectile will only trigger an explosion when it strikes a living entity. If this node is set to `true`, the projectile will explode upon impact with _anything_, which includes blocks and entities. This node does not apply to _grenades_.
 
-## **░ Lightning**
+## **░ Lightning** <A NAME="lightning">
     Lightning:
         Enable: <true/false>
         No_Damage: <true/false>
@@ -619,7 +637,7 @@ By default, the projectile will only trigger a lightning-strike when it collides
 
 Note: Setting this node to `true` is not recommended unless the use of the weapon is restricted to a controlled environment, as most region-protection plugins do not block lightning in certain regions. You may risk players killing each other with lightning, even in safe-zones.
 
-## **░ Potion effects**
+## **░ Potion effects** <A NAME="potions">
     Potion_Effects:
         Activation: <head,back,crit,hit>
         Potion_Effect_Shooter: <potiontype>-<ticks>-<level>,(...)
@@ -638,7 +656,7 @@ Example: `Potion_Effect_Victim: SLOW-1200-2,BLINDNESS-60-0` would mean the victi
 #### Potion_Effect_Victim:
 The potion effect that will be given to the _victim_ upon activation. Works in the same way as `Potion_Effect_Shooter:`.
 
-## **░ Particle effects**
+## **░ Particle effects** <A NAME="particles">
     Particles:
         Enable: <true/false>
         Particle_Player_Shoot: <particle-effect>,(...)
@@ -682,7 +700,7 @@ The particle effect(s) spawned at the victim when a critical hit is delivered.
 #### Particle_Backstab:
 The particle effect(s) spawned at the victim when a backstab is delivered.
 
-## **░ Fireworks**
+## **░ Fireworks** <A NAME="fireworks">
     Fireworks:
         Enable: <true/false>
         Firework_Shoot: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)
@@ -714,7 +732,7 @@ The firework effect(s) spawned at the victim when a critical hit is delivered.
 #### Particle_Backstab:
 The firework effect(s) spawned at the victim when a backstab is delivered.
 
-## **░ Special abilities**
+## **░ Special abilities** <A NAME="abilities">
     Abilities:
         Bonus_Drops: <itemID>,(...)
             A̶d̶d̶_̶D̶i̶r̶e̶c̶t̶l̶y̶_̶I̶n̶t̶o̶_̶I̶n̶v̶:̶
@@ -743,7 +761,7 @@ The amount of knockback the victim will experience upon being shot by the weapon
 #### No_Fall_Damage:
 If `true`, a player holding this weapon upon landing will receive _no_ fall damage.
 
-## **░ Hit events**
+## **░ Hit events** <A NAME="hit_events">
     Hit_Events:
         Enable: <true/false>
         Message_Shooter: <message>
@@ -768,7 +786,7 @@ The <A HREF="#sounds">sound(s)</A> played at the shooter's position upon hitting
 #### Sounds_Victim:
 The <A HREF="#sounds">sound(s)</A> played at the victim's position upon being hit.
 
-## **░ Extras**
+## **░ Extras** <A NAME="extras">
     Extras:
         One_Time_Use: <true/false>
         Disable_Underwater: <true/false>
@@ -797,4 +815,4 @@ Example: `Make_Victim_Speak: Ow. <shooter> just shot me!` will make the victim s
 #### Run_Console_Command:
 Runs a console command. Works in the same way as `Make_Victim_Run_Commmand:`, except this time the commands are run by the console.
 
-Example: A weapon with `Run_Console_Command: ban <victim> You've been slapped with the Ban Hammer!` will ban anyone that gets shot.
+Example: A weapon with `Run_Console_Command: ban <victim> You've been slapped with the Ban Hammer!` will ban anyone that gets shot by this weapon.
