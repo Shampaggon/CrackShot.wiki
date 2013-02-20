@@ -1,4 +1,4 @@
-## **░ List of accepted mobs (Minecraft 1.4.7)**
+## **░ All accepted values for mob-type)**
 ```Bat
 Blaze
 CaveSpider
