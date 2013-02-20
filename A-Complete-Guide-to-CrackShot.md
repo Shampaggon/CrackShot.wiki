@@ -1,7 +1,7 @@
 ## **░ Table of contents** <A NAME="table_contents">
 
 ### Other pages
-* <a href="https://github.com/Shampaggon/CrackShot/wiki/Complete-List-of-Modules" target="_blank">Complete list of modules_</a>
+* <a href="https://github.com/Shampaggon/CrackShot/wiki/Complete-List-of-Modules" target="_blank">Complete list of modules</a>
 
 ### Getting started
 * <A HREF="#getting">Getting started</A>
