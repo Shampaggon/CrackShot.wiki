@@ -11,9 +11,7 @@ Ghast
 Giant
 IronGolem
 MagmaCube
-Monster
 MushroomCow
-NPC
 Ocelot
 Pig
 PigZombie
