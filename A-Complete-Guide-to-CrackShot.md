@@ -3,8 +3,8 @@
 ### Other pages
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/Complete-List-of-Modules" target="_blank">Complete list of modules</a>
 * Default weapons
-* Sound types
-* Mob types
+* <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Sounds" target="_blank">Sound types</a>
+* <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Mobs" target="_blank">Mob types</a>
 
 ### Getting started
 * <A HREF="#getting">Getting started</A>
