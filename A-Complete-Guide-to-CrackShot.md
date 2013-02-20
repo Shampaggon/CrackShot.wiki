@@ -213,6 +213,8 @@ The spread of the projectiles fired while sneaking.
 #### Enable:
 If enabled, allows multiple shots to be fired with a _single_ pull of the trigger.
 
+Note: Burst fire will need to be used for weapons with a very high rate of fire. See the default AK-47.
+
 #### Shots_Per_Burst:
 The amount of shots fired per burst.
 
