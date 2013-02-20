@@ -71,7 +71,7 @@ _All strings_, with the exception of custom death messages and region-check mess
     <damage> - Will be converted to the total damage dealt.
     <flight> - Will be converted to the total flight time of the projectile.
 
-Example: A weapon has `Message_Shooter: You shot <victim> for <damage> damage! Your name is <shooter>!` in the `Hit_Events:` module. A player named _MrDerp_ shoots another player named _Bieber_ for 20 damage. The message _MrDerp_ receives will be: "You shot Bieber for 20 damage! Your name is MrDerp!".
+Example: A weapon has `Message_Shooter: You shot <victim> for <damage> damage! Your name is <shooter>!` in the `Hit_Events:` module. Using this weapon, a player named _MrDerp_ shoots another player named _Bieber_ for 20 damage. The message _MrDerp_ receives will be: "You shot Bieber for 20 damage! Your name is MrDerp!".
 
 #### **Strings | Color codes** <A NAME="colors">
 _All strings_ in the configuration support _color codes_ `§<?>`. Be sure to make good use of it!
