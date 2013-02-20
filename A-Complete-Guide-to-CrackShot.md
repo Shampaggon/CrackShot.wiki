@@ -20,7 +20,7 @@
 * <A HREF="#firearm">Firearm actions (gun mechanics)</A>
 * <A HREF="#scope">Scopes and iron sights</A>
 * <A HREF="#shield">Riot shields</A>
-* <A HREF="#stores">Weapon stores</A>
+* <A HREF="#stores">Weapon shops</A>
 * <A HREF="#crafting">Custom crafting recipes</A>
 * <A HREF="#regions">Region checks</A>
 * <A HREF="#death_messages">Custom death messages</A>
@@ -58,7 +58,7 @@ Whenever a node asks about _damage_, you must remember that 2 units of damage eq
 _All sounds_ follow this format `SOUND-VOLUME-PITCH-DELAY`, where `SOUND` is the type of sound, `VOLUME` is a value from 0-2 that determines how loud the sound is, `PITCH` is a value from 0-2 that determines the pitch of the sound, and `DELAY` is the delay in ticks before the sound is played. By default, sounds have a `PITCH` and `VOLUME` of 1.
 
 #### **Special variables** <A NAME="variables">
-_All strings_, with the exception of custom death messages, can use four special variables which are automatically converted to their corresponding values upon use.
+_All strings_, with the exception of custom death messages and region-check messages, can use four special variables which are automatically converted to their corresponding values upon use.
 
     <shooter> - Will be converted to the shooter's name.
     <victim> - Will be converted to the victim's name.
@@ -426,7 +426,7 @@ If `true`, the weapon will only be functional if the player is within the region
 Specify the world name. This is generally the name of the world's folder (e.g. The End is usually world_the_end). Follow this by the X,Y,Z coordinates of point 1 and point 2. You may specify _multiple regions_ by separating each region with a vertical bar `|`.
 
 #### Message_Of_Denial:
-The message the player will receive upon being rejected.
+The message the player will receive upon being rejected. Does _not_ support any <A HREF="#variables">variables</A>.
 
 ## **░ Custom death messages** <A NAME="death_messages">
     Custom_Death_Message:
@@ -455,10 +455,10 @@ Whether or not headshots should be taken into consideration. Applies only to _pr
 How much extra <A HREF="#damage">damage</A> a headshot will deal.
 
 #### Message_Shooter:
-The message the shooter will receive upon delivering a headshot.
+The <A HREF="#variables">message</A> the shooter will receive upon delivering a headshot.
 
 #### Message_Victim:
-The message the victim will receive upon receiving a headshot.
+The <A HREF="#variables">message</A> the victim will receive upon receiving a headshot.
 
 #### Sounds_Shooter:
 The <A HREF="#sounds">sound(s)</A> played at the shooter upon delivering a headshot.
@@ -482,10 +482,10 @@ Whether or not backstabs should be taken into consideration. Ironically, this ap
 How much extra <A HREF="#damage">damage</A> shooting an entity in the back will deal.
 
 #### Message_Shooter:
-The message the shooter will receive upon delivering a backstab.
+The <A HREF="#variables">message</A> the shooter will receive upon delivering a backstab.
 
 #### Message_Victim:
-The message the victim will receive upon receiving a backstab.
+The <A HREF="#variables">message</A> the victim will receive upon receiving a backstab.
 
 #### Sounds_Shooter:
 The <A HREF="#sounds">sound(s)</A> played at the shooter upon delivering a backstab.
@@ -513,10 +513,10 @@ How much extra <A HREF="#damage">damage</A> a critical hit will deal.
 The percentage chance that the shooter will score a critical hit. Must be a value from 1-100, where 100 means a 100% chance of success.
 
 #### Message_Shooter:
-The message the shooter will receive upon delivering a critical hit.
+The <A HREF="#variables">message</A> the shooter will receive upon delivering a critical hit.
 
 #### Message_Victim:
-The message the victim will receive upon receiving a critical hit.
+The <A HREF="#variables">message</A> the victim will receive upon receiving a critical hit.
 
 #### Sounds_Shooter:
 The <A HREF="#sounds">sound(s)</A> played at the shooter upon delivering a critical hit.
@@ -558,10 +558,10 @@ The time in ticks that the spawned entities will live for before dying.
 If `true`, the spawned entities will not drop any items or experience orbs upon death.
 
 #### Message_Shooter:
-The message the shooter will receive upon successfully spawning entities at the victim's position.
+The <A HREF="#variables">message</A> the shooter will receive upon successfully spawning entities at the victim's position.
 
 #### Message_Victim:
-The message the victim will receive if entities were successfully spawned.
+The <A HREF="#variables">message</A> the victim will receive if entities were successfully spawned.
 
 ## **░ Flight time** <A NAME="flight_time">
     Damage_Based_On_Flight_Time:
@@ -776,10 +776,10 @@ Whether or not normal hits should display messages and/or sounds to the shooter 
 Note: Use this module _appropriately_, or it will result in the shooter/victim being spammed by messages or unsuitable noises. An example of an appropriate use of this node is for _Semtex_ (sticky) grenades. When successfully hitting and "sticking" to an enemy, the shooter will be informed that an enemy has been successfully "stuck". I also like to play a soft "thoonk" noise to replicate _hit markers_, which indicate that an entity was hit.
 
 #### Message_Shooter:
-The message the shooter will receive upon hitting an enemy.
+The <A HREF="#variables">message</A> the shooter will receive upon hitting an enemy.
 
 #### Message_Victim:
-The message the victim will receive upon being hit.
+The <A HREF="#variables">message</A> the victim will receive upon being hit.
 
 #### Sounds_Shooter:
 The <A HREF="#sounds">sound(s)</A> played at the shooter's position upon hitting an enemy.
@@ -804,16 +804,16 @@ Example: _MrDerp_ is holding onto 6 _Frag Grenades_ that have `One_Time_Use:` se
 If `true`, and the player is submerged in water, the weapon will be disabled. However, if the player is _not_ in water, the weapon will be functional. Please note that this does not _break_ the weapon as soon as the player is underwater.
 
 #### Make_Victim_Run_Commmand:
-Makes the victim run a command upon getting hit. Do _not_ provide the slash `/`.
+Makes the victim run a command upon getting hit. Do _not_ provide the slash `/`. Reminder: <A HREF="#variables">special variables</A> are supported.
 
 Example: `Make_Victim_Run_Commmand: clear|me I'm getting out of here|quit` will make the victim execute `/clear`, `/me I'm getting out of here` and `/quit` upon being hit.
 
 #### Make_Victim_Speak:
-Makes the victim say something upon getting hit.
+Makes the victim say something upon getting hit. Reminder: <A HREF="#variables">special variables</A> are supported.
 
 Example: `Make_Victim_Speak: Ow. <shooter> just shot me!` will make the victim say "Ow. (shooter's name) just shot me!" upon being hit.
 
 #### Run_Console_Command:
-Runs a console command. Works in the same way as `Make_Victim_Run_Commmand:`, except this time the commands are run by the console.
+Runs a console command. Works in the same way as `Make_Victim_Run_Commmand:`, except this time the commands are run by the console. Reminder: <A HREF="#variables">special variables</A> are supported.
 
 Example: A weapon with `Run_Console_Command: ban <victim> You've been slapped with the Ban Hammer!` will ban anyone that gets shot by this weapon.
