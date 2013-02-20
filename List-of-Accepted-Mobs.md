@@ -1,3 +1,4 @@
+## **░ List of accepted mobs (Minecraft 1.4.7)**
 ```Bat
 Blaze
 CaveSpider
@@ -30,4 +31,4 @@ Wither
 Wither_Skeleton
 Wolf
 Zombie
-Zombie_Villager```
+Zombie_Villager
