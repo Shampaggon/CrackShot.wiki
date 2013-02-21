@@ -285,7 +285,7 @@ The <A HREF="#itemID">ID</A> of the type of item being used as ammunition.
 #### Take_Ammo_Per_Shot:
 Whether or not ammunition should be taken from the shooter's inventory after each shot.
 
-Example: A weapon has `Ammo_Item_ID: 264` and `Take_Ammo_Per_Shot: true`. `264` is the ID for _Diamond_. On each shot, 1 _Diamond_ will be taken from the shooter's inventory. If the shooter has no diamonds, the weapon will not be able to be fired.
+Example: A weapon has `Ammo_Item_ID: 264` and `Take_Ammo_Per_Shot: true`. `264` is the <A HREF="#itemID">ID</A> for _Diamond_. On each shot, 1 _Diamond_ will be taken from the shooter's inventory. If the shooter has no diamonds, the weapon will not be able to be fired.
 
 #### Sounds_Out_Of_Ammo:
 The <A HREF="#sounds">sound(s)</A> played as soon as the final piece of ammunition is fired. In other words, as soon as the player's _inventory_ runs out of the specified ammunition, the sound(s) will be played.
@@ -439,7 +439,7 @@ Whether or not a store for this weapon is able to be created and purchased from.
 #### Price:
 Specify the <A HREF="#itemID">item-type</A> and amount required for a successful transaction.
 
-Example: A weapon named `Volleyball` has `Price: 266-12`. `266` is the ID for _Gold Ingot_, thus, purchasing a `Volleyball` from a store will cost 12 _Gold Ingots_.
+Example: A weapon named `Volleyball` has `Price: 266-12`. `266` is the <A HREF="#itemID">ID</A> for _Gold Ingot_, thus, purchasing a `Volleyball` from a store will cost 12 _Gold Ingots_.
 
 #### Sign_Gun_ID:
 This must be a _unique_ number from 1-999. There should not be more than one weapon in the configuration that shares the same `Sign_Gun_ID:` value.
