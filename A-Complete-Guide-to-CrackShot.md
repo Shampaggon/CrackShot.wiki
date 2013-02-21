@@ -2,7 +2,7 @@
 
 ### Other pages
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/Complete-List-of-Modules" target="_blank">Complete list of modules</a>
-* Default weapons
+* <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">Default weapons</a>
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Sounds" target="_blank">Sound types</a>
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Mobs" target="_blank">Mob types</a>
 
@@ -45,7 +45,7 @@
 * <A HREF="#extras">Extras</A>
 
 ## **░ Getting started** <A NAME="getting">
-This page should only be used as a reference! Attempting to read through all the modules from top to bottom won't be any different to reading a dictionary. I'd advise playing around with the weapons that are provided by default, as well as having a look at the <a href="https://github.com/Shampaggon/CrackShot/wiki/Complete-List-of-Modules" target="_blank">_complete list of modules_</a> and then using the <A HREF="#table_contents">_table of contents_</A> to navigate to the module you have interest in using.
+This page should only be used as a reference! Attempting to read through all the modules from top to bottom won't be any different to reading a dictionary. I'd advise playing around with the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">_weapons that are provided by default_</a>, as well as having a look at the <a href="https://github.com/Shampaggon/CrackShot/wiki/Complete-List-of-Modules" target="_blank">_complete list of modules_</a> and then using the <A HREF="#table_contents">_table of contents_</A> to navigate to the module you have interest in using.
 
 #### **Modules and nodes** <A NAME="colors">
 To keep your configuration looking clean, if you are not using a particular module or node, don't leave it sitting there. Remove it, and it won't be taken into account!
@@ -62,6 +62,8 @@ Whenever a node asks about _damage_, you must remember that 2 units of damage eq
 
 #### **Customizable sounds** <A NAME="sounds">
 _All sounds_ follow this format `SOUND-VOLUME-PITCH-DELAY`, where `SOUND` is the type of sound, `VOLUME` is a value from 0-2 that determines how loud the sound is, `PITCH` is a value from 0-2 that determines the pitch of the sound, and `DELAY` is the delay in ticks before the sound is played. By default, sounds have a `PITCH` and `VOLUME` of 1.
+
+View the <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Sounds" target="_blank">_complete list of sounds_</a> to determine which sound is right for you.
 
 #### **Strings | Special variables** <A NAME="variables">
 _All strings_, with the exception of custom death messages and region-check messages, can use four special variables which are automatically converted to their corresponding values upon use.
@@ -221,7 +223,7 @@ Trivia: In games like _Left 4 Dead 2_, you cannot aim down the sights of most we
 #### Enable:
 If enabled, allows multiple shots to be fired with a _single_ pull of the trigger.
 
-Note: Burst fire will need to be used for weapons with a very high rate of fire. See the default AK-47.
+Note: Burst fire will need to be used for weapons with a very high rate of fire. See the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">default</a> AK-47.
 
 #### Shots_Per_Burst:
 The amount of shots fired per burst.
@@ -556,7 +558,7 @@ Whether or not entities should be spawned should the projectile strike an enemy.
 The percentage chance that entities will be spawned upon impact with an enemy. Must be a value from 1-100, where 100 means a 100% chance of success.
 
 #### EntityType_Baby_Explode_Amount:
-Specify the entity type, whether or not it is a baby, whether or not it will explode upon death, and the amount. You can spawn more than one type of entity by separating them with a comma `,`.
+Specify the <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Mobs" target="_blank">entity type</a>, whether or not it is a baby, whether or not it will explode upon death, and the amount. You can spawn more than one type of entity by separating them with a comma `,`.
 
 Example: `EntityType_Baby_Explode_Amount: PIG-TRUE-TRUE-4` will spawn 4 baby pigs that explode upon death.
 
