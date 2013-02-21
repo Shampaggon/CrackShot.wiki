@@ -1,7 +1,7 @@
 ## **░ Table of contents** <A NAME="table_contents">
 
 ### Other pages
-* <a href="https://github.com/Shampaggon/CrackShot/wiki/Complete-List-of-Modules" target="_blank">Complete list of modules</a>
+* <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Modules" target="_blank">Complete list of modules</a>
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">Default weapons</a>
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Sounds" target="_blank">Sound types</a>
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Mobs" target="_blank">Mob types</a>
