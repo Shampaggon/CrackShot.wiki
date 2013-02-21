@@ -78,6 +78,31 @@ Example: A weapon has `Message_Shooter: You shot <victim> for <damage> damage! Y
 #### **Strings | Color codes** <A NAME="colors">
 _All strings_ in the configuration support _color codes_ `§<?>`. Be sure to make good use of it!
 
+    Code    Result
+
+    §0 	    Black
+	§1 	    Dark Blue
+	§2 	    Dark Green
+	§3 	    Dark Aqua
+	§4 	    Dark Red
+	§5 	    Purple
+	§6 	    Gold
+	§7 	    Gray
+	§8 	    Dark Gray
+	§9 	    Blue
+	§a 	    Green
+	§b 	    Aqua
+	§c 	    Red
+	§d 	    Light Purple
+	§e 	    Yellow
+	§f 	    White
+    §k 	    Obfuscated
+    §l 	    Bold
+    §m 	    Strikethrough
+    §n 	    Underline
+    §o 	    Italic
+    §r 	    Reset
+
 #### **Stackable values** <A NAME="stacks">
 In the examples below, you may come across `(...)` in things like `Sounds_Acquired: <sound>,(...)`, `Firework_Shoot: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)` and `Make_Victim_Run_Commmand: <command>|(...)`.
 
