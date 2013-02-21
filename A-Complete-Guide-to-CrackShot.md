@@ -104,11 +104,16 @@ _All strings_ in the configuration support _color codes_ `§<?>`. Be sure to mak
     §r 	    Reset
 
 #### **Stackable values** <A NAME="stacks">
-In the examples below, you may come across `(...)` in things like `Sounds_Acquired: <sound>,(...)`, `Firework_Shoot: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)` and `Make_Victim_Run_Commmand: <command>|(...)`.
+In the examples below, you may come across `(...)` in things like `Sounds_Acquired: <sound>,(...)`, `Firework_Shoot: <firework>,(...)` and `Make_Victim_Run_Commmand: <command>|(...)`.
 
 While at first glance it may appear a little bizarre, `(...)` simply means that the values are _stackable_. That is, _multiple values_ are supported.
 
-Example: `Sounds_Acquired: <sound1>,<sound2>,<sound3>`, `Firework_Shoot: <firework1>,<firework2>`, and `Make_Victim_Run_Commmand: <command1>|<command2>|<command3>` are all acceptable. Just pay extra care to the _separator_ that is required for these values; it will usually be either `,` or `|` unless otherwise specified.
+Examples:
+* `Sounds_Acquired: <sound1>,<sound2>,<sound3>`
+* `Firework_Shoot: <firework1>,<firework2>`
+* `Make_Victim_Run_Commmand: <command1>|<command2>|<command3>`
+
+These are all acceptable. Be sure to pay extra care to the _separator_ that is required for these values; it will usually be either `,` or `|` unless otherwise specified.
 
 ## **░ Weapon title** <A NAME="title">
     My_Little_Friend:
