@@ -14,9 +14,9 @@ By default, users can craft, buy, and use all weapons.
     crackshot.reloadplugin      - Permission to reload the plugin.
     crackshot.list              - Permission to list weapons.
     crackshot.get.all           - Permission to get any weapon.
-    crackshot.use.all           - Permission to use any weapon.
-    crackshot.craft.all         - Permission to craft any weapon.
-    crackshot.buy.all           - Permission to buy any weapon.
+    crackshot.use.all           - Permission to use any weapon.         (Default)
+    crackshot.craft.all         - Permission to craft any weapon.       (Default)
+    crackshot.buy.all           - Permission to buy any weapon.         (Default)
     crackshot.shops.all         - Permission to create and destroy stores for any weapon.
     crackshot.bypass.all        - Permission to bypass region-checks for any weapon.
 
