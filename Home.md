@@ -1,1 +1,1 @@
-###<a href="https://github.com/Shampaggon/CrackShot/wiki/Complete-List-of-Modules" target="_blank">The Complete Guide to CrackShot</a>
+###<a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot">The Complete Guide to CrackShot</a>
