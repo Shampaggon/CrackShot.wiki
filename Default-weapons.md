@@ -1,0 +1,305 @@
+## **░ All default weapons of CrackShot v0.8.0**
+#### Python (Revolver)
+    Python:
+        Item_Information:
+            Item_Name: §ePython
+            Item_Type: 104
+            Item_Lore: §eRevolver.|§eDeals bonus damage on headshots.
+            Sounds_Acquired: BAT_TAKEOFF-1-1-0
+        Shooting:
+            Cancel_Left_Click_Block_Damage: true
+            Delay_Between_Shots: 1
+            Projectile_Amount: 1
+            Projectile_Type: snowball
+            Projectile_Speed: 60
+            Projectile_Damage: 4
+            Bullet_Spread: 2
+            Sounds_Shoot: IRONGOLEM_HIT-2-2-0,ZOMBIE_METAL-2-2-0
+        Sneak:
+            Enable: true
+            No_Recoil: true
+            Bullet_Spread: 2
+        Reload:
+            Enable: true
+            Reload_Amount: 6
+            Reload_Duration: 45
+            Sounds_Reloading: LEVEL_UP-2-2-10,FIRE_IGNITE-2-2-38
+        Firearm_Action:
+            Type: revolver
+            Open_Duration: 5
+            Close_Duration: 5
+            Sound_Open: DOOR_OPEN-2-2-0
+            Sound_Close: DOOR_CLOSE-2-2-0
+        Abilities:
+            Reset_Hit_Cooldown: true
+        Hit_Events:
+            Enable: true
+            Sounds_Shooter: SHOOT_ARROW-2-2-0
+        Scope:
+            Enable: true
+            Zoom_Amount: 5
+            Zoom_Bullet_Spread: 0
+            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-2-2-0
+        Headshot:
+            Enable: true
+            Bonus_Damage: 2
+
+***
+
+#### Frag Grenade (Explosive)
+    Grenade:
+        Item_Information:
+            Item_Name: §eFrag Grenade
+            Item_Type: 402
+            Item_Lore: §eExplodes three seconds after launch.
+            Sounds_Acquired: BAT_TAKEOFF-1-1-0
+        Shooting:
+            Right_Click_To_Shoot: true
+            Projectile_Type: grenade
+            Grenade_Type: 46
+            Projectile_Speed: 10
+            Sounds_Shoot: FIRE_IGNITE-2-0-0
+        Explosions:
+            Enable: true
+            Explosion_No_Grief: true
+            Explosion_Radius: 4
+            Explosion_Incendiary: true
+            Explosion_Delay: 60
+        Extras:
+            One_Time_Use: true
+
+***
+
+#### Riot Shield (Protection device)
+    Riotshield:
+        Item_Information:
+            Item_Name: §eRiot Shield
+            Item_Type: 267
+            Item_Lore: §eRight-click to raise the shield.|§eBlocks all melee and ranged attacks.|§eIneffective against attacks from behind.
+            Sounds_Acquired: BAT_TAKEOFF-1-1-0
+        Riot_Shield:
+            Enable: true
+            Durability_Loss_Per_Hit: 10
+            Sounds_Blocked: GLASS-2-2-0
+            Sounds_Break: ITEM_BREAK-2-1-0
+
+***
+
+#### Olympia (Break-action shotgun)
+    Olympia:
+        Item_Information:
+            Item_Name: §eOlympia
+            Item_Type: 104
+            Item_Lore: §eDouble-barreled shotgun.|§eDeadly at close range.|§eIneffective at longer ranges.|§eFires incendiary ammo.
+            Sounds_Acquired: BAT_TAKEOFF-1-1-0
+        Shooting:
+            Cancel_Left_Click_Block_Damage: true
+            Delay_Between_Shots: 3
+            Recoil_Amount: 10
+            Projectile_Amount: 8
+            Projectile_Type: snowball
+            Projectile_Speed: 30
+            Projectile_Damage: 6
+            Projectile_Incendiary:
+                Enable: true
+                Duration: 80
+            Bullet_Spread: 3
+            Reset_Fall_Distance: true
+            Sounds_Shoot: ZOMBIE_WOOD-1-1-0,EXPLODE-2-2-0,GHAST_FIREBALL-2-1-0
+        Sneak:
+            Enable: true
+            No_Recoil: true
+            Bullet_Spread: 3
+        Reload:
+            Enable: true
+            Reload_Amount: 2
+            Reload_Bullets_Individually: true
+            Reload_Duration: 15
+            Sounds_Reloading: NOTE_STICKS-2-1-0,NOTE_SNARE_DRUM-2-6-1
+        Firearm_Action:
+            Type: break
+            Open_Duration: 10
+            Close_Duration: 15
+            Sound_Open: DOOR_OPEN-2-2-0
+            Sound_Close: DOOR_CLOSE-2-2-0
+        Abilities:
+            Reset_Hit_Cooldown: true
+            No_Fall_Damage: true
+        Hit_Events:
+            Enable: true
+            Sounds_Shooter: SHOOT_ARROW-2-2-0
+        Scope:
+            Enable: true
+            Zoom_Amount: 5
+            Zoom_Bullet_Spread: 3
+            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-2-2-0
+        Damage_Based_On_Flight_Time:
+            Enable: true
+            Bonus_Damage_Per_Tick: -1
+        Particles:
+            Enable: true
+            Particle_Player_Shoot: FLAMES-1
+
+***
+
+#### M40A3 (Bolt-action sniper rifle)
+    M40A3:
+        Item_Information:
+            Item_Name: §eM40A3
+            Item_Type: 104
+            Item_Lore: §eBolt-action sniper rifle.|§eDeals double damage on headshots.
+            Sounds_Acquired: BAT_TAKEOFF-1-1-0
+        Shooting:
+            Cancel_Left_Click_Block_Damage: true
+            Recoil_Amount: 5
+            Projectile_Amount: 1
+            Projectile_Type: snowball
+            Projectile_Speed: 60
+            Projectile_Damage: 10
+            Bullet_Spread: 3
+            Reset_Fall_Distance: true
+            Sounds_Shoot: BLAZE_HIT-2-1-0,EXPLODE-2-50-0
+        Sneak:
+            Enable: true
+            No_Recoil: true
+            Bullet_Spread: 3
+        Custom_Death_Message:
+            Normal: §e<victim> was sniped by <shooter>'s M40A3!
+        Reload:
+            Enable: true
+            Reload_Amount: 5
+            Reload_Bullets_Individually: true
+            Take_Ammo_On_Reload: false
+            Reload_Duration: 10
+            Sounds_Reloading: NOTE_STICKS-2-1-0
+        Firearm_Action:
+            Type: bolt
+            Open_Duration: 8
+            Close_Duration: 7
+            Sound_Open: NOTE_STICKS-2-0-0,PISTON_RETRACT-2-2-2
+            Sound_Close: PISTON_EXTEND-2-2-0
+        Headshot:
+            Enable: true
+            Sounds_Shooter: NOTE_PLING-2-2-0
+            Sounds_Victim: HURT-2-1-0
+        Abilities:
+            Reset_Hit_Cooldown: true
+            Knockback: 3
+        Particles:
+            Enable: true
+            Particle_Player_Shoot: BLOCK_BREAK-1
+        Fireworks:
+            Enable: true
+            Firework_Headshot: BALL_LARGE-TRUE-TRUE-80-200-10
+        Scope:
+            Enable: true
+            Night_Vision: true
+            Zoom_Amount: 5
+            Zoom_Bullet_Spread: 0
+            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-2-2-0
+        Hit_Events:
+            Enable: true
+            Sounds_Shooter: SHOOT_ARROW-2-2-0
+
+***
+
+#### Type 95 (Assault rifle)
+    Type95:
+        Item_Information:
+            Item_Name: §eType 95
+            Item_Type: 104
+            Item_Lore: §eSemi-automatic with three round burst fire.|§eGhast Tears are required for reloads.
+            Sounds_Acquired: BAT_TAKEOFF-1-1-0
+        Shooting:
+            Cancel_Left_Click_Block_Damage: true
+            Delay_Between_Shots: 7
+            Recoil_Amount: 1
+            Projectile_Amount: 1
+            Projectile_Type: snowball
+            Projectile_Speed: 80
+            Projectile_Damage: 4
+            Bullet_Spread: 3
+            Sounds_Shoot: ITEM_BREAK-2-2-2,NOTE_SNARE_DRUM-2-0-2
+        Sneak:
+            Enable: true
+            No_Recoil: true
+            Bullet_Spread: 2
+        Burstfire:
+            Enable: true
+            Shots_Per_Burst: 3
+            Delay_Between_Shots_In_Burst: 2
+        Ammo:
+            Enable: true
+            Ammo_Item_ID: 370
+            Sounds_Out_Of_Ammo: NOTE_PLING-2-2-0
+            Sounds_Shoot_With_No_Ammo: NOTE_STICKS-2-2-0
+        Reload:
+            Enable: true
+            Reload_Amount: 30
+            Take_Ammo_On_Reload: true
+            Reload_Duration: 40
+            Sounds_Reloading: FIRE_IGNITE-2-1-4,DOOR_OPEN-2-2-6,FIRE_IGNITE-2-1-36,HURT_FLESH-2-0-37,DOOR_CLOSE-2-2-38
+        Firearm_Action:
+            Type: slide
+            Close_Duration: 10
+            Sound_Close: PISTON_RETRACT-1-2-0,PISTON_RETRACT-1-2-2
+        Scope:
+            Enable: true
+            Zoom_Amount: 5
+            Zoom_Bullet_Spread: 0
+            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-2-2-0
+        Abilities:
+            Reset_Hit_Cooldown: true
+        Hit_Events:
+            Enable: true
+            Sounds_Shooter: SHOOT_ARROW-2-2-0
+
+***
+
+#### AK-47 (Assault rifle)
+    AK-47:
+        Item_Information:
+            Item_Name: §eAK-47
+            Item_Type: 104
+            Item_Lore: §eFully automatic with high power.|§eEffective at medium range.|§eControls are inverted.
+            Sounds_Acquired: BAT_TAKEOFF-1-1-0
+        Shooting:
+            Right_Click_To_Shoot: true
+            Cancel_Left_Click_Block_Damage: true
+            Delay_Between_Shots: 4
+            Recoil_Amount: 1
+            Projectile_Amount: 1
+            Projectile_Type: snowball
+            Projectile_Speed: 60
+            Projectile_Damage: 4
+            Bullet_Spread: 3
+            Sounds_Shoot: IRONGOLEM_HIT-2-2-0,SKELETON_HURT-2-2-0,ZOMBIE_WOOD-1-2-0
+        Sneak:
+            Enable: true
+            No_Recoil: true
+            Bullet_Spread: 2
+        Burstfire:
+            Enable: true
+            Shots_Per_Burst: 2
+            Delay_Between_Shots_In_Burst: 3
+        Reload:
+            Enable: true
+            Reload_Amount: 30
+            Take_Ammo_On_Reload: true
+            Reload_Duration: 40
+            Sounds_Out_Of_Ammo: ITEM_BREAK-2-1-0
+            Sounds_Reloading: FIRE_IGNITE-2-1-4,DOOR_OPEN-2-2-6,FIRE_IGNITE-2-1-36,HURT_FLESH-2-0-37,DOOR_CLOSE-2-2-38
+        Firearm_Action:
+            Type: slide
+            Close_Duration: 10
+            Sound_Close: PISTON_RETRACT-1-2-0,PISTON_RETRACT-1-2-3
+        Scope:
+            Enable: true
+            Zoom_Amount: 5
+            Zoom_Bullet_Spread: 0
+            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-2-2-0
+        Abilities:
+            Reset_Hit_Cooldown: true
+        Hit_Events:
+            Enable: true
+            Sounds_Shooter: SHOOT_ARROW-2-2-0
