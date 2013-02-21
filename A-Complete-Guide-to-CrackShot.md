@@ -211,6 +211,8 @@ If set to `true`, the player will experience no recoil while sneaking, that is, 
 #### Bullet_Spread:
 The spread of the projectiles fired while sneaking.
 
+Trivia: In games like _Left 4 Dead 2_, you cannot aim down the sights of most weapons. In order to improve accuracy, players will need to crouch while shooting. This is exactly what this node is provided for.
+
 ## **░ Burst fire** <A NAME="burst">
         Enable: <true/false>
         Shots_Per_Burst: <amount>
@@ -270,7 +272,7 @@ Whether or not reloading should be enabled for this weapon.
 #### Reload_Amount:
 This value essentially determines the _magazine capacity_ of the weapon. In other words, how many bullets can this weapon hold and fire before a reload is required? And how many bullets will be restored to the weapon upon a reload?
 
-Example: Consider the AK-47 from Call of Duty 4. It has a magazine size of 30 bullets. If one were to replicate that weapon, the value of `Reload_Amount:` would be `30`.
+Example: Consider the AK-47 from _Call of Duty 4._ It has a magazine size of 30 bullets. If one were to replicate that weapon, the value of `Reload_Amount:` would be `30`.
 
 #### Reload_Bullets_Individually:
 If set to `true`, will reload bullets one by one. This would generally be used for reloading shotguns, bolt-action rifles, revolvers etc.
@@ -558,7 +560,7 @@ Specify the entity type, whether or not it is a baby, whether or not it will exp
 
 Example: `EntityType_Baby_Explode_Amount: PIG-TRUE-TRUE-4` will spawn 4 baby pigs that explode upon death.
 
-Note: An entity that explodes upon death will create an explosion with a radius of 2 (half that of TNT).
+Note: An entity that explodes upon death will create an explosion with a radius of 2 (half that of TNT). Furthermore, setting _baby_ to _true_ on a _Creeper_ would turn that Creeper into a _Powered Creeper_.
 
 Trivia: Did you know that _zombies_ and _zombie pigmen_ have baby forms?
 
