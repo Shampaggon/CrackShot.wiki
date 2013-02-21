@@ -10,6 +10,8 @@
 
 ### Getting started
 * <A HREF="#getting">Getting started</A>
+* <A HREF="#modules">Modules and nodes</A>
+* <A HREF="#itemID">Item IDs</A>
 * <A HREF="#delay">Delays for dummies</A>
 * <A HREF="#damage">Damage for dummies</A>
 * <A HREF="#sounds">Customizable sounds</A>
@@ -49,10 +51,13 @@
 ## **░ Getting started** <A NAME="getting">
 This page should only be used as a reference! Attempting to read through all the modules from top to bottom won't be any different to reading a dictionary. I'd advise playing around with the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">_weapons that are provided by default_</a>, as well as having a look at the <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Modules" target="_blank">_complete list of modules_</a> and then using the <A HREF="#table_contents">_table of contents_</A> to navigate to the module you have interest in using.
 
-#### **Modules and nodes** <A NAME="colors">
+#### **Modules and nodes** <A NAME="modules">
 To keep your configuration looking clean, if you are not using a particular module or node, don't leave it sitting there. Remove it, and it won't be taken into account!
 
 Be aware that all _Bullet_Spread_ nodes will default to 0 if no value is provided. Thus, a value should always be provided for `Bullet_Spread:` and `Zoom_Bullet_Spread:`, unless a bullet spread of 0 is what you are looking for.
+
+#### **Item IDs** <A NAME="itemID">
+Unsure of what the ID of a particular item is? I like to refer this <a href="http://www.minecraftinfo.com/IDList.htm" target="_blank">_fantastic website_</a>. It updates whenever new content is introduced, so it is essentially _always_ up to date.
 
 #### **Delays for dummies** <A NAME="delay">
 _All delays_ in the configuration are in _ticks_. 20 ticks equate to 1 second.
@@ -136,10 +141,10 @@ With the title specified, it's time to move onto the modules! Let's walk through
 #### Item_Name:
 The item's _display name_ - the name that the players will see when selecting this item. It is highly recommended that you color the item's name, not only to make it look much fancier, but to prevent players from attempting to replicate weapons by renaming items with anvils!
 
-Example: By using the color-code for _yellow_ `§e`, you can color an item's name: `§eA yellow display name`
+Example: By using the <A HREF="#colors">color-code</A> for _yellow_ `§e`, you can color an item's name: `§eA yellow display name`
 
 #### Item_Type:
-The _ID_ of the item's type. For example, if you would like the item to be a _Bone_, you would put `Item_Type:352`.
+The <A HREF="#itemID">_ID_</A> of the item's type. For example, if you would like the item to be a _Bone_, you would put `Item_Type:352`.
 
 #### Item_Lore:
 The item's description. This is what players will see when hovering their mouse over the item. To indicate a new line, use a vertical bar `|`.
@@ -147,7 +152,7 @@ The item's description. This is what players will see when hovering their mouse 
 Example: `Item_Name: §eThis is line one.|§eThis is line two.|§eThis is line three.`
 
 #### Enchantment_To_Check:
-Allows customized weapons to be brought into arenas run by plugins such as MobArena and PVPArena. An item with this particular enchantment will be automatically converted to its respective weapon, given that its item-ID matches as well.
+Allows customized weapons to be brought into arenas run by plugins such as MobArena and PVPArena. An item with this particular enchantment will be automatically converted to its respective weapon, given that its <A HREF="#itemID">item-ID</A> matches as well.
 
 Example: The configuration for a particular weapon named _Chuck Norris_ has `Enchantment_To_Check: DAMAGE_ALL-2` and `Item_Type: 352`. Any item that has an item-ID of 352 _as well_ as a level 2 Sharpness (DAMAGE_ALL) enchantment will be automatically converted to _Chuck Norris_ upon use.
 
@@ -205,7 +210,7 @@ There are four values that you can input: `snowball`, `egg`, `arrow` and `grenad
 Note: When a grenade _explodes_, it will use the settings defined in the `Explosions:` and `Lightning:` modules to determine what it will do.
 
 #### Grenade_Type:
-A value is only necessary if `Projectile_Type:` is set to `grenade`, and will represent the item-ID of the dropped item.
+A value is only necessary if `Projectile_Type:` is set to `grenade`, and will represent the <A HREF="#itemID">item-ID</A> of the dropped item.
 
 #### Remove_Arrows_On_Impact:
 If `Projectile_Type:` is set to `arrow`, arrows will be removed _immediately_ upon impact. After all, nobody likes swimming in arrows, especially if a machine-gun has been customized to fire them.
@@ -217,7 +222,7 @@ The speed of the fired projectile(s). A value from 0-100 is recommended. Anythin
 The amount of <A HREF="#damage">damage</A> each bullet will deal.
 
 #### Projectile_Incendiary:
-Incendiary projectiles will light victims on fire. Provide a duration that determines how long the victims should stay alight for, given that `Enable:` is set to `true`.
+Incendiary projectiles will light victims on fire. Provide a <A HREF="#delay">duration</A> that determines how long the victims should stay alight for, given that `Enable:` is set to `true`.
 
 #### Bullet_Spread:
 Remember, this is not _accuracy_, this is _spread_. The closer this value is to 0, the more accurate the fired projectiles will be. _A value from 0-10 is recommended._ Input anything above 10 and the bullet would probably fly out the back of the barrel and hit you in the face.
@@ -275,7 +280,7 @@ The <A HREF="#delay">delay</A> between each shot in the burst.
 Whether or not ammunition should be taken into account.
 
 #### Ammo_Item_ID:
-The ID of the type of item being used as ammunition.
+The <A HREF="#itemID">ID</A> of the type of item being used as ammunition.
 
 #### Take_Ammo_Per_Shot:
 Whether or not ammunition should be taken from the shooter's inventory after each shot.
@@ -432,7 +437,7 @@ The <A HREF="#sounds">sound(s)</A> played when the shield runs out of durability
 Whether or not a store for this weapon is able to be created and purchased from.
 
 #### Price:
-Specify the item-type and amount required for a successful transaction.
+Specify the <A HREF="#itemID">item-type</A> and amount required for a successful transaction.
 
 Example: A weapon named `Volleyball` has `Price: 266-12`. `266` is the ID for _Gold Ingot_, thus, purchasing a `Volleyball` from a store will cost 12 _Gold Ingots_.
 
@@ -455,7 +460,7 @@ If `true`, allows the weapon to be crafted using the custom recipe provided by t
 Do the items need to be placed in certain slots for this to work (shaped)? Or can they be placed anywhere (not shaped)? For the latter, you would have `Shaped: false`.
 
 #### Ingredients:
-The ingredients, with each slot (from 1-9) containing a certain amount of an item.
+The ingredients, with each slot (from 1-9) containing a certain amount of an <A HREF="#itemID">item</A>.
 
 ![alt text](http://img820.imageshack.us/img820/9591/craftingexample.png "Custom crafting recipe")
 
@@ -791,7 +796,7 @@ The firework effect(s) spawned at the victim when a backstab is delivered.
         No_Fall_Damage: <true/false>
 
 #### Bonus_Drops:
-Killing mobs with this weapon will cause them to drop the item(s) specified. Bonus drops only apply to mobs, not players.
+Killing mobs with this weapon will cause them to drop the <A HREF="#itemID">item(s)</A> specified. Bonus drops only apply to mobs, not players.
 
 Uses: This ability can be used in conjunction with arena plugins such as MobArena for _Nazi Zombies_ styled arenas, where zombies are killed for their gold ingots, which are then used to purchase better weapons through weapon stores.
 
