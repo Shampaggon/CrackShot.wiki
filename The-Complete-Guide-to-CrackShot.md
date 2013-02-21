@@ -345,7 +345,7 @@ Input one out of the total six accepted values below. Specifying a firearm-actio
 
 `slide` - Introduces the _slide mechanism_. The weapon will have two states: unlocked `■` and locked `□`. If the weapon runs out of ammo, the slide `■` will lock back `□`. In order to shoot again, the weapon will not only need to be reloaded, but it will need to have the slide released as well, which will place it back into its original position `■`. Suitable for pistols and other semi-automatic/fully-automatic firearms.
 
-`bolt` or `lever` - Bolt-action or lever-action. Introduces three states to the weapon: bullet in firing chamber `■`, shell in firing chamber `□`, and empty firing chamber `_`. Every time a bullet is fired, the bolt/lever is opened and closed to re-chamber a new round. The weapon can only be reloaded when the bolt/lever is in the _open_ position `_`.
+`bolt` or `lever` - Bolt-action or lever-action. Introduces three states to the weapon: bullet in firing chamber `■`, fired bullet in firing chamber `□`, and empty firing chamber `_`. Every time a bullet is fired, the bolt/lever is opened and closed to re-chamber a new round. Furthermore, the weapon can only be reloaded when the bolt/lever is in the _open_ position `_`.
 
 `pump` - Pump-action. Exactly the same as `bolt` and `lever` except the weapon does not have to be opened `_` for a reload to occur. Suitable for shotguns.
 
