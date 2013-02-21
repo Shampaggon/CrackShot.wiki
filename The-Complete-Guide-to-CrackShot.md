@@ -2,6 +2,7 @@
 
 ### Other pages
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/Installation" target="_blank">Installing CrackShot</a>
+* <a href="https://github.com/Shampaggon/CrackShot/wiki/Commands-and-Permissions" target="_blank">Commands and permissions</a>
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Modules" target="_blank">Complete list of modules</a>
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">Default weapons</a>
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Sounds" target="_blank">Sound types</a>
