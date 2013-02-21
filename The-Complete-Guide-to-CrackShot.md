@@ -45,7 +45,7 @@
 * <A HREF="#extras">Extras</A>
 
 ## **░ Getting started** <A NAME="getting">
-This page should only be used as a reference! Attempting to read through all the modules from top to bottom won't be any different to reading a dictionary. I'd advise playing around with the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">_weapons that are provided by default_</a>, as well as having a look at the <a href="https://github.com/Shampaggon/CrackShot/wiki/Complete-List-of-Modules" target="_blank">_complete list of modules_</a> and then using the <A HREF="#table_contents">_table of contents_</A> to navigate to the module you have interest in using.
+This page should only be used as a reference! Attempting to read through all the modules from top to bottom won't be any different to reading a dictionary. I'd advise playing around with the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">_weapons that are provided by default_</a>, as well as having a look at the <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Modules" target="_blank">_complete list of modules_</a> and then using the <A HREF="#table_contents">_table of contents_</A> to navigate to the module you have interest in using.
 
 #### **Modules and nodes** <A NAME="colors">
 To keep your configuration looking clean, if you are not using a particular module or node, don't leave it sitting there. Remove it, and it won't be taken into account!
