@@ -15,7 +15,6 @@ MushroomCow
 Ocelot
 Pig
 PigZombie
-Powered_Creeper
 Sheep
 Silverfish
 Skeleton
@@ -23,6 +22,7 @@ Slime
 Snowman
 Spider
 Squid
+Tamed_Wolf
 Villager
 Witch
 Wither
