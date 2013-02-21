@@ -1,5 +1,5 @@
 ## **░ All modules for CrackShot v0.8.0**
-Any particular node or module you would like to read more about? Visit the <a href="https://github.com/Shampaggon/CrackShot/wiki/Installation" target="_blank">_complete guide to CrackShot_</a> for everything that exists in the configuration file.
+Any particular node or module you would like to read more about? Visit the <a href="https://github.com/Shampaggon/CrackShot/wiki/Installation" target="_blank">_complete guide to CrackShot_</a> for information on everything that exists in the configuration file.
 
     Weapon_Title:
         Item_Information:
