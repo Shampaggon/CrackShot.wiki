@@ -1,4 +1,4 @@
-## **░ All the accepted sounds of Minecraft 1.4.7**
+## **░ All accepted sounds of Minecraft 1.4.7**
 
 ```AMBIENCE_CAVE
            
