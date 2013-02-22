@@ -85,7 +85,7 @@ Example: A weapon has `Message_Shooter: "You shot <victim> for <damage> damage! 
 #### **Strings | Color codes** <A NAME="colors">
 _All strings_ in the configuration support _color codes_ `&<?>`. Be sure to make good use of it!
 
-Note: If a color-code is used in a particular string, that string _must_ be surrounded by quotes! For example, this will work - `Message_Victim: "&eWhy, hello there."`, but this will _not_ - `Message_Victim: &eWhy, hello there.`
+Note: If a color-code is used in a particular string, that entire string _must_ be surrounded by quotes! For example, this will work - `Message_Victim: "&eWhy, hello there."`, but this will _not_ - `Message_Victim: &eWhy, hello there.`
 
     Code    Result
 
@@ -869,7 +869,7 @@ Example: `Make_Victim_Run_Commmand: clear|me I'm getting out of here|quit` will 
 #### Make_Victim_Speak:
 Makes the victim say something upon getting hit. Reminder: <A HREF="#variables">special variables</A> are supported.
 
-Example: `Make_Victim_Speak: Ow. <shooter> just shot me!` will make the victim say "Ow. (shooter's name) just shot me!" upon being hit.
+Example: `Make_Victim_Speak: "Ow. <shooter> just shot me!"` will make the victim say "Ow. (shooter's name) just shot me!" upon being hit.
 
 #### Run_Console_Command:
 Runs a console command. Works in the same way as `Make_Victim_Run_Commmand:`, except this time the commands are run by the console. Reminder: <A HREF="#variables">special variables</A> are supported.
