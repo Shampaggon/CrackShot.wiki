@@ -158,6 +158,31 @@ Allows customized weapons to be brought into arenas run by plugins such as MobAr
 
 Example: The configuration for a particular weapon named _Chuck Norris_ has `Enchantment_To_Check: DAMAGE_ALL-2` and `Item_Type: 352`. Any item that has an item-ID of 352 _as well_ as a level 2 Sharpness (DAMAGE_ALL) enchantment will be automatically converted to _Chuck Norris_ upon use.
 
+    List of enchantments:
+    
+    ARROW_DAMAGE
+    ARROW_FIRE
+    ARROW_INFINITE
+    ARROW_KNOCKBACK
+    DAMAGE_ALL
+    DAMAGE_ARTHROPODS
+    DAMAGE_UNDEAD
+    DIG_SPEED
+    DURABILITY
+    FIRE_ASPECT
+    KNOCKBACK
+    LOOT_BONUS_BLOCKS
+    LOOT_BONUS_MOBS
+    OXYGEN
+    PROTECTION_ENVIRONMENTAL
+    PROTECTION_EXPLOSIONS
+    PROTECTION_FALL
+    PROTECTION_FIRE
+    PROTECTION_PROJECTILE
+    SILK_TOUCH
+    THORNS
+    WATER_WORKER
+
 #### Sounds_Acquired:
 The <A HREF="#sounds">sound(s)</A> heard whenever a player either _spawns_ this item using `/shot get`, or purchases it through a sign shop.
 
