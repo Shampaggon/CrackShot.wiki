@@ -83,32 +83,32 @@ _All strings_, with the exception of custom death messages and region-check mess
 Example: A weapon has `Message_Shooter: You shot <victim> for <damage> damage! Your name is <shooter>!` in the `Hit_Events:` module. Using this weapon, a player named _MrDerp_ shoots another player named _Bieber_ for 20 damage. The message _MrDerp_ receives will be: "You shot Bieber for 20 damage! Your name is MrDerp!".
 
 #### **Strings | Color codes** <A NAME="colors">
-_All strings_ in the configuration support _color codes_ `§<?>`. Be sure to make good use of it!
+_All strings_ in the configuration support _color codes_ `&<?>`. Be sure to make good use of it!
 
     Code    Result
 
-    §0 	    Black
-	§1 	    Dark Blue
-	§2 	    Dark Green
-	§3 	    Dark Aqua
-	§4 	    Dark Red
-	§5 	    Purple
-	§6 	    Gold
-	§7 	    Gray
-	§8 	    Dark Gray
-	§9 	    Blue
-	§a 	    Green
-	§b 	    Aqua
-	§c 	    Red
-	§d 	    Light Purple
-	§e 	    Yellow
-	§f 	    White
-    §k 	    Obfuscated
-    §l 	    Bold
-    §m 	    Strikethrough
-    §n 	    Underline
-    §o 	    Italic
-    §r 	    Reset
+    &0 	    Black
+	&1 	    Dark Blue
+	&2 	    Dark Green
+	&3 	    Dark Aqua
+	&4 	    Dark Red
+	&5 	    Purple
+	&6 	    Gold
+	&7 	    Gray
+	&8 	    Dark Gray
+	&9 	    Blue
+	&a 	    Green
+	&b 	    Aqua
+	&c 	    Red
+	&d 	    Light Purple
+	&e 	    Yellow
+	&f 	    White
+    &k 	    Obfuscated
+    &l 	    Bold
+    &m 	    Strikethrough
+    &n 	    Underline
+    &o 	    Italic
+    &r 	    Reset
 
 #### **Stackable values** <A NAME="stacks">
 In the examples below, you may come across `(...)` in things like `Sounds_Acquired: <sound>,(...)`, `Firework_Shoot: <firework>,(...)` and `Make_Victim_Run_Commmand: <command>|(...)`.
@@ -141,7 +141,7 @@ With the title specified, it's time to move onto the modules! Let's walk through
 #### Item_Name:
 The item's _display name_ - the name that the players will see when selecting this item. It is highly recommended that you color the item's name, not only to make it look much fancier, but to prevent players from attempting to replicate weapons by renaming items with anvils!
 
-Example: By using the <A HREF="#colors">color-code</A> for _yellow_ `§e`, you can color an item's name: `§eA yellow display name`
+Example: By using the <A HREF="#colors">color-code</A> for _yellow_ `&e`, you can color an item's name: `&eA yellow display name`
 
 #### Item_Type:
 The <A HREF="#itemID">_ID_</A> of the item's type. For example, if you would like the item to be a _Bone_, you would put `Item_Type:352`.
@@ -149,7 +149,7 @@ The <A HREF="#itemID">_ID_</A> of the item's type. For example, if you would lik
 #### Item_Lore:
 The item's description. This is what players will see when hovering their mouse over the item. To indicate a new line, use a vertical bar `|`.
 
-Example: `Item_Name: §eThis is line one.|§eThis is line two.|§eThis is line three.`
+Example: `Item_Name: &eThis is line one.|&eThis is line two.|&eThis is line three.`
 
 #### Enchantment_To_Check:
 Allows customized weapons to be brought into arenas run by plugins such as MobArena and PVPArena. An item with this particular enchantment will be automatically converted to its respective weapon, given that its <A HREF="#itemID">item-ID</A> matches as well.
