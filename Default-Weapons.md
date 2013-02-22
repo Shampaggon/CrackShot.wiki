@@ -2,9 +2,9 @@
 #### Python (Revolver)
     Python:
         Item_Information:
-            Item_Name: §ePython
+            Item_Name: "&ePython"
             Item_Type: 104
-            Item_Lore: §eRevolver.|§eDeals bonus damage on headshots.
+            Item_Lore: "&eRevolver.|&eDeals bonus damage on headshots."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Cancel_Left_Click_Block_Damage: true
@@ -49,9 +49,9 @@
 #### Frag Grenade (Explosive)
     Grenade:
         Item_Information:
-            Item_Name: §eFrag Grenade
+            Item_Name: "&eFrag Grenade"
             Item_Type: 402
-            Item_Lore: §eExplodes three seconds after launch.
+            Item_Lore: "&eExplodes three seconds after launch."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Right_Click_To_Shoot: true
@@ -73,9 +73,9 @@
 #### Riot Shield (Protection device)
     Riotshield:
         Item_Information:
-            Item_Name: §eRiot Shield
+            Item_Name: "&eRiot Shield"
             Item_Type: 267
-            Item_Lore: §eRight-click to raise the shield.|§eBlocks all melee and ranged attacks.|§eIneffective against attacks from behind.
+            Item_Lore: "&eRight-click to raise the shield.|&eBlocks all melee and ranged attacks.|&eIneffective against attacks from behind."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Riot_Shield:
             Enable: true
@@ -88,9 +88,9 @@
 #### Olympia (Break-action shotgun)
     Olympia:
         Item_Information:
-            Item_Name: §eOlympia
+            Item_Name: "&eOlympia"
             Item_Type: 104
-            Item_Lore: §eDouble-barreled shotgun.|§eDeadly at close range.|§eIneffective at longer ranges.|§eFires incendiary ammo.
+            Item_Lore: "&eDouble-barreled shotgun.|&eDeadly at close range.|&eIneffective at longer ranges.|&eFires incendiary ammo."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Cancel_Left_Click_Block_Damage: true
@@ -145,9 +145,9 @@
 #### M40A3 (Bolt-action sniper rifle)
     M40A3:
         Item_Information:
-            Item_Name: §eM40A3
+            Item_Name: "&eM40A3"
             Item_Type: 104
-            Item_Lore: §eBolt-action sniper rifle.|§eDeals double damage on headshots.
+            Item_Lore: "&eBolt-action sniper rifle.|&eDeals double damage on headshots."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Cancel_Left_Click_Block_Damage: true
@@ -164,7 +164,7 @@
             No_Recoil: true
             Bullet_Spread: 3
         Custom_Death_Message:
-            Normal: §e<victim> was sniped by <shooter>'s M40A3!
+            Normal: "&e<victim> was sniped by <shooter>'s M40A3!"
         Reload:
             Enable: true
             Reload_Amount: 5
@@ -180,6 +180,7 @@
             Sound_Close: PISTON_EXTEND-2-2-0
         Headshot:
             Enable: true
+            Bonus_Damage: 10
             Sounds_Shooter: NOTE_PLING-2-2-0
             Sounds_Victim: HURT-2-1-0
         Abilities:
@@ -206,9 +207,9 @@
 #### Type 95 (Assault rifle)
     Type95:
         Item_Information:
-            Item_Name: §eType 95
+            Item_Name: "&eType 95"
             Item_Type: 104
-            Item_Lore: §eSemi-automatic with three round burst fire.|§eGhast Tears are required for reloads.
+            Item_Lore: "&eSemi-automatic with three round burst fire.|&eGhast Tears are required for reloads."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Cancel_Left_Click_Block_Damage: true
@@ -259,9 +260,9 @@
 #### AK-47 (Assault rifle)
     AK-47:
         Item_Information:
-            Item_Name: §eAK-47
+            Item_Name: "&eAK-47"
             Item_Type: 104
-            Item_Lore: §eFully automatic with high power.|§eEffective at medium range.|§eControls are inverted.
+            Item_Lore: "&eFully automatic with high power.|&eEffective at medium range.|&eControls are inverted."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Right_Click_To_Shoot: true
