@@ -444,10 +444,10 @@ Specify the <A HREF="#itemID">item-type</A> and amount required for a successful
 Example: A weapon named `Volleyball` has `Price: 266-12`. `266` is the <A HREF="#itemID">ID</A> for _Gold Ingot_, thus, purchasing a `Volleyball` from a store will cost 12 _Gold Ingots_.
 
 #### Sign_Gun_ID:
-This must be a _unique_ number from 1-99. There should not be more than one weapon in the configuration that shares the same `Sign_Gun_ID:` value.
+This must be a _unique_ number from 1-999. There should not be more than one weapon in the configuration that shares the same `Sign_Gun_ID:` value.
 
 #### Setting up a store:
-Simply place a sign. In the first line, type `[CS]<number>`, where `<number>` is the weapon's `Sign_Gun_ID:` value. As long as this first line is correct, and the player has permission to create a store, the player will be receive a `Shop successfully created` message when the sign has been finalized. You may type _anything_ in the 2nd, 3rd and 4th line.
+Simply place a sign. In the first line, type `[CS]<number>`, where `<number>` is the weapon's `Sign_Gun_ID:` value (_a value between 1-999_). As long as this first line is correct, and the player has permission to create a store, the player will be receive a `Shop successfully created` message when the sign has been finalized. You may type _anything_ in the 2nd, 3rd and 4th line.
 
 Note: Players in creative-mode cannot purchase from stores. In order to remove a shop sign, you must be in creative-mode, and you must have the permission to do so - `crackshot.store.<weapon>/all`.
 
