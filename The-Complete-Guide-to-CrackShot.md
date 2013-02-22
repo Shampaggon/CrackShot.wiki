@@ -324,7 +324,7 @@ Similar to the `Take_Ammo_Per_Shot` node of the `Ammo` module. Setting this to `
 Note: This node depends on the information provided in the `Ammo` module.
 
 #### Reload_Duration:
-The amount of time in ticks it will take to completely reload the weapon.
+The amount of time in <A HREF="#delay">ticks</A> it will take to completely reload the weapon.
 
 #### Sounds_Out_Of_Ammo:
 The <A HREF="#sounds">sound(s)</A> played as soon as the ammo-reading on the weapon hits 0. 
@@ -354,10 +354,10 @@ Input one out of the total six accepted values below. Specifying a firearm-actio
 `break` or `revolver` - Upon reload, the weapon must be opened `□` and then closed `■` after the reload is complete. Suitable for, as you would have guessed, break-action shotguns, "noob-tubes" and revolvers.
 
 #### Open_Duration:
-The duration of the (bolt/lever/pump/...) opening. Not needed for `slide`.
+The <A HREF="#delay">duration</A> of the (bolt/lever/pump/...) opening. Not needed for `slide`.
 
 #### Close_Duration:
-The duration of the (bolt/lever/pump/slide/...) closing.
+The <A HREF="#delay">duration</A> of the (bolt/lever/pump/slide/...) closing.
 
 #### Sound_Open:
 The <A HREF="#sounds">sound(s)</A> of the (...) opening.
@@ -709,7 +709,7 @@ Specify the event(s) upon which potion effects will be given. `head` for headsho
 Example: A weapon has `Activation: back,crit`. Potion-effects will only be given out if the shooter scores either a backstab or a critical hit.
 
 #### Potion_Effect_Shooter:
-The potion effect that will be given to the _shooter_ upon activation. Specify a potion type, followed by the duration of the effect in ticks, followed by the level. Note that a _level_ of 0 equates to a level 1 potion effect! That means if you input a value of 2 for _level_, the potion effect will be a level III potion effect.
+The potion effect that will be given to the _shooter_ upon activation. Specify a potion type, followed by the duration of the effect in <A HREF="#delay">ticks</A>, followed by the level. Note that a _level_ of 0 equates to a level 1 potion effect! That means if you input a value of 2 for _level_, the potion effect will be a level III potion effect.
 
 Example: `Potion_Effect_Victim: SLOW-1200-2,BLINDNESS-60-0` would mean the victim will receive a _Slow III_ potion effect for 60 seconds, and a _Blindness I_ potion effect for 3 seconds.
 
