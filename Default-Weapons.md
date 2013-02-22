@@ -211,6 +211,10 @@
             Item_Type: 104
             Item_Lore: "&eSemi-automatic with three round burst fire.|&eGhast Tears are required for reloads."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
+        SignShops:
+            Enable: true
+            Price: 266-10
+            Sign_Gun_ID: 95
         Shooting:
             Cancel_Left_Click_Block_Damage: true
             Delay_Between_Shots: 7
