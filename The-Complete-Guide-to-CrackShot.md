@@ -378,6 +378,8 @@ Input one out of the total six accepted values below. Specifying a firearm-actio
 
 `break` or `revolver` - Upon reload, the weapon must be opened `□` and then closed `■` after the reload is complete. Suitable for, as you would have guessed, break-action shotguns, "noob-tubes" and revolvers.
 
+Note: Selecting `pump`, `bolt`, or `lever` will completely switch over to the <A HREF="#delay">delays</A> provided in `Open_Duration` and `Close_Duration`, overriding any value provided in `Delay_Between_Shots:`.
+
 #### Open_Duration:
 The <A HREF="#delay">duration</A> of the (bolt/lever/pump/...) opening. Not needed for `slide`.
 
