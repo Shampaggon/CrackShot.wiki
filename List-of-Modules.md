@@ -3,6 +3,8 @@ Take a deep breath. This is the _complete list of modules_, and should only be u
 
 Any particular node or module you would like to read more about? Visit the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot" target="_blank">_complete guide to CrackShot_</a> for information on everything that exists in the configuration file.
 
+Note: Newly added nodes will be shown in **bold**.
+
     Weapon_Title:
         Item_Information:
             Item_Name:
@@ -106,6 +108,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
         Particles:
             Enable:
             Particle_Player_Shoot:
+            **Particle_Impact_Anything:**
             Particle_Hit:
             Particle_Headshot:
             Particle_Critical:
