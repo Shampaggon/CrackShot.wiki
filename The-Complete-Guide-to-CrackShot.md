@@ -495,7 +495,7 @@ The ingredients, with each slot (from 1-9) containing a certain amount of an <A 
 
 ![alt text](http://img820.imageshack.us/img820/9591/craftingexample.png "Custom crafting recipe")
 
-Example: Given that `Shaped:` is `true`, The recipe for the image above would be: `Ingredients: 261-1,307-1,12-1,1-1,357-1,58-1,3-1,86-1,352-1`.
+Example: Given that `Shaped:` is `true`, the recipe for the image above would be: `Ingredients: 261-1,307-1,12-1,1-1,357-1,58-1,3-1,86-1,352-1`.
 
 ## **░ Region checks** <A NAME="regions">
     Region_Check:
