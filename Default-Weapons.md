@@ -139,6 +139,7 @@
         Particles:
             Enable: true
             Particle_Player_Shoot: FLAMES-1
+            Particle_Impact_Anything: BLOCK_BREAK-51
 
 ***
 
