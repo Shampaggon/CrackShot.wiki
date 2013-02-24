@@ -747,6 +747,7 @@ The potion effect that will be given to the _victim_ upon activation. Works in t
     Particles:
         Enable: <true/false>
         Particle_Player_Shoot: <particle-effect>,(...)
+        Particle_Impact_Anything: <particle-effect>,(...)
         Particle_Hit: <particle-effect>,(...)
         Particle_Headshot: <particle-effect>,(...)
         Particle_Critical: <particle-effect>,(...)
@@ -777,6 +778,9 @@ The particle effect(s) spawned at the player upon shooting.
 
 #### Particle_Hit:
 The particle effect(s) spawned at the victim upon impact.
+
+#### Particle_Impact_Anything:
+The particle effect(s) spawned at the point of impact. Not to be confused with `Particle_Hit:`, which only activates when a projectile strikes an entity.
 
 #### Particle_Headshot:
 The particle effect(s) spawned at the victim when a headshot is delivered.
