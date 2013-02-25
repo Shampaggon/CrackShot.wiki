@@ -9,6 +9,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Item_Type:
             Item_Lore:
             Enchantment_To_Check:
+            Skip_Name_Check:  (New! Added in v0.85)
             Sounds_Acquired:
             Hidden_From_List:
         SignShops:
