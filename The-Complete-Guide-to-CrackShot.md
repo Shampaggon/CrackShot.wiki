@@ -136,6 +136,7 @@ Example: To spawn the weapon above, one would type `/shot get my_little_friend`.
         Item_Type: <itemID>
         Item_Lore: <line1>|<line2>|<line3>|<line4> ... |<line9001>
         Enchantment_To_Check: <enchantment>-<level>
+        Skip_Name_Check: <true/false>
         Sounds_Acquired: <sound>,(...)
         Hidden_From_List: <true/false>
 With the title specified, it's time to move onto the modules! Let's walk through each node in _Item_Information_.
@@ -182,6 +183,11 @@ Example: The configuration for a particular weapon named _Chuck Norris_ has `Enc
     SILK_TOUCH
     THORNS
     WATER_WORKER
+
+#### Skip_Name_Check:
+If set to `true`, works in the same way as `Enchantment_To_Check:`. _All_ items with the ID specified in `Item_Type` will be automatically converted into its respective weapon, given that its name does not match the names of any other weapon in the configuration.
+
+Example: A weapon named _Fishy_ has `Item_Type: 349` and `Skip_Name_Check: true`. `349` is the ID for _Raw Fish_. Any _Raw Fish_ that does not have a name matching any other gun in the configuration file will be automatically converted to _Fishy_.
 
 #### Sounds_Acquired:
 The <A HREF="#sounds">sound(s)</A> heard whenever a player either _spawns_ this item using `/shot get`, or purchases it through a sign shop.
