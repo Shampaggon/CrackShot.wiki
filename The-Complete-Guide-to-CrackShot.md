@@ -185,7 +185,7 @@ Example: The configuration for a particular weapon named _Chuck Norris_ has `Enc
     WATER_WORKER
 
 #### Skip_Name_Check:
-If set to `true`, works in the same way as `Enchantment_To_Check:`. _All_ items with the ID specified in `Item_Type` will be automatically converted into its respective weapon, given that its name does not match the names of any other weapon in the configuration.
+If set to `true`, works in a similar fashion to `Enchantment_To_Check:`. _All_ items with the ID specified in `Item_Type` will be automatically converted, given that its name does not match the names of any other weapon in the configuration.
 
 Example: A weapon named _Fishy_ has `Item_Type: 349` and `Skip_Name_Check: true`. `349` is the ID for _Raw Fish_. Any _Raw Fish_ that does not have a name matching any other gun in the configuration file will be automatically converted to _Fishy_.
 
