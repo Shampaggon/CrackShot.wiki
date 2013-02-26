@@ -690,7 +690,7 @@ Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The we
         On_Impact_With_Anything: <true/false>
 
 #### Enable:
-If `true`, the projectile will cause an explosion. If the projectile-type is set to `grenade`, this module will be relied upon for the grenade's detonation.
+If `true`, the projectile will cause an explosion. This module applies to _all_ projectiles, _especially_ grenades, which will rely on this module for the grenade's detonation.
 
 Note: These explosions are compatible with all region-protection plugins such as WorldGuard, Factions, and Towny. If a projectile lands in a region where explosions are disabled, it _will_ be cancelled.
 
