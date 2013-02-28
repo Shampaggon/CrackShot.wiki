@@ -392,7 +392,7 @@ Input one out of the total six accepted values below. Specifying a firearm-actio
 Note: Selecting `pump`, `bolt`, or `lever` will use the <A HREF="#delay">delays</A> provided in `Open_Duration` and `Close_Duration` to determine the weapon's rate of fire _instead_ of the value provided in `Delay_Between_Shots:`.
 
 #### Open_Duration:
-The <A HREF="#delay">duration</A> of the (bolt/lever/pump/...) opening. Not needed for `slide`.
+The <A HREF="#delay">duration</A> of the (bolt/lever/pump/...) opening. Might not be needed for `slide`.
 
 #### Close_Duration:
 The <A HREF="#delay">duration</A> of the (bolt/lever/pump/slide/...) closing.
