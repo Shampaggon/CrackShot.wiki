@@ -243,7 +243,7 @@ There are four values that you can input: `snowball`, `egg`, `arrow` and `grenad
 * _Snowballs_ are highly recommended for ordinary projectiles.
 * _Arrows_ will completely ignore most of the settings and deal damage based on its own _velocity_.
 * _Eggs_ are not recommended unless you _really_, _really_ like baby-chickens.
-* _Grenades_ will launch a grenade in the form of a dropped item, which will explode after a specified amount of time. When a grenade _explodes_, it will use the settings defined in the `Explosions:` and `Lightning:` modules to determine what it will do.
+* _Grenades_ will launch a grenade in the form of a dropped item, which will explode after a specified amount of time. They do _not_ explode on impact. When a grenade _explodes_, it will use the settings defined in the `Explosions:` and `Lightning:` modules to determine what it will do.
 
 In a nutshell, you should stick with using only `snowball` and `grenade`.
 
