@@ -238,9 +238,14 @@ Note: Shooting a weapon straight down with `Recoil_Amount: 40` is enough to send
 The number of projectiles that are launched per shot. For shotguns, this would generally be a value greater than one.
 
 #### Projectile_Type:
-There are four values that you can input: `snowball`, `egg`, `arrow` and `grenade`. _Arrows_ will completely ignore most of the settings and deal damage based on its own velocity. _Eggs_ are not recommended unless you _really_, _really_ like baby-chickens. _Grenades_ will launch a grenade in the form of a dropped item, which will explode after a specified amount of time. In a nutshell, you should stick with using only `snowball` and `grenade`.
+There are four values that you can input: `snowball`, `egg`, `arrow` and `grenade`.
 
-Note: When a grenade _explodes_, it will use the settings defined in the `Explosions:` and `Lightning:` modules to determine what it will do.
+* _Snowballs_ are highly recommended for ordinary projectiles.
+* _Arrows_ will completely ignore most of the settings and deal damage based on its own _velocity_.
+* _Eggs_ are not recommended unless you _really_, _really_ like baby-chickens.
+* _Grenades_ will launch a grenade in the form of a dropped item, which will explode after a specified amount of time. When a grenade _explodes_, it will use the settings defined in the `Explosions:` and `Lightning:` modules to determine what it will do.
+
+In a nutshell, you should stick with using only `snowball` and `grenade`.
 
 #### Grenade_Type:
 A value is only necessary if `Projectile_Type:` is set to `grenade`, and will represent the <A HREF="#itemID">item-ID</A> of the dropped item.
