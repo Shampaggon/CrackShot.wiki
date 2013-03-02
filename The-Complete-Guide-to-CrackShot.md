@@ -699,6 +699,9 @@ If `true`, the projectile will cause an explosion. This module applies to _all_ 
 
 Note: These explosions are compatible with all region-protection plugins such as WorldGuard, Factions, and Towny. If a projectile lands in a region where explosions are disabled, it _will_ be cancelled.
 
+#### Enable_Friendly_Fire:
+If `true`, explosions will damage your teammates. In team-based arenas managed by plugins such as _MobArena_ and _PVP Arena_, it is generally a good idea to leave this node `false` to prevent team-killing.
+
 #### Explosion_No_Grief:
 If `true`, the explosion will _not_ destroy any blocks.
 
