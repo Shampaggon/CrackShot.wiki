@@ -1,4 +1,4 @@
-## **░ All modules for CrackShot v0.8.5**
+## **░ All modules for CrackShot v0.86**
 Take a deep breath. This is the _complete list of modules_, and should only be used as a reference. You would _never_ use all of these modules for a single weapon! Pick the modules and respective nodes that you desire, slap them together like blocks of _Lego_, and that will form your final weapon.
 
 Any particular node or module you would like to read more about? Visit the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot" target="_blank">_complete guide to CrackShot_</a> for information on everything that exists in the configuration file.
@@ -9,7 +9,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Item_Type:
             Item_Lore:
             Enchantment_To_Check:
-            Skip_Name_Check:  (New! Added in v0.85)
+            Skip_Name_Check: (Added in v0.85)
             Sounds_Acquired:
             Hidden_From_List:
         SignShops:
@@ -107,7 +107,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
         Particles:
             Enable:
             Particle_Player_Shoot:
-            Particle_Impact_Anything: (New! Added in v0.83)
+            Particle_Impact_Anything: (Added in v0.83)
             Particle_Hit:
             Particle_Headshot:
             Particle_Critical:
@@ -156,6 +156,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Message_Victim:
         Explosions:
             Enable:
+            Enable_Friendly_Fire: (Added in v0.86)
             Explosion_No_Grief:
             Explosion_Radius:
             Explosion_Incendiary:
