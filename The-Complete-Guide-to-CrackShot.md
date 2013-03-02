@@ -56,6 +56,8 @@ To keep your configuration looking clean, if you are not using a particular modu
 
 Be aware that all _Bullet_Spread_ nodes will default to 0 if no value is provided. Thus, a value should always be provided for `Bullet_Spread:` and `Zoom_Bullet_Spread:`, unless a bullet spread of 0 is what you are looking for.
 
+Note: All nodes that require either `true` or `false` will default to `false` if no value is provided, or if the node is removed. Therefore, if you have a node set to `false`, you don't need to leave it hanging around - remove it!
+
 #### **Item IDs** <A NAME="itemID">
 Unsure of what the ID of a particular item is? I like to refer this <a href="http://www.minecraftinfo.com/IDList.htm" target="_blank">_fantastic website_</a>. It updates whenever new content is introduced, so it is essentially _always_ up to date.
 
@@ -688,6 +690,7 @@ Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The we
 ## **░ Explosions** <A NAME="kaboom">
     Explosions:
         Enable: <true/false>
+        Enable_Friendly_Fire: <true/false>
         Explosion_No_Grief: <true/false>
         Explosion_Radius: <amount>
         Explosion_Incendiary: <true/false>
