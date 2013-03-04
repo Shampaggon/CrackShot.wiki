@@ -135,7 +135,7 @@ Example: To spawn the weapon above, one would type `/shot get my_little_friend`.
 ## **░ Item information** <A NAME="item_info">
     Item_Information:
         Item_Name: <name>
-        Item_Type: <itemID>
+        Item_Type: <itemID> OR <itemID~datavalue>
         Item_Lore: <line1>|<line2>|<line3>|<line4> ... |<line9001>
         Enchantment_To_Check: <enchantment>-<level>
         Skip_Name_Check: <true/false>
@@ -149,7 +149,9 @@ The item's _display name_ - the name that the players will see when selecting th
 Example: By using the <A HREF="#colors">color-code</A> for _yellow_ `&e`, you can color an item's name: `"&eA yellow display name"`
 
 #### Item_Type:
-The <A HREF="#itemID">_ID_</A> of the item's type. For example, if you would like the item to be a _Bone_, you would put `Item_Type: 352`. Secondary data values are also supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like the item to be a _Pink Dye_, you would put `Item_Type: 351~9`.
+The <A HREF="#itemID">_ID_</A> of the item's type. For example, if you would like the item to be a _Bone_, you would put `Item_Type: 352`. 
+
+Note: Secondary data values are supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like the item to be a _Pink Dye_, you would put `Item_Type: 351~9`.
 
 #### Item_Lore:
 The item's description. This is what players will see when hovering their mouse over the item. To indicate a new line, use a vertical bar `|`.
@@ -206,7 +208,7 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
         Recoil_Amount: <amount>
         Projectile_Amount: <amount>
         Projectile_Type: <snowball/arrow/egg/grenade>
-        Grenade_Type: <itemID>
+        Grenade_Type: <itemID> OR <itemID~datavalue>
         Remove_Arrows_On_Impact:
         Projectile_Speed: <amount>
         Projectile_Damage: <amount>
@@ -252,7 +254,7 @@ In a nutshell, you should stick with using only `snowball` and `grenade`.
 #### Grenade_Type:
 A value is only necessary if `Projectile_Type:` is set to `grenade`, and will represent the <A HREF="#itemID">item-ID</A> of the dropped item.
 
-Note: Secondary data values are also supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like the item to be a _Red Wool_, you would put `Item_Type: 35~14`.
+Note: Secondary data values are supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like the item to be a _Red Wool_, you would put `Item_Type: 35~14`.
 
 #### Remove_Arrows_On_Impact:
 If `Projectile_Type:` is set to `arrow`, arrows will be removed _immediately_ upon impact. After all, nobody likes swimming in arrows, especially if a machine-gun has been customized to fire them.
