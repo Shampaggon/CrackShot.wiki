@@ -135,7 +135,7 @@ Example: To spawn the weapon above, one would type `/shot get my_little_friend`.
 ## **░ Item information** <A NAME="item_info">
     Item_Information:
         Item_Name: <name>
-        Item_Type: <itemID> OR <itemID~datavalue>
+        Item_Type: <itemID> OR <itemID~data>
         Item_Lore: <line1>|<line2>|<line3>|<line4> ... |<line9001>
         Enchantment_To_Check: <enchantment>-<level>
         Skip_Name_Check: <true/false>
@@ -208,7 +208,7 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
         Recoil_Amount: <amount>
         Projectile_Amount: <amount>
         Projectile_Type: <snowball/arrow/egg/grenade>
-        Grenade_Type: <itemID> OR <itemID~datavalue>
+        Grenade_Type: <itemID> OR <itemID~data>
         Remove_Arrows_On_Impact:
         Projectile_Speed: <amount>
         Projectile_Damage: <amount>
