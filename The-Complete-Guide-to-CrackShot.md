@@ -252,6 +252,8 @@ In a nutshell, you should stick with using only `snowball` and `grenade`.
 #### Grenade_Type:
 A value is only necessary if `Projectile_Type:` is set to `grenade`, and will represent the <A HREF="#itemID">item-ID</A> of the dropped item.
 
+Note: Secondary data values are also supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like the item to be a _Red Wool_, you would put `Item_Type: 35~14`.
+
 #### Remove_Arrows_On_Impact:
 If `Projectile_Type:` is set to `arrow`, arrows will be removed _immediately_ upon impact. After all, nobody likes swimming in arrows, especially if a machine-gun has been customized to fire them.
 
