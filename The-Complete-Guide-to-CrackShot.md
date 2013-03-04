@@ -149,7 +149,7 @@ The item's _display name_ - the name that the players will see when selecting th
 Example: By using the <A HREF="#colors">color-code</A> for _yellow_ `&e`, you can color an item's name: `"&eA yellow display name"`
 
 #### Item_Type:
-The <A HREF="#itemID">_ID_</A> of the item's type. For example, if you would like the item to be a _Bone_, you would put `Item_Type:352`.
+The <A HREF="#itemID">_ID_</A> of the item's type. For example, if you would like the item to be a _Bone_, you would put `Item_Type: 352`. Secondary data values are also supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like the item to be a _Pink Dye_, you would put `Item_Type: 351~9`.
 
 #### Item_Lore:
 The item's description. This is what players will see when hovering their mouse over the item. To indicate a new line, use a vertical bar `|`.
