@@ -516,7 +516,7 @@ Example 1: Given that `Shaped:` is `true` for this recipe, the quantity of each 
 
 ![alt text](http://img35.imageshack.us/img35/8607/craftexam2.png "Custom crafting recipe")
 
-Example 2: Given that _Shaped:_ is `false` for this recipe, not all 9 values have to be provided, and order _does not matter_. The recipe for the image above would be: `Ingredients: 2-3,1-8,3-4`.
+Example 2: Given that _Shaped:_ is `false` for this recipe, not all 9 values have to be provided, and order _does not matter_. The recipe for the image above would be: `Ingredients: 2-3,1-8,3-4`. The recipe could also be `Ingredients: 1-8,3-4,2-3` or even `Ingredients: 3-4,2-3,1-8`, because the recipe is _unshaped_; there is no particular order.
 
 ## **░ Region checks** <A NAME="regions">
     Region_Check:
