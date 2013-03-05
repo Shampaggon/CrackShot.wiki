@@ -508,11 +508,15 @@ If `true`, allows the weapon to be crafted using the custom recipe provided by t
 Do the items need to be placed in certain slots for this to work (shaped)? Or can they be placed anywhere (not shaped)? For the latter, you would have `Shaped: false`.
 
 #### Ingredients:
-The ingredients, with each slot (from 1-9) containing a certain amount of an <A HREF="#itemID">item</A>. If _Shaped:_ is `false`, not all slots have to be filled.
+The ingredients, with each slot (from 1-9) containing a certain amount of an <A HREF="#itemID">item</A>.
 
 ![alt text](http://img259.imageshack.us/img259/9591/craftingexample.png "Custom crafting recipe")
 
 Example: Given that `Shaped:` is `true`, the recipe for the image above would be: `Ingredients: 261-1,307-1,12-1,1-1,0-1,58-1,3-1,86-1,352-1`.
+
+![alt text](http://img35.imageshack.us/img35/8607/craftexam2.png "Custom crafting recipe")
+
+Example: Given that `Shaped:` is `false`, the recipe for the image above would be: `Ingredients: 2-3,1-8,3-4`. If _Shaped:_ is `false`, not all slots have to be filled, and order _does not matter_.
 
 ## **░ Region checks** <A NAME="regions">
     Region_Check:
