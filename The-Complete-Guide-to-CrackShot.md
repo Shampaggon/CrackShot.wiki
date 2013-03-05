@@ -751,6 +751,28 @@ Note: Setting this node to `true` is not recommended unless the use of the weapo
         Potion_Effect_Shooter: <potiontype>-<ticks>-<level>,(...)
         Potion_Effect_Victim: <potiontype>-<ticks>-<level>,(...)
 
+#### List of accepted values for potion-type:
+    BLINDNESS
+    CONFUSION
+    DAMAGE_RESISTANCE
+    FAST_DIGGING
+    FIRE_RESISTANCE
+    HARM
+    HEAL
+    HUNGER
+    INCREASE_DAMAGE
+    INVISIBILITY
+    JUMP
+    NIGHT_VISION
+    POISON
+    REGENERATION
+    SLOW
+    SLOW_DIGGING
+    SPEED
+    WATER_BREATHING
+    WEAKNESS
+    WITHER
+
 #### Activation:
 Specify the event(s) upon which potion effects will be given. `head` for headshots, `back` for backstabs, `crit` for critical hits, and `hit` for normal hits.
 
