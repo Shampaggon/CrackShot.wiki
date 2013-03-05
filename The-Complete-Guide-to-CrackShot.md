@@ -512,11 +512,11 @@ The ingredients, with each slot (from 1-9) containing a certain amount of an <A 
 
 ![alt text](http://img259.imageshack.us/img259/9591/craftingexample.png "Custom crafting recipe")
 
-Example 1: Given that `Shaped:` is `true`, the recipe for the image above would be: `Ingredients: 261-1,307-1,12-1,1-1,0-1,58-1,3-1,86-1,352-1`. All 9 values must be provided, as it is a _shaped_ recipe.
+Example 1: Given that `Shaped:` is `true` for this recipe, the quantity of each item does not matter. The recipe for the image above would be: `Ingredients: 261-1,307-1,12-1,1-1,0-1,58-1,3-1,86-1,352-1`. All 9 values must be provided, as it is a _shaped_ recipe.
 
 ![alt text](http://img35.imageshack.us/img35/8607/craftexam2.png "Custom crafting recipe")
 
-Example 2: If _Shaped:_ is `false`, not all 9 values have to be provided, and order _does not matter_. The recipe for the image above would be: `Ingredients: 2-3,1-8,3-4`.
+Example 2: Given that _Shaped:_ is `false` for this recipe, not all 9 values have to be provided, and order _does not matter_. The recipe for the image above would be: `Ingredients: 2-3,1-8,3-4`.
 
 ## **░ Region checks** <A NAME="regions">
     Region_Check:
