@@ -899,6 +899,7 @@ If `true`, a player holding this weapon upon landing will receive _no_ fall dama
         Enable: <true/false>
         Message_Shooter: <message>
         Message_Victim: <message>
+        Sounds_Impact: <sound>,(...)
         Sounds_Shooter: <sound>,(...)
         Sounds_Victim: <sound>,(...)
 
@@ -912,6 +913,9 @@ The <A HREF="#variables">message</A> the shooter will receive upon hitting an en
 
 #### Message_Victim:
 The <A HREF="#variables">message</A> the victim will receive upon being hit.
+
+#### Sounds_Impact:
+The <A HREF="#sounds">sound(s)</A> played at the projectile's position upon striking any surface, whether it be block or entity.
 
 #### Sounds_Shooter:
 The <A HREF="#sounds">sound(s)</A> played at the shooter's position upon hitting an enemy.
