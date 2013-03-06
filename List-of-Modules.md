@@ -130,7 +130,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Enable:
             Message_Shooter:
             Message_Victim:
-            Sounds_Impact:
+            Sounds_Impact: (Added in v0.89)
             Sounds_Shooter:
             Sounds_Victim:
         Critical_Hits:
