@@ -9,7 +9,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Item_Type:
             Item_Lore:
             Enchantment_To_Check:
-            Skip_Name_Check: (Added in v0.85)
+            Skip_Name_Check:
             Sounds_Acquired:
             Hidden_From_List:
         SignShops:
@@ -107,7 +107,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
         Particles:
             Enable:
             Particle_Player_Shoot:
-            Particle_Impact_Anything: (Added in v0.83)
+            Particle_Impact_Anything:
             Particle_Hit:
             Particle_Headshot:
             Particle_Critical:
@@ -130,7 +130,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Enable:
             Message_Shooter:
             Message_Victim:
-            Sounds_Impact: (Added in v0.89)
+            Sounds_Impact:
             Sounds_Shooter:
             Sounds_Victim:
         Critical_Hits:
@@ -157,18 +157,18 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Message_Victim:
         Explosions:
             Enable:
-            Enable_Friendly_Fire: (Added in v0.86)
-            Enable_Owner_Immunity: (Added in v0.810)
-            Explosion_No_Damage: (Added in v0.810)
-            Explosion_Potion_Effect: (Added in v0.810)
+            Enable_Friendly_Fire:
+            Enable_Owner_Immunity:
+            Explosion_No_Damage:
+            Explosion_Potion_Effect:
             Explosion_No_Grief:
             Explosion_Radius:
             Explosion_Incendiary:
             Explosion_Delay:
             On_Impact_With_Anything:
-            Projectile_Activation_Time: (Added in v0.810)
-            Sounds_Victim: (Added in v0.810)
-            Sounds_Explode: (Added in v0.810)
+            Projectile_Activation_Time:
+            Sounds_Victim:
+            Sounds_Explode:
         Lightning:
             Enable:
             No_Damage:
