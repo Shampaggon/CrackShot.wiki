@@ -512,7 +512,7 @@ The ingredients, with each slot (from 1-9) containing a certain amount of an <A 
 
 ![alt text](http://img255.imageshack.us/img255/5431/craftdem.png "Custom crafting recipe")
 
-Example 1: Assume that `Shaped:` is `true` for this recipe. The recipe for the image above would be: `Ingredients: 30,0,98~2,0,30,0,98~2,98~2,30`. All 9 values must be provided, as it is a _shaped_ recipe.
+Example 1: Assume that `Shaped:` is `true` for this recipe. The recipe for the image above would be: `Ingredients: 30,0,98~2,0,30,0,98~2,98~2,30`. All 9 values must be provided, as it is a _shaped_ recipe. The value of an empty slot is `0`.
 
 ![alt text](http://img9.imageshack.us/img9/8607/craftexam2.png "Custom crafting recipe")
 
