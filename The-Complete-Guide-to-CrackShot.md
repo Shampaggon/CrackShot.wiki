@@ -699,11 +699,17 @@ Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The we
     Explosions:
         Enable: <true/false>
         Enable_Friendly_Fire: <true/false>
+        Enable_Owner_Immunity: <true/false>
+        Explosion_No_Damage: <true/false>
+        Explosion_Potion_Effect: <potiontype>-<ticks>-<level>,(...)
         Explosion_No_Grief: <true/false>
         Explosion_Radius: <amount>
         Explosion_Incendiary: <true/false>
-        Explosion_Delay: <amount>
+        Explosion_Delay: <ticks>
         On_Impact_With_Anything: <true/false>
+        Projectile_Activation_Time: <ticks>
+        Sounds_Victim: <sound>,(...)
+        Sounds_Explode: <sound>,(...)
 
 #### Enable:
 If `true`, the projectile will cause an explosion. This module applies to _all_ projectile-types, _especially_ grenades, which will rely on this module for the grenade's detonation.
@@ -712,6 +718,15 @@ Note: These explosions are compatible with all region-protection plugins such as
 
 #### Enable_Friendly_Fire:
 If `true`, explosions will damage your teammates. In team-based arenas managed by plugins such as _MobArena_ and _PVP Arena_, it is generally a good idea to leave this node `false` to prevent team-killing.
+
+#### Enable_Owner_Immunity:
+If `true`, the shooter (the person who _caused_ the explosion) will not be damaged by the explosion, and will not receive any potion-effects (if provided) from the explosion.
+
+#### Explosion_No_Damage:
+If `true`, the explosion will not deal any damage. This is useful for tactical grenades such as _flashbangs_ or _gas grenades_, which do not deal any damage but apply potion-effects.
+
+#### Explosion_Potion_Effect:
+The potion-effect(s) given to victims who are fully exposed to the explosion - enemies taking shelter behind obstacles will be safe. Please refer to the <A HREF="#potions">Potion effects</A> section for setting up potion-effects, or have a look at the _Flashbang_ <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">default weapon</a>.
 
 #### Explosion_No_Grief:
 If `true`, the explosion will _not_ destroy any blocks.
@@ -729,6 +744,21 @@ The <A HREF="#delay">delay</A> in ticks before the actual explosion occurs. For 
 
 #### On_Impact_With_Anything:
 By default, the projectile will only trigger an explosion when it strikes a living entity. If this node is set to `true`, the projectile will explode upon impact with _anything_, which includes blocks and entities. This node does not apply to _grenades_.
+
+#### Projectile_Activation_Time:
+Only works if `On_Impact_With_Anything:` is set to `true`. This node represents the <A HREF="#delay">time</A> in ticks that the projectile has to be airborne before it is primed to explode upon impact.
+
+Use: Grenade launchers (AKA "noob-tubes") from FPS games such as _Call of Duty_ fire grenades that explode upon impact after traveling in the air for a certain amount of time. Firing one straight down at your feet _will not_ cause an explosion.
+
+#### Sounds_Victim:
+The <A HREF="#sounds">sound(s)</A> victims hear when they are hurt by the explosion.
+
+Trivia: This node is used in the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">default weapon</a> _Flashbang_ to mimic the ringing of the ears that occurs after a loud explosion.
+
+#### Sounds_Explode:
+The <A HREF="#sounds">sound(s)</A> played when the explosion occurs.
+
+Note: This does _not_ replace the TNT-explosion sound. It is merely an addition.
 
 ## **░ Lightning** <A NAME="lightning">
     Lightning:
