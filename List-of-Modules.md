@@ -1,4 +1,4 @@
-## **░ All modules for CrackShot v0.89**
+## **░ All modules for CrackShot v0.810**
 Take a deep breath. This is the _complete list of modules_, and should only be used as a reference. You would _never_ use all of these modules for a single weapon! Pick the modules and respective nodes that you desire, slap them together like blocks of _Lego_, and that will form your final weapon.
 
 Any particular node or module you would like to read more about? Visit the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot" target="_blank">_complete guide to CrackShot_</a> for information on everything that exists in the configuration file.
@@ -158,11 +158,17 @@ Any particular node or module you would like to read more about? Visit the <a hr
         Explosions:
             Enable:
             Enable_Friendly_Fire: (Added in v0.86)
+            Enable_Owner_Immunity: (Added in v0.810)
+            Explosion_No_Damage: (Added in v0.810)
+            Explosion_Potion_Effect: (Added in v0.810)
             Explosion_No_Grief:
             Explosion_Radius:
             Explosion_Incendiary:
             Explosion_Delay:
             On_Impact_With_Anything:
+            Projectile_Activation_Time: (Added in v0.810)
+            Sounds_Victim: (Added in v0.810)
+            Sounds_Explode: (Added in v0.810)
         Lightning:
             Enable:
             No_Damage:
