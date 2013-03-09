@@ -495,24 +495,28 @@ Simply place a sign. In the first line, type `[CS]<number>`, where `<number>` is
 
 Note: Players in creative-mode cannot purchase from stores. In order to remove a shop sign, you must be in creative-mode, and you must have the permission to do so - `crackshot.store.<weapon>/all`.
 
-## **░ Custom crafting recipes** <A NAME="crafting">
+## **░ Custom crafting recipes (Post v0.89)** <A NAME="crafting">
     Crafting:
         Enable: <true/false>
         Shaped: <true/false>
-        Ingredients: <ID-amount,ID-amount,ID-amount,ID-amount,ID-amount,ID-amount,ID-amount,ID-amount,ID-amount>
+        Ingredients: <itemID,itemID,itemID,itemID,itemID,itemID,itemID,itemID,itemID>
 
 #### Enable:
 If `true`, allows the weapon to be crafted using the custom recipe provided by the user. Remember, players will still need permission `crackshot.craft.<weapon>` to craft the weapon.
 
 #### Shaped:
-Do the items need to be placed in certain slots for this to work (shaped)? Or can they be placed anywhere (not shaped)? For the latter, you would have `Shaped: false`.
+Do the items need to be placed in certain slots for this to work (shaped)? Or can they be placed anywhere (not shaped)? If `Shaped: true`, you _must_ provide all 9 values.
 
 #### Ingredients:
 The ingredients, with each slot (from 1-9) containing a certain amount of an <A HREF="#itemID">item</A>.
 
-![alt text](http://img820.imageshack.us/img820/9591/craftingexample.png "Custom crafting recipe")
+![alt text](http://img255.imageshack.us/img255/5431/craftdem.png "Custom crafting recipe")
 
-Example 1: Given that `Shaped:` is `true` for this recipe, the quantity of each item must be `1`. The recipe for the image above would be: `Ingredients: 261-1,307-1,12-1,1-1,357-1,58-1,3-1,86-1,352-1`. All 9 values must be provided, as it is a _shaped_ recipe.
+Example 1: Assume that `Shaped:` is `true` for this recipe. The recipe for the image above would be: `Ingredients: 30,0,98~2,0,30,0,98~2,98~2,30`. All 9 values must be provided, as it is a _shaped_ recipe.
+
+![alt text](http://img9.imageshack.us/img9/8607/craftexam2.png "Custom crafting recipe")
+
+Example 2: Assume that `Shaped:` is `false` for this recipe. The recipe for the image above would be: `Ingredients: 30,30,1`. You do not need to provide all 9 values, and the order of the items placed on the crafting grid _does not_ matter, as it is an _unshaped_ recipe. `Ingredients: 1,30,30` is the same as `Ingredients: 30,30,1` is the same as `Ingredients: 30,1,30`, and so on.
 
 ## **░ Region checks** <A NAME="regions">
     Region_Check:
