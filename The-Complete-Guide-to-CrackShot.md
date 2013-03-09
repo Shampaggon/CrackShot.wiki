@@ -782,8 +782,8 @@ Note: Setting this node to `true` is not recommended unless the use of the weapo
 ## **░ Potion effects** <A NAME="potions">
     Potion_Effects:
         Activation: <head,back,crit,hit>
-        Potion_Effect_Shooter: <potiontype>-<ticks>-<level>,(...)
-        Potion_Effect_Victim: <potiontype>-<ticks>-<level>,(...)
+        Potion_Effect_Shooter: <POTIONTYPE-DURATION-LEVEL>,(...)
+        Potion_Effect_Victim: <POTIONTYPE-DURATION-LEVEL>,(...)
 
 #### List of accepted values for potion-type:
     BLINDNESS
