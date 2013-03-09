@@ -1,4 +1,4 @@
-## **░ All default weapons of CrackShot v0.8.0**
+## **░ All default weapons of CrackShot v0.810**
 #### Python (Revolver)
     Python:
         Item_Information:
@@ -309,3 +309,30 @@
         Hit_Events:
             Enable: true
             Sounds_Shooter: SHOOT_ARROW-2-2-0
+
+***
+
+#### Flashbang (Tactical grenade)
+    Flashbang:
+        Item_Information:
+            Item_Name: "&eFlashbang"
+            Item_Type: 351~8
+            Item_Lore: "&eDisorientates the target upon detonation."
+            Sounds_Acquired: BAT_TAKEOFF-1-1-0
+        Shooting:
+            Right_Click_To_Shoot: true
+            Projectile_Type: grenade
+            Grenade_Type: 351~8
+            Projectile_Speed: 10
+            Sounds_Shoot: FIRE_IGNITE-2-0-0
+        Explosions:
+            Enable: true
+            Explosion_No_Grief: true
+            Explosion_No_Damage: true
+            Explosion_Radius: 6
+            Explosion_Potion_Effect: BLINDNESS-120-1,SLOW-120-1
+            Explosion_Delay: 20
+            Sounds_Victim: LEVEL_UP-1-0-0
+            Sounds_Explode: ANVIL_LAND-2-1-0
+        Extras:
+            One_Time_Use: true
