@@ -499,7 +499,7 @@ Note: Players in creative-mode cannot purchase from stores. In order to remove a
     Crafting:
         Enable: <true/false>
         Shaped: <true/false>
-        Ingredients: <itemID,itemID,itemID,itemID,itemID,itemID,itemID,itemID,itemID>
+        Ingredients: <ingredients>
 
 #### Enable:
 If `true`, allows the weapon to be crafted using the custom recipe provided by the user. Remember, players will still need permission `crackshot.craft.<weapon>` to craft the weapon.
