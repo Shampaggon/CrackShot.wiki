@@ -779,9 +779,9 @@ Specify the event(s) upon which potion effects will be given. `head` for headsho
 Example: A weapon has `Activation: back,crit`. Potion-effects will only be given out if the shooter scores either a backstab or a critical hit.
 
 #### Potion_Effect_Shooter:
-The potion effect that will be given to the _shooter_ upon activation. Specify a potion type, followed by the duration of the effect in <A HREF="#delay">ticks</A>, followed by the level. Note that a _level_ of 0 equates to a level 1 potion effect! That means if you input a value of 2 for _level_, the potion effect will be a level III potion effect.
+The potion effect that will be given to the _shooter_ upon activation. Specify a potion type, followed by the duration of the effect in <A HREF="#delay">ticks</A>, followed by the level.
 
-Example: `Potion_Effect_Victim: SLOW-1200-2,BLINDNESS-60-0` would mean the victim will receive a _Slow III_ potion effect for 60 seconds, and a _Blindness I_ potion effect for 3 seconds.
+Example: `Potion_Effect_Victim: SLOW-1200-3,BLINDNESS-60-1` would mean the victim will receive a _Slow III_ potion effect for 60 seconds, and a _Blindness I_ potion effect for 3 seconds.
 
 #### Potion_Effect_Victim:
 The potion effect that will be given to the _victim_ upon activation. Works in the same way as `Potion_Effect_Shooter:`.
