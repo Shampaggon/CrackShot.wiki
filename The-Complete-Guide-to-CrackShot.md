@@ -701,7 +701,7 @@ Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The we
         Enable_Friendly_Fire: <true/false>
         Enable_Owner_Immunity: <true/false>
         Explosion_No_Damage: <true/false>
-        Explosion_Potion_Effect: <potiontype>-<ticks>-<level>,(...)
+        Explosion_Potion_Effect: <potioneffect>,(...)
         Explosion_No_Grief: <true/false>
         Explosion_Radius: <amount>
         Explosion_Incendiary: <true/false>
