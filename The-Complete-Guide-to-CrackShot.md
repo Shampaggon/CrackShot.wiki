@@ -871,13 +871,15 @@ The particle effect(s) spawned at the victim when a backstab is delivered.
 ## **░ Fireworks** <A NAME="fireworks">
     Fireworks:
         Enable: <true/false>
-        Firework_Shoot: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)
-        Firework_Hit: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)
-        Firework_Headshot: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)
-        Firework_Critical: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)
-        Firework_Backstab: <type>-<trail>-<flicker>-<R>-<G>-<B>,(...)
+        Firework_Shoot: <firework>,(...)
+        Firework_Hit: <firework>,(...)
+        Firework_Headshot: <firework>,(...)
+        Firework_Critical: <firework>,(...)
+        Firework_Backstab: <firework>,(...)
 
 #### Formatting firework effects:
+All fireworks follow the following format: `TYPE-TRAIL-FLICKER-R-G-B`
+
 Specify the _firework type_, which will either be `BALL`, `BALL_LARGE`, `BURST`, `CREEPER` or `STAR`. State whether _trail_ and _flicker_ are enabled using `true` or `false`. Finally, provide a value from 0-255 for R, G and B. These values will determine the color of the firework effect.
 
 Example: `Firework_Headshot: CREEPER-TRUE-TRUE-255-128-64` would create an orange, creeper-type firework that has a trail and flickers.
