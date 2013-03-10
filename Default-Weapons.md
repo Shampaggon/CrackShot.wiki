@@ -75,6 +75,7 @@
         Item_Information:
             Item_Name: "&eRiot Shield"
             Item_Type: 267
+            Item_Has_Durability: true
             Item_Lore: "&eRight-click to raise the shield.|&eBlocks all melee and ranged attacks.|&eIneffective against attacks from behind."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Riot_Shield:
