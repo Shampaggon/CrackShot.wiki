@@ -157,7 +157,7 @@ Note: Secondary data values are supported. Simply separate the primary and secon
 #### Item_Has_Durability:
 If the item-type you have chosen has durability, you must set this to true!
 
-Explanation: As part of the support for items with _secondary data values_ (such as _Dyes_ and _Colored Wool_, _CrackShot_ views items with different durability-levels as _completely different_ items. This means a _Diamond Shovel_ with full durability will not be the same as a slightly damaged _Diamond Shovel_. Setting this node to `true` will take this into account.
+Explanation: As part of the support for items with _secondary data values_ (such as _Dyes_ and _Colored Wool_), _CrackShot_ views items with different durability-levels as _completely different_ items. This means a _Diamond Shovel_ with full durability will not be the same as a slightly damaged _Diamond Shovel_. Setting this node to `true` will take this into account.
 
 #### Item_Lore:
 The item's description. This is what players will see when hovering their mouse over the item. To indicate a new line, use a vertical bar `|`.
