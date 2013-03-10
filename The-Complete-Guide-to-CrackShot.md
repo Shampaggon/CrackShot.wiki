@@ -544,6 +544,8 @@ If `true`, the weapon will only be functional if the player is within the region
 #### World_And_Coordinates:
 Specify the world name. This is generally the name of the world's folder (e.g. The End is usually world_the_end). Follow this by the X,Y,Z coordinates of point 1 and point 2. You may specify _multiple regions_ by separating each region with a vertical bar `|`.
 
+Note: Use _integers_ only. Decimal points are not supported. For example, inputting `-356` for the X coordinate will work, while `-356.217552` will _not_.
+
 #### Message_Of_Denial:
 The message the player will receive upon being rejected. Does _not_ support any <A HREF="#variables">variables</A>.
 
