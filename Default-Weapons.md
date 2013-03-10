@@ -216,7 +216,7 @@
         SignShops:
             Enable: true
             Price: 266-10
-            Sign_Gun_ID: 99
+            Sign_Gun_ID: 95
         Shooting:
             Cancel_Left_Click_Block_Damage: true
             Delay_Between_Shots: 7
