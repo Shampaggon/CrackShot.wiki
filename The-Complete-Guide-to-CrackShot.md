@@ -503,7 +503,7 @@ Note: Players in creative-mode cannot purchase from stores. In order to remove a
 
 ![alt text](http://img145.imageshack.us/img145/915/csshopbef.png "Before")
 
-This sign will use the shop configured in the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">default weapon</a> _Type 95_. Note that "&e" is the <A HREF="#colors">color code</A> for _yellow_, and can only work if you have a plugin that handles colored-signs.
+This sign will use the shop configured in the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">default weapon</a> _Type 95_. Note that "&e" is the <A HREF="#colors">color code</A> for _yellow_. You can only color your lines if you have a plugin that handles colored-signs.
 
 ![alt text](http://img5.imageshack.us/img5/6946/csshopaft.png "After")
 
