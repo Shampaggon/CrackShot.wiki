@@ -136,6 +136,7 @@ Example: To spawn the weapon above, one would type `/shot get my_little_friend`.
     Item_Information:
         Item_Name: <name>
         Item_Type: <itemID> OR <itemID~data>
+        Item_Has_Durability: <true/false>
         Item_Lore: <line1>|<line2>|<line3>|<line4> ... |<line9001>
         Enchantment_To_Check: <enchantment>-<level>
         Skip_Name_Check: <true/false>
@@ -152,6 +153,11 @@ Example: By using the <A HREF="#colors">color-code</A> for _yellow_ `&e`, you ca
 The <A HREF="#itemID">_ID_</A> of the item's type. For example, if you would like the item to be a _Bone_, you would put `Item_Type: 352`. 
 
 Note: Secondary data values are supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like the item to be a _Pink Dye_, you would put `Item_Type: 351~9`.
+
+#### Item_Has_Durability:
+If the item-type you have chosen has durability, you must set this to true!
+
+Explanation: As part of the support for items with _secondary data values_ (such as _Dyes_ and _Colored Wool_, _CrackShot_ views items with different durability-levels as _completely different_ items. This means a _Diamond Shovel_ with full durability will not be the same as a slightly damaged _Diamond Shovel_. Setting this node to `true` will take this into account.
 
 #### Item_Lore:
 The item's description. This is what players will see when hovering their mouse over the item. To indicate a new line, use a vertical bar `|`.
