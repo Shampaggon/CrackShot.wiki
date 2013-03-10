@@ -483,7 +483,7 @@ The <A HREF="#sounds">sound(s)</A> played when the shield runs out of durability
     SignShops:
         Enable: <true/false>
         Price: <itemID-amount>
-        Sign_Gun_ID: <unique number from 1-999>
+        Sign_Gun_ID: <unique number>
 
 #### Enable:
 Whether or not a store for this weapon is able to be created and purchased from.
