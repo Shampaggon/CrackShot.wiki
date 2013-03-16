@@ -75,7 +75,6 @@
         Item_Information:
             Item_Name: "&eRiot Shield"
             Item_Type: 267
-            Item_Has_Durability: true
             Item_Lore: "&eRight-click to raise the shield.|&eBlocks all melee and ranged attacks.|&eIneffective against attacks from behind."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Riot_Shield:
@@ -335,5 +334,35 @@
             Explosion_Delay: 20
             Sounds_Victim: LEVEL_UP-1-0-0
             Sounds_Explode: ANVIL_LAND-2-1-0
+        Extras:
+            One_Time_Use: true
+
+***
+
+#### Toaster (Incendiary landmine)
+    Toaster:
+        Item_Information:
+            Item_Name: "&eToaster"
+            Item_Type: 343
+            Item_Lore: "&eAnti-personnel mine.|&eTriggers a fiery explosion upon contact."
+            Sounds_Acquired: BAT_TAKEOFF-1-1-0
+        Shooting:
+            Right_Click_To_Shoot: true
+            Cancel_Right_Click_Interactions: true
+        Explosive_Devices:
+            Enable: true
+            Device_Type: landmine
+            Device_Info: 51
+            Sounds_Deploy: ORB_PICKUP-2-2-0
+            Message_Trigger_Placer: "&e<victim> has triggered your mine!"
+            Message_Trigger_Victim: "&eYou have triggered <shooter>'s mine!"
+            Sounds_Trigger: ITEM_BREAK-2-1-0,ZOMBIE_UNFECT-2-2-0
+        Explosions:
+            Enable: true
+            Ignite_Victims: 120
+            Explosion_No_Grief: true
+            Explosion_Radius: 4
+            Explosion_Delay: 16
+            Sounds_Explode: FIRE-2-0-0,ZOMBIE_METAL-2-0-0
         Extras:
             One_Time_Use: true
