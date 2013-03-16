@@ -1,4 +1,4 @@
-## **░ All default weapons of CrackShot v0.811**
+## **░ All default weapons of CrackShot v0.812 and above**
 #### Python (Revolver)
     Python:
         Item_Information:
