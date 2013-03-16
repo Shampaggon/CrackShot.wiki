@@ -725,7 +725,7 @@ Note: This module takes information from the _Explosions_ module to determine th
 #### Device_Type:
 There is currently 1 supported value:
 
-* _landmine_ - Deploys a minecart that will explode upon contact with enemies. These mines are _permanent_ - they will be active even after server restarts - and will explode if shot by projectiles. Friendly-fire checking is implemented, allowing the mine to distinguish between enemies and teammates in environments managed by other plugins, such as _Factions_ or _PVPArena_, given that the placer is _online_ at the time. These mines can be used to guard personal property, and can be non-lethal or deadly depending on how you configure it.
+* _landmine_ - Deploys a minecart that will explode upon contact with enemies. These mines are _permanent_ - they will be active even after server restarts - and will explode if shot by projectiles. Given that the placer is _online_ at the time, friendly-fire checking is implemented, allowing the mine to distinguish between enemies and teammates in environments managed by other plugins, such as _Factions_ or _PVPArena_. These mines can be used to guard personal property, and can be non-lethal or deadly depending on how you configure it.
 
 #### Device_Info:
 The value for this node differs depending on the device type. For:
