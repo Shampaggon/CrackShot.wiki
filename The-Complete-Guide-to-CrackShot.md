@@ -138,7 +138,7 @@ Example: To spawn the weapon above, one would type `/shot get my_little_friend`.
         Item_Name: <name>
         Item_Type: <itemID> OR <itemID~data>
         Item_Lore: <line1>|<line2>|<line3>|<line4> ... |<line9001>
-        Enchantment_To_Check: <enchantment>-<level>
+        Enchantment_To_Check: <ENCHANTMENT-LEVEL>
         Skip_Name_Check: <true/false>
         Sounds_Acquired: <sound>,(...)
         Hidden_From_List: <true/false>
