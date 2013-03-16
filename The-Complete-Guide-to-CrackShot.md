@@ -39,6 +39,7 @@
 * <A HREF="#Cr1TiKaL">Critical hits</A>
 * <A HREF="#entity">Summon entities</A>
 * <A HREF="#flight_time">Base damage on flight time</A>
+* <A HREF="#devices">Explosive devices (New!)</A>
 * <A HREF="#kaboom">Explosions</A>
 * <A HREF="#lightning">Lightning</A>
 * <A HREF="#potions">Potion effects</A>
@@ -711,9 +712,53 @@ The maximum bonus <A HREF="#damage">damage</A> the projectile can gather.
 
 Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The weapon fires a projectile that travels for 4 ticks before striking an enemy. During this time, it had gathered a total damage of 8 units. Since 8 exceeds the maximum damage of 5, only 5 units of bonus damage is added to the total damage dealt.
 
+## **░ Explosive devices** <A NAME="devices">
+    Explosive_Devices:
+        Enable: <true/false>
+        Device_Type: <landmine>
+        Device_Info: <itemID> OR <itemID~data>
+        Sounds_Deploy: <sound>,(...)
+        Message_Trigger_Placer: <message>
+        Message_Trigger_Victim: <message>
+        Sounds_Alert_Placer: <sound>,(...)
+        Sounds_Trigger: <sound>,(...)
+
+#### Enable:
+If `true`, the weapon will become an explosive device. For landmines, the action of _shooting_ will involve _planting a mine_.
+
+Note: This module takes information from the _Explosions_ module to determine the delay and nature of the explosion.
+
+#### Device_Type:
+There is currently 1 supported value:
+
+`landmine` - Deploys a minecart that will explode upon contact with enemies. These mines are _permanent_ - they will be active even after server restarts - and will explode if shot by projectiles. Friendly-fire checking is implemented, allowing the mine to distinguish between enemies and teammates in environments managed by other plugins, such as _Factions_ or _PVPArena_.
+
+#### Device_Info:
+The value for this node differs depending on the device type. For:
+
+`landmine` - This node represents the <A HREF="#itemID">_item ID_</A> of the _fuse_ (the passenger of the minecart). All mines must carry a valid fuse, so a value is required if the landmine is to function correctly.
+
+#### Sounds_Deploy:
+The <A HREF="#sounds">sound(s)</A> played when the device is deployed. For:
+
+`landmine` - This sound will be played when the mine is placed.
+
+#### Message_Trigger_Placer:
+#### Message_Trigger_Victim:
+#### Sounds_Alert_Placer:
+The <A HREF="#sounds">sound(s)</A> played at the _placer of the device_ when the device is triggered. For:
+
+`landmine` - This sound will be played when the mine is triggered by an enemy. This is useful for alerting the placer of the mine over long distances.
+
+#### Sounds_Trigger:
+The <A HREF="#sounds">sound(s)</A> the device makes when triggered. For:
+
+`landmine` - This sound will be heard when an enemy triggers the mine.
+
 ## **░ Explosions** <A NAME="kaboom">
     Explosions:
         Enable: <true/false>
+        Ignite_Victims: <ticks>
         Enable_Friendly_Fire: <true/false>
         Enable_Owner_Immunity: <true/false>
         Explosion_No_Damage: <true/false>
@@ -731,6 +776,9 @@ Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The we
 If `true`, the projectile will cause an explosion. This module applies to _all_ projectile-types, _especially_ grenades, which will rely on this module for the grenade's detonation.
 
 Note: These explosions are compatible with all region-protection plugins such as WorldGuard, Factions, and Towny. If a projectile lands in a region where explosions are disabled, it _will_ be cancelled.
+
+#### Ignite_Victims:
+If the given value is greater than zero, the explosion will set victims on fire. Provide a <A HREF="#delay">duration</A> that determines how long the victims should stay alight for.
 
 #### Enable_Friendly_Fire:
 If `true`, explosions will damage your teammates. In team-based arenas managed by plugins such as _MobArena_ and _PVP Arena_, it is generally a good idea to leave this node `false` to prevent team-killing.
