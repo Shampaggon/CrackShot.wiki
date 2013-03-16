@@ -62,6 +62,8 @@ Note: All nodes that require either `true` or `false` will default to `false` if
 #### **Item IDs** <A NAME="itemID">
 Unsure of what the ID of a particular item is? I like to refer this <a href="http://www.minecraftinfo.com/IDList.htm" target="_blank">_fantastic website_</a>. It updates whenever new content is introduced, so it is essentially _always_ up to date.
 
+Note: Some nodes support _secondary data values_. For example, `98~2` will represent the item ID of _Cracked Stone Bricks_.
+
 #### **Delays for dummies** <A NAME="delay">
 _All delays_ in the configuration are in _ticks_. 20 ticks equate to 1 second.
 
