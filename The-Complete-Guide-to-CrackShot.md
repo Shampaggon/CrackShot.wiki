@@ -137,7 +137,6 @@ Example: To spawn the weapon above, one would type `/shot get my_little_friend`.
     Item_Information:
         Item_Name: <name>
         Item_Type: <itemID> OR <itemID~data>
-        Item_Has_Durability: <true/false>
         Item_Lore: <line1>|<line2>|<line3>|<line4> ... |<line9001>
         Enchantment_To_Check: <enchantment>-<level>
         Skip_Name_Check: <true/false>
@@ -154,11 +153,6 @@ Example: By using the <A HREF="#colors">color-code</A> for _yellow_ `&e`, you ca
 The <A HREF="#itemID">_ID_</A> of the item's type. For example, if you would like the item to be a _Bone_, you would put `Item_Type: 352`. 
 
 Note: Secondary data values are supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like the item to be a _Pink Dye_, you would put `Item_Type: 351~9`.
-
-#### Item_Has_Durability:
-If the item-type you have chosen has durability, you must set this to true!
-
-Explanation: As part of the support for items with _secondary data values_ (such as _Dyes_ and _Colored Wool_), _CrackShot_ views items with different durability-levels as _completely different_ items. This means a _Diamond Shovel_ with full durability will not be the same as one that is slightly damaged. Setting this node to `true` will take this into account.
 
 #### Item_Lore:
 The item's description. This is what players will see when hovering their mouse over the item. To indicate a new line, use a vertical bar `|`.
@@ -724,36 +718,36 @@ Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The we
         Sounds_Trigger: <sound>,(...)
 
 #### Enable:
-If `true`, the weapon will become an explosive device. For landmines, the action of _shooting_ will involve _planting a mine_.
+If `true`, the weapon will become an explosive device. For landmines, the act of _shooting_ will involve _planting a mine_.
 
 Note: This module takes information from the _Explosions_ module to determine the delay and nature of the explosion.
 
 #### Device_Type:
 There is currently 1 supported value:
 
-`landmine` - Deploys a minecart that will explode upon contact with enemies. These mines are _permanent_ - they will be active even after server restarts - and will explode if shot by projectiles. Friendly-fire checking is implemented, allowing the mine to distinguish between enemies and teammates in environments managed by other plugins, such as _Factions_ or _PVPArena_.
+* _landmine_ - Deploys a minecart that will explode upon contact with enemies. These mines are _permanent_ - they will be active even after server restarts - and will explode if shot by projectiles. Friendly-fire checking is implemented, allowing the mine to distinguish between enemies and teammates in environments managed by other plugins, such as _Factions_ or _PVPArena_.
 
 #### Device_Info:
 The value for this node differs depending on the device type. For:
 
-`landmine` - This node represents the <A HREF="#itemID">_item ID_</A> of the _fuse_ (the passenger of the minecart). All mines must carry a valid fuse, so a value is required if the landmine is to function correctly.
+* _landmine_ - This node represents the <A HREF="#itemID">_item ID_</A> of the _fuse_ (the passenger of the minecart). All mines must carry a valid fuse, so a value is required if the landmine is to function correctly.
 
 #### Sounds_Deploy:
 The <A HREF="#sounds">sound(s)</A> played when the device is deployed. For:
 
-`landmine` - This sound will be played when the mine is placed.
+* _landmine_ - This sound will be played when the mine is placed.
 
 #### Message_Trigger_Placer:
 #### Message_Trigger_Victim:
 #### Sounds_Alert_Placer:
-The <A HREF="#sounds">sound(s)</A> played at the _placer of the device_ when the device is triggered. For:
+The <A HREF="#sounds">sound(s)</A> the _owner of the device_ hears when the device is triggered. For:
 
-`landmine` - This sound will be played when the mine is triggered by an enemy. This is useful for alerting the placer of the mine over long distances.
+* _landmine_ - This sound will be played when the mine is triggered by an enemy, alerting the mine-placer to possible victims.
 
 #### Sounds_Trigger:
 The <A HREF="#sounds">sound(s)</A> the device makes when triggered. For:
 
-`landmine` - This sound will be heard when an enemy triggers the mine.
+* _landmine_ - This sound will be emitted by the mine when an enemy triggers it.
 
 ## **░ Explosions** <A NAME="kaboom">
     Explosions:
