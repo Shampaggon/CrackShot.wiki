@@ -272,6 +272,7 @@
         Shooting:
             Right_Click_To_Shoot: true
             Cancel_Left_Click_Block_Damage: true
+            Cancel_Right_Click_Interactions: true
             Delay_Between_Shots: 4
             Recoil_Amount: 1
             Projectile_Amount: 1
