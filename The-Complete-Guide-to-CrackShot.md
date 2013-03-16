@@ -774,6 +774,8 @@ Note: These explosions are compatible with all region-protection plugins such as
 #### Ignite_Victims:
 If the given value is greater than zero, the explosion will set victims on fire. Provide a <A HREF="#delay">duration</A> that determines how long the victims should stay alight for.
 
+Note: This node is _not_ to be confused with `Explosion_Incendiary:`, which sets _destroyed_ blocks on fire.
+
 #### Enable_Friendly_Fire:
 If `true`, explosions will damage your teammates. In team-based arenas managed by plugins such as _MobArena_ and _PVP Arena_, it is generally a good idea to leave this node `false` to prevent team-killing.
 
@@ -795,7 +797,9 @@ The radius of the explosion. For your own protection, the radius is capped at 20
 Note: The radius of a TNT block is 4. Recommended values are between 1 and 10.
 
 #### Explosion_Incendiary:
-If the explosion should set things ablaze.
+If `Explosion_No_Grief:` is set to 'false', setting this node to 'true' will set some of the destroyed blocks on fire.
+
+Note: This node is _not_ to be confused with `Ignite_Victims:`, which sets victims on fire.
 
 #### Explosion_Delay:
 The <A HREF="#delay">delay</A> in ticks before the actual explosion occurs. For ordinary projectiles, this can be used for sticky grenades, which explode in a certain amount of time after hitting a victim. For `grenade` however, this delay determines _when_ the grenade will explode after being thrown.
