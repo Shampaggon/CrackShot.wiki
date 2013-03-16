@@ -76,7 +76,7 @@ _All sounds_ follow this format `SOUND-VOLUME-PITCH-DELAY`, where `SOUND` is the
 View the <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Sounds" target="_blank">_complete list of sounds_</a> to determine which sound is right for you.
 
 #### **Strings | Special variables** <A NAME="variables">
-_All strings_, with the exception of custom death messages and region-check messages, can use four special variables which are automatically converted to their corresponding values upon use.
+_All strings_, unless otherwise specified, can use four special variables which are automatically converted to their corresponding values upon use.
 
     <shooter> - Will be converted to the shooter's name.
     <victim> - Will be converted to the victim's name.
@@ -738,7 +738,11 @@ The <A HREF="#sounds">sound(s)</A> played when the device is deployed. For:
 * _landmine_ - This sound will be played when the mine is placed.
 
 #### Message_Trigger_Placer:
+The message the _placer of the device_ will receive when the device is triggered. Supports all <A HREF="#variables">special variables</A> except for `<flight>` and `<damage>`.
+
 #### Message_Trigger_Victim:
+The message the victim will receive upon triggering an explosive device, such as a landmine. Supports all <A HREF="#variables">special variables</A> except for `<flight>` and `<damage>`.
+
 #### Sounds_Alert_Placer:
 The <A HREF="#sounds">sound(s)</A> the _owner of the device_ hears when the device is triggered. For:
 
