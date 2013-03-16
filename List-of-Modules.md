@@ -1,4 +1,4 @@
-## **░ All modules for CrackShot v0.811**
+## **░ All modules for CrackShot v0.812**
 Take a deep breath. This is the _complete list of modules_, and should only be used as a reference. You would _never_ use all of these modules for a single weapon! Pick the modules and respective nodes that you desire, slap them together like blocks of _Lego_, and that will form your final weapon.
 
 Any particular node or module you would like to read more about? Visit the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot" target="_blank">_complete guide to CrackShot_</a> for information on everything that exists in the configuration file.
@@ -7,7 +7,6 @@ Any particular node or module you would like to read more about? Visit the <a hr
         Item_Information:
             Item_Name:
             Item_Type:
-            Item_Has_Durability:
             Item_Lore:
             Enchantment_To_Check:
             Skip_Name_Check:
@@ -156,8 +155,18 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Entity_Disable_Drops:
             Message_Shooter:
             Message_Victim:
+        Explosive_Devices:
+            Enable:
+            Device_Type:
+            Device_Info:
+            Sounds_Deploy:
+            Message_Trigger_Placer:
+            Message_Trigger_Victim:
+            Sounds_Alert_Placer:
+            Sounds_Trigger:
         Explosions:
             Enable:
+            Ignite_Victims:
             Enable_Friendly_Fire:
             Enable_Owner_Immunity:
             Explosion_No_Damage:
