@@ -24,6 +24,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Disable:
             Right_Click_To_Shoot:
             Cancel_Left_Click_Block_Damage:
+            Cancel_Right_Click_Interactions:
             Delay_Between_Shots:
             Recoil_Amount:
             Projectile_Amount:
