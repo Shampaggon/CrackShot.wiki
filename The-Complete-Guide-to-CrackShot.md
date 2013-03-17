@@ -207,6 +207,7 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
         Disable: <true/false>
         Right_Click_To_Shoot: <true/false>
         Cancel_Left_Click_Block_Damage: <true/false>
+        Cancel_Right_Click_Interactions: <true/false>
         Delay_Between_Shots: <ticks>
         Recoil_Amount: <amount>
         Projectile_Amount: <amount>
@@ -232,6 +233,9 @@ Note: In most cases, you would only use right-click to shoot if the weapon is fu
 
 #### Cancel_Left_Click_Block_Damage:
 Players clicking frantically while shooting a weapon may accidentally break blocks. Setting this node to `true` will cancel all block-damage for that particular weapon.
+
+#### Cancel_Right_Click_Interactions:
+Players shooting or zooming with right-click may accidentally interact with buttons, doors and so forth. If the weapon is a block or a minecart, they may also accidentally _place_ it. Setting this node to `true` will cancel all right-click interactions for that particular weapon.
 
 #### Delay_Between_Shots:
 The <A HREF="#delay">delay</A> in ticks that the player must wait before the next shot can be fired.
