@@ -759,7 +759,7 @@ The distance in blocks between each bomb.
 Examples: Setting this node to `0` will pack all the bombs into a single solid unit. Setting this node to `4` will space every individual bomb four blocks apart.
 
 #### Height_Dropped:
-The height in blocks _relative_ to the point of calling that the bombs will be dropped at.
+The height in blocks _relative_ to the point of calling from which the bombs will be dropped.
 
 Example: Setting this node to `100 ` will spawn the bombs 100 blocks above the position of the flare/projectile when the airstrike was called.
 
