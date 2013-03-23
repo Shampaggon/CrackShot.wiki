@@ -56,7 +56,7 @@
         Shooting:
             Right_Click_To_Shoot: true
             Projectile_Type: grenade
-            Grenade_Type: 46
+            Projectile_Subtype: 46
             Projectile_Speed: 10
             Sounds_Shoot: FIRE_IGNITE-2-0-0
         Explosions:
@@ -323,7 +323,7 @@
         Shooting:
             Right_Click_To_Shoot: true
             Projectile_Type: grenade
-            Grenade_Type: 351~8
+            Projectile_Subtype: 351~8
             Projectile_Speed: 10
             Sounds_Shoot: FIRE_IGNITE-2-0-0
         Explosions:
