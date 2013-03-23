@@ -761,7 +761,7 @@ Examples: Setting this node to `0` will pack all the bombs into a single solid u
 #### Height_Dropped:
 The height in blocks _relative_ to the point of calling from which the bombs will be dropped.
 
-Example: Setting this node to `100 ` will spawn the bombs 100 blocks above the position of the flare/projectile when the airstrike was called.
+Example: Setting this node to `100 ` will spawn the bombs 100 blocks above the position of the flare or projectile's point of activation.
 
 #### Vertical_Variation:
 The degree of vertical variation, in blocks, between the bombs. This node serves to randomize the nature of the strike.
