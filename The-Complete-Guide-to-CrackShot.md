@@ -744,7 +744,7 @@ The <A HREF="#particles">particle effect(s)</A> created when a thrown flare or p
 The message the _caller of the airstrike_ will receive when an airstrike is called. The only <A HREF="#variables">special variable</A> this node supports is `<shooter>`, which represents the caller of the airstrike.
 
 #### Block_Type:
-The <A HREF="#itemID">_item ID_</A> of the airstrike "bombs". These item IDs must be _blocks_. Secondary data values are supported.
+The <A HREF="#itemID">_item ID_</A> of the dropped bombs. These item IDs must be _blocks_. Secondary data values are supported.
 
 Example: Setting `Block_Type:` to `35:4` will cause the airstrike to drop _Yellow Wool_ as bombs.
 
