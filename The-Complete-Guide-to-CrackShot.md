@@ -39,6 +39,7 @@
 * <A HREF="#Cr1TiKaL">Critical hits</A>
 * <A HREF="#entity">Summon entities</A>
 * <A HREF="#flight_time">Base damage on flight time</A>
+* <A HREF="#airstrikes">Airstrikes (New!)</A>
 * <A HREF="#devices">Explosive devices (New!)</A>
 * <A HREF="#kaboom">Explosions</A>
 * <A HREF="#lightning">Lightning</A>
@@ -212,7 +213,7 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
         Recoil_Amount: <amount>
         Projectile_Amount: <amount>
         Projectile_Type: <snowball/arrow/egg/grenade>
-        Grenade_Type: <itemID> OR <itemID~data>
+        Projectile_Subtype: <itemID> OR <itemID~data>
         Remove_Arrows_On_Impact:
         Projectile_Speed: <amount>
         Projectile_Damage: <amount>
@@ -258,8 +259,8 @@ There are four values that you can input: `snowball`, `egg`, `arrow` and `grenad
 
 In a nutshell, you should stick with using only `snowball` and `grenade`.
 
-#### Grenade_Type:
-A value is only necessary if `Projectile_Type:` is set to `grenade`, and will represent the <A HREF="#itemID">item-ID</A> of the dropped item.
+#### Projectile_Subtype:
+A value is only necessary if `Projectile_Type:` is set to `grenade` or `flare`, and will represent the <A HREF="#itemID">item-ID</A> of the thrown item-drop.
 
 Note: Secondary data values are supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like the item to be a _Red Wool_, you would put `Item_Type: 35~14`.
 
@@ -731,7 +732,7 @@ Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The we
         Sounds_Airstrike: <sound>,(...)
 
 #### Enable:
-If `true`, an airstrike will be called whenever a player is struck by an ordinary projectile (snowball, egg, arrow) or when a flare is thrown.
+If `true`, an airstrike will be called whenever a player is struck by an ordinary projectile (snowball, egg, arrow) or when a `flare` (a value for `Projectile_Type:`) is thrown and activated.
 
 #### Flare_Activation_Delay:
 If `Projectile_Type:` is set to `flare`, this node will represent the <A HREF="#delay">delay</A> in ticks before the thrown flare will call in an airstrike.
