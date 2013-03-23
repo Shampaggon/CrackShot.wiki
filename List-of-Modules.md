@@ -1,4 +1,4 @@
-## **░ All modules for CrackShot v0.812**
+## **░ All modules for CrackShot v0.814**
 Take a deep breath. This is the _complete list of modules_, and should only be used as a reference. You would _never_ use all of these modules for a single weapon! Pick the modules and respective nodes that you desire, slap them together like blocks of _Lego_, and that will form your final weapon.
 
 Any particular node or module you would like to read more about? Visit the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot" target="_blank">_complete guide to CrackShot_</a> for information on everything that exists in the configuration file.
@@ -156,6 +156,22 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Entity_Disable_Drops:
             Message_Shooter:
             Message_Victim:
+        Airstrikes:
+            Enable: true
+            Flare_Activation_Delay: 60
+            Particle_Call_Airstrike: lightning
+            Message_Call_Airstrike: "&eFriendly airstrike on the way."
+            Block_Type: 144
+            Area: 4
+            Distance_Between_Bombs: 4
+            Height_Dropped: 90
+            Vertical_Variation: 10
+            Horizontal_Variation: 10
+            Multiple_Strikes:
+                Enable: true
+                Number_Of_Strikes: 3
+                Delay_Between_Strikes: 20
+            Sounds_Airstrike: ENDERMAN_STARE-2-2-0
         Explosive_Devices:
             Enable:
             Device_Type:
