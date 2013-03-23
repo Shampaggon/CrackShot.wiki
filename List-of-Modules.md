@@ -29,7 +29,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Recoil_Amount:
             Projectile_Amount:
             Projectile_Type:
-            Grenade_Type:
+            Projectile_Subtype:
             Remove_Arrows_On_Impact:
             Projectile_Speed:
             Projectile_Damage:
