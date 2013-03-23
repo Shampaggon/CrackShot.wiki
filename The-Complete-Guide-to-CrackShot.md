@@ -733,7 +733,7 @@ Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The we
         Sounds_Airstrike: <sound>,(...)
 
 #### Enable:
-If `true`, an airstrike will be called whenever a player is struck by an ordinary projectile (snowball, egg, arrow) or when a `flare` (a value for `Projectile_Type:`) is thrown and activated.
+If `true`, an airstrike will be called whenever a player is struck by an ordinary projectile (snowball, egg, arrow) or when a `flare` is thrown and activated.
 
 #### Flare_Activation_Delay:
 If `Projectile_Type:` is set to `flare`, this node will represent the <A HREF="#delay">delay</A> in ticks before the thrown flare will call in an airstrike.
