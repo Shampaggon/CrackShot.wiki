@@ -746,7 +746,7 @@ The message the _caller of the airstrike_ will receive when an airstrike is call
 #### Block_Type:
 The <A HREF="#itemID">_item ID_</A> of the dropped bombs. These item IDs must be _blocks_. Secondary data values are supported.
 
-Example: Setting `Block_Type:` to `35:4` will cause the airstrike to drop _Yellow Wool_ as bombs.
+Example: Setting `Block_Type:` to `35~4` will cause the airstrike to drop _Yellow Wool_ as bombs.
 
 #### Area:
 Airstrikes drop a _square grid_ of bombs with a certain dimension. This node represents the area/density of the airstrike.
