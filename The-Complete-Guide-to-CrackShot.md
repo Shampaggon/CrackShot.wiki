@@ -867,7 +867,7 @@ If `true`, the explosion will not deal any damage. This is useful for tactical g
 The potion-effect(s) given to victims who are fully exposed to the explosion - enemies taking shelter behind obstacles will be safe. Please refer to the <A HREF="#potions">Potion effects</A> section for setting up potion-effects, or have a look at the _Flashbang_ <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">default weapon</a>.
 
 #### Explosion_No_Grief:
-If `true`, the explosion will _not_ destroy any blocks.
+If `true`, the explosion will _not_ destroy any blocks, paintings, item-frames, or dropped items.
 
 #### Explosion_Radius:
 The radius of the explosion. For your own protection, the radius is capped at 20.
