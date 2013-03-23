@@ -30,7 +30,7 @@
 * <A HREF="#firearm">Firearm actions (gun mechanics)</A>
 * <A HREF="#scope">Scopes and iron sights</A>
 * <A HREF="#shield">Riot shields</A>
-* <A HREF="#stores">Weapon shops</A>
+* <A HREF="#stores">Sign shops</A>
 * <A HREF="#crafting">Custom crafting recipes</A>
 * <A HREF="#regions">Region checks</A>
 * <A HREF="#death_messages">Custom death messages</A>
