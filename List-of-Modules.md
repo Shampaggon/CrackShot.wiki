@@ -157,21 +157,21 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Message_Shooter:
             Message_Victim:
         Airstrikes:
-            Enable: true
-            Flare_Activation_Delay: 60
-            Particle_Call_Airstrike: lightning
-            Message_Call_Airstrike: "&eFriendly airstrike on the way."
-            Block_Type: 144
-            Area: 4
-            Distance_Between_Bombs: 4
-            Height_Dropped: 90
-            Vertical_Variation: 10
-            Horizontal_Variation: 10
+            Enable:
+            Flare_Activation_Delay:
+            Particle_Call_Airstrike:
+            Message_Call_Airstrike:
+            Block_Type:
+            Area:
+            Distance_Between_Bombs:
+            Height_Dropped:
+            Vertical_Variation:
+            Horizontal_Variation:
             Multiple_Strikes:
-                Enable: true
-                Number_Of_Strikes: 3
-                Delay_Between_Strikes: 20
-            Sounds_Airstrike: ENDERMAN_STARE-2-2-0
+                Enable:
+                Number_Of_Strikes:
+                Delay_Between_Strikes:
+            Sounds_Airstrike:
         Explosive_Devices:
             Enable:
             Device_Type:
