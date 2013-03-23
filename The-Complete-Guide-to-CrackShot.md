@@ -749,7 +749,7 @@ The <A HREF="#itemID">_item ID_</A> of the dropped bombs. These item IDs must be
 Example: Setting `Block_Type:` to `35~4` will cause the airstrike to drop _Yellow Wool_ as bombs.
 
 #### Area:
-Airstrikes drop a _square grid_ of bombs with a certain dimension. This node represents the area/density of the airstrike.
+Airstrikes drop a _square grid of bombs_ with a certain dimension. This node represents the area of that grid.
 
 Setting `Area:` to `5` will cause the airstrike to drop `5 X 5 = 25` bombs per strike. Setting `Area:` to `2` will cause the airstrike to drop `2 X 2 = 4` bombs per strike, and so on.
 
