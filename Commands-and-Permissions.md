@@ -3,7 +3,8 @@
 
 ## **░ Commands**
     /shot                       - Displays information on the plugin.
-    /shot list                  - Lists all weapons, excluding the ones that are hidden.
+    /shot list all              - Lists all weapons, excluding the ones that are hidden.
+    /shot list <page>           - Lists weapons by page number, excluding the ones that are hidden.
     /shot config reload         - Reloads the configuration.
     /shot get <weapon>          - Gives the player a weapon.
     /shot reload                - Reloads the weapon in hand.
