@@ -855,6 +855,8 @@ Note: This node is _not_ to be confused with `Explosion_Incendiary:`, which sets
 #### Enable_Friendly_Fire:
 If `true`, explosions will damage your teammates. In team-based arenas managed by plugins such as _MobArena_ and _PVP Arena_, it is generally a good idea to leave this node `false` to prevent team-killing.
 
+Note: Setting this node to `true` is _heavily discouraged_, and may cause the explosions to ignore most of the settings in the `Explosions:` module.
+
 #### Enable_Owner_Immunity:
 If `true`, the shooter (the person who _caused_ the explosion) will not be damaged by the explosion, and will not receive any potion-effects (if provided) from the explosion.
 
