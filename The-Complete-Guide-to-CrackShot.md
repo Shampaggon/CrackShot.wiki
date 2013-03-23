@@ -712,6 +712,70 @@ The maximum bonus <A HREF="#damage">damage</A> the projectile can gather.
 
 Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The weapon fires a projectile that travels for 4 ticks before striking an enemy. During this time, it had gathered a total damage of 8 units. Since 8 exceeds the maximum damage of 5, only 5 units of bonus damage is added to the total damage dealt.
 
+## **░ Airstrikes** <A NAME="airstrikes">
+    Airstrikes:
+        Enable: <true/false>
+        Flare_Activation_Delay: <ticks>
+        Particle_Call_Airstrike: <particle-effect>,(...)
+        Message_Call_Airstrike: <message>
+        Block_Type: <itemID> OR <itemID~data>
+        Area: <amount>
+        Distance_Between_Bombs: <amount>
+        Height_Dropped: <amount>
+        Vertical_Variation: <amount>
+        Horizontal_Variation: <amount>
+        Multiple_Strikes:
+            Enable: <true/false>
+            Number_Of_Strikes: <amount>
+            Delay_Between_Strikes: <ticks>
+        Sounds_Airstrike: <sound>,(...)
+
+#### Enable:
+If `true`, an airstrike will be called whenever a player is struck by an ordinary projectile (snowball, egg, arrow) or when a flare is thrown.
+
+#### Flare_Activation_Delay:
+If `Projectile_Type:` is set to `flare`, this node will represent the <A HREF="#delay">delay</A> in ticks before the thrown flare will call in an airstrike.
+
+#### Particle_Call_Airstrike:
+The <A HREF="#particles">particle effect(s)</A> created when a thrown flare or projectile calls in an airstrike. Visit the <A HREF="#particles">Particles</A> module for more information on how particle-effects are formatted.
+
+#### Message_Call_Airstrike:
+The message the _caller of the airstrike_ will receive when an airstrike is called. The only <A HREF="#variables">special variable</A> this node supports is `<shooter>`, which represents the caller of the airstrike.
+
+#### Block_Type:
+The <A HREF="#itemID">_item ID_</A> of the airstrike "bombs". These item IDs must be _blocks_. Secondary data values are supported.
+
+Example: Setting `Block_Type:` to `35:4` will cause the airstrike to drop _Yellow Wool_ as bombs.
+
+#### Area:
+Airstrikes drop a _square grid_ of bombs with a certain dimension. This node represents the area/density of the airstrike.
+
+Setting `Area:` to `5` will cause the airstrike to drop `5 X 5 = 25` bombs per strike. Setting `Area:` to `2` will cause the airstrike to drop `2 X 2 = 4` bombs per strike, and so on.
+
+#### Distance_Between_Bombs:
+The distance in blocks between each bomb.
+
+Examples: Setting this node to `0` will pack all the bombs into a single solid unit. Setting this node to `4` will space every individual bomb four blocks apart.
+
+#### Height_Dropped:
+The height in blocks _relative_ to the point of calling that the bombs will be dropped at.
+
+Example: Setting this node to `100 ` will spawn the bombs 100 blocks above the position of the flare/projectile when the airstrike was called.
+
+#### Vertical_Variation:
+The degree of vertical variation, in blocks, between the bombs. This node serves to randomize the nature of the strike.
+
+#### Horizontal_Variation:
+The degree of horizontal variation, in blocks, between the bombs. This node serves to randomize the nature of the strike.
+
+#### Multiple_Strikes:
+* _Enable:_ - Whether or not there will be _multiple_ strikes.
+* _Number_Of_Strikes:_ - The number of strikes.
+* _Delay_Between_Strikes:_ - The <A HREF="#delay">delay</A> in ticks between each strike.
+
+#### Sounds_Airstrike:
+The <A HREF="#sounds">sound(s)</A> played whenever an airstrike is called.
+
 ## **░ Explosive devices** <A NAME="devices">
     Explosive_Devices:
         Enable: <true/false>
