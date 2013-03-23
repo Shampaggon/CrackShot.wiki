@@ -367,3 +367,43 @@
             Sounds_Explode: FIRE-2-0-0,ZOMBIE_METAL-2-0-0
         Extras:
             One_Time_Use: true
+
+***
+
+#### Harrier Strike (Precision airstrike)
+Airstrike:
+    Item_Information:
+        Item_Name: "&eHarrier Strike"
+        Item_Type: 76
+        Item_Lore: "&eCalls in an airstrike at the|&eposition of the thrown flare."
+        Sounds_Acquired: BAT_TAKEOFF-1-1-0
+    Shooting:
+        Right_Click_To_Shoot: true
+        Cancel_Right_Click_Interactions: true
+        Projectile_Type: flare
+        Projectile_Subtype: 76
+        Projectile_Speed: 10
+        Sounds_Shoot: FIRE_IGNITE-2-0-0
+    Airstrikes:
+        Enable: true
+        Flare_Activation_Delay: 60
+        Particle_Call_Airstrike: lightning
+        Message_Call_Airstrike: "&eFriendly airstrike on the way."
+        Block_Type: 144
+        Area: 4
+        Distance_Between_Bombs: 4
+        Height_Dropped: 90
+        Vertical_Variation: 10
+        Horizontal_Variation: 10
+        Multiple_Strikes:
+            Enable: true
+            Number_Of_Strikes: 3
+            Delay_Between_Strikes: 20
+        Sounds_Airstrike: ENDERMAN_STARE-2-2-0
+    Explosions:
+        Enable: true
+        Explosion_No_Grief: true
+        Explosion_Radius: 4
+        Sounds_Explode: ENDERDRAGON_HIT-2-2-0
+    Extras:
+        One_Time_Use: true
