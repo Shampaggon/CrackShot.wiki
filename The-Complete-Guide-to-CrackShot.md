@@ -775,7 +775,7 @@ The degree of horizontal variation, in blocks, between the bombs. This node serv
 * _Delay_Between_Strikes:_ - The <A HREF="#delay">delay</A> in ticks between each strike.
 
 #### Sounds_Airstrike:
-The <A HREF="#sounds">sound(s)</A> played whenever an airstrike is called.
+The <A HREF="#sounds">sound(s)</A> played at the flare's point of activation or the projectile's point of impact whenever an airstrike is called.
 
 ## **░ Explosive devices** <A NAME="devices">
     Explosive_Devices:
