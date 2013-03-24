@@ -1080,7 +1080,7 @@ If `true`, a player holding this weapon upon landing will receive _no_ fall dama
         Sounds_Victim: <sound>,(...)
 
 #### Enable:
-Whether or not normal hits should display messages and/or sounds to the shooter and/or victim.
+Whether or not normal hits should display messages and/or sounds to the shooter and/or victim. Applies only to _projectiles_.
 
 Note: Use this module _appropriately_, or it will result in the shooter/victim being spammed by messages or unsuitable noises. An example of an appropriate use of this node is for _Semtex_ (sticky) grenades. When successfully hitting and "sticking" to an enemy, the shooter will be informed that an enemy has been successfully "stuck". I also like to play a soft "thoonk" noise to replicate _hit markers_, which indicate that an entity was hit.
 
