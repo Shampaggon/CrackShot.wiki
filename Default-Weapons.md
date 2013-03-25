@@ -374,7 +374,7 @@
     Airstrike:
         Item_Information:
             Item_Name: "&eHarrier Strike"
-            Item_Type: 76
+            Item_Type: 75
             Item_Lore: "&eCalls in an airstrike at the|&eposition of the thrown flare."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
@@ -383,7 +383,7 @@
             Projectile_Type: flare
             Projectile_Subtype: 76
             Projectile_Speed: 10
-            Sounds_Shoot: FIRE_IGNITE-2-0-0
+            Sounds_Shoot: FIRE_IGNITE-2-0-0,FIZZ-2-0-0
         Airstrikes:
             Enable: true
             Flare_Activation_Delay: 60
