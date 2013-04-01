@@ -419,10 +419,6 @@
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Cancel_Left_Click_Block_Damage: true
-    #    Ammo:
-    #        Enable: true
-    #        Ammo_Item_ID: 46
-    #        Take_Ammo_Per_Shot: true
         Explosive_Devices:
             Enable: true
             Device_Type: remote
