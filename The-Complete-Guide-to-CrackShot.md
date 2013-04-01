@@ -792,8 +792,8 @@ The <A HREF="#sounds">sound(s)</A> played whenever an airstrike is called.
 
 #### Enable:
 If `true`, the weapon will become an explosive device. For:
-* _landmines_ - the act of _shooting_ will involve _planting a mine_.
-* _remote-detonated explosives_ - the act of _shooting_ will involve _placing an explosive mob-head_.
+* _landmines_ - the act of shooting will involve planting a mine.
+* _remote-detonated explosives_ - the act of shooting will involve placing an explosive mob-head.
 
 Note: This module takes information from the _Explosions_ module to determine the nature of the explosion.
 
