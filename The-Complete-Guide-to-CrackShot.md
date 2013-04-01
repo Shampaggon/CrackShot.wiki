@@ -819,10 +819,10 @@ The <A HREF="#sounds">sound(s)</A> played when the device is deployed. For:
 * _remote_ - This sound will be played when an explosive mob-head is placed.
 
 #### Message_Disarm:
-Used only for `remote`-type devices. This will represent the message the _placer_ of the device_ will receive when breaking and disarming devices that he himself has placed. Supports no <A HREF="#variables">special variables</A>.
+Used only for `remote`-type devices. This will represent the message the _placer_ of the device will receive when breaking and disarming devices that he himself has placed. Supports no <A HREF="#variables">special variables</A>.
 
 #### Message_Trigger_Placer:
-The message the _placer_ of the device_ will receive when the device is triggered. Supports all <A HREF="#variables">special variables</A> except for `<flight>` and `<damage>`.
+The message the _placer_ of the device will receive when the device is triggered. Supports all <A HREF="#variables">special variables</A> except for `<flight>` and `<damage>`.
 
 #### Message_Trigger_Victim:
 The message the victim will receive upon triggering an explosive device, such as bumping into a landmine or breaking someone's remote-detonated explosive. Supports all <A HREF="#variables">special variables</A> except for `<flight>` and `<damage>`.
