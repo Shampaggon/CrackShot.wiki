@@ -781,49 +781,63 @@ The <A HREF="#sounds">sound(s)</A> played whenever an airstrike is called.
 ## **░ Explosive devices** <A NAME="devices">
     Explosive_Devices:
         Enable: <true/false>
-        Device_Type: <landmine>
-        Device_Info: <itemID> OR <itemID~data>
+        Device_Type: <landmine> OR <remote>
+        Device_Info: <itemID> OR <itemID~data> OR <Amount-UniqueID-Headname>
         Sounds_Deploy: <sound>,(...)
+        Message_Disarm: <message>
         Message_Trigger_Placer: <message>
         Message_Trigger_Victim: <message>
         Sounds_Alert_Placer: <sound>,(...)
         Sounds_Trigger: <sound>,(...)
 
 #### Enable:
-If `true`, the weapon will become an explosive device. For landmines, the act of _shooting_ will involve _planting a mine_.
+If `true`, the weapon will become an explosive device. For:
+* _landmines_ - the act of _shooting_ will involve _planting a mine_.
+* _remote-detonated explosives_ - the act of _shooting_ will involve _placing an explosive mob-head_.
 
-Note: This module takes information from the _Explosions_ module to determine the delay and nature of the explosion.
+Note: This module takes information from the _Explosions_ module to determine the nature of the explosion.
 
 #### Device_Type:
-There is currently 1 supported value:
+There are currently 2 supported values:
 
 * _landmine_ - Deploys a minecart that will explode upon contact with enemies. These mines are _permanent_ - they will be active even after server restarts - and will explode if shot by projectiles. Given that the placer is _online_ at the time, friendly-fire checking is implemented, allowing the mine to distinguish between enemies and teammates in environments managed by other plugins, such as _Factions_ or _PVPArena_. These mines can be used to guard personal property, and can be non-lethal or deadly depending on how you configure it.
+
+* _remote_ - Places an explosive mob-head (Steve) that can be remotely detonated from _any_ world, from _any_ position on the map. Friendly-fire checking is implemented - enemies attempting to break the device will set it off, while allies will not be able to break the device at all. These devices will be disarmed when broken by the person who placed it. **Fully compatible with the Ammo module.**
 
 #### Device_Info:
 The value for this node differs depending on the device type. For:
 
 * _landmine_ - This node represents the <A HREF="#itemID">_item ID_</A> of the _fuse_ (the passenger of the minecart). All mines must carry a valid fuse, so a value is required if the landmine is to function correctly.
+* _remote_ - This node assumes the following format: `Amount-UniqueID-Headname`. `Amount` determines the maximum number of remote-detonated explosives the weapon can handle. `UniqueID` must be two characters long, and must contain a value _unique_ to the weapon, that is, no other `remote`-type weapon can share the same value. `UniqueID` can contain numbers as well as uppercase and lowercase letters of the alphabet. Finally, `Headname` is a player-name that the skull will use upon being triggered.
+
+Example: If _Device_Type_ is set to `remote`, inputting `4-T7-Notch` will create a device that can place and store up to 4 explosives that will turn into Notch-heads upon activation.
 
 #### Sounds_Deploy:
 The <A HREF="#sounds">sound(s)</A> played when the device is deployed. For:
 
 * _landmine_ - This sound will be played when the mine is placed.
+* _remote_ - This sound will be played when an explosive mob-head is placed.
+
+#### Message_Disarm:
+Used only for `remote`-type devices. This will represent the message the _placer_ of the device_ will receive when breaking and disarming devices that he himself has placed. Supports no <A HREF="#variables">special variables</A>.
 
 #### Message_Trigger_Placer:
-The message the _placer of the device_ will receive when the device is triggered. Supports all <A HREF="#variables">special variables</A> except for `<flight>` and `<damage>`.
+The message the _placer_ of the device_ will receive when the device is triggered. Supports all <A HREF="#variables">special variables</A> except for `<flight>` and `<damage>`.
 
 #### Message_Trigger_Victim:
-The message the victim will receive upon triggering an explosive device, such as a landmine. Supports all <A HREF="#variables">special variables</A> except for `<flight>` and `<damage>`.
+The message the victim will receive upon triggering an explosive device, such as bumping into a landmine or breaking someone's remote-detonated explosive. Supports all <A HREF="#variables">special variables</A> except for `<flight>` and `<damage>`.
 
 #### Sounds_Alert_Placer:
 The <A HREF="#sounds">sound(s)</A> the _owner of the device_ hears when the device is triggered. For:
 
 * _landmine_ - This sound will be played when the mine is triggered by an enemy, alerting the mine-placer to possible victims.
+* _remote_ - This sound will be played when a remote-detonated explosive is manually activated by the placer, or when the explosive is set off by someone trying to break it.
 
 #### Sounds_Trigger:
 The <A HREF="#sounds">sound(s)</A> the device makes when triggered. For:
 
 * _landmine_ - This sound will be emitted by the mine when an enemy triggers it.
+* _remote_ - This sound will be emitted by the explosive when manually activated by the placer, or when an enemy tries to break it.
 
 ## **░ Explosions** <A NAME="kaboom">
     Explosions:
@@ -856,7 +870,7 @@ Note: This node is _not_ to be confused with `Explosion_Incendiary:`, which sets
 #### Damage_Multiplier:
 The percentage to multiply the explosion's damage by.
 
-Example: A value of `50` would cause the explosion to deal half-damage (50%). A value of `200` would cause the explosion to deal double damage (200%).
+Example: A value of `50` would cause the explosion to deal half damage (50%). A value of `200` would cause the explosion to deal double damage (200%).
 
 #### Enable_Friendly_Fire:
 If `true`, explosions will damage your teammates. In team-based arenas managed by plugins such as _MobArena_ and _PVP Arena_, it is generally a good idea to leave this node `false` to prevent team-killing.
