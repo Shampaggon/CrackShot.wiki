@@ -1,4 +1,4 @@
-## **░ All default weapons of CrackShot v0.814 and above**
+## **░ All default weapons of CrackShot v0.815 and above**
 #### Python (Revolver)
     Python:
         Item_Information:
@@ -407,3 +407,35 @@
             Sounds_Explode: ENDERDRAGON_HIT-2-2-0
         Extras:
             One_Time_Use: true
+
+***
+
+#### C4 (Remote-detonated explosive)
+    C4:
+        Item_Information:
+            Item_Name: "&eC4"
+            Item_Type: 69
+            Item_Lore: "&eTwo plastic explosives.|&eRight-click to place.|&eLeft-click to remotely detonate."
+            Sounds_Acquired: BAT_TAKEOFF-1-1-0
+        Shooting:
+            Cancel_Left_Click_Block_Damage: true
+    #    Ammo:
+    #        Enable: true
+    #        Ammo_Item_ID: 46
+    #        Take_Ammo_Per_Shot: true
+        Explosive_Devices:
+            Enable: true
+            Device_Type: remote
+            Device_Info: 2-1A-TheStabbyBunny
+            Sounds_Deploy: CHICKEN_EGG_POP-2-1-0
+            Message_Disarm: "&eYou have disarmed an explosive device."
+            Message_Trigger_Placer: "&e<victim> has set off your C4!"
+            Message_Trigger_Victim: "&eYou have set off <shooter>'s C4!"
+            Sounds_Alert_Placer: CLICK-2-1-0
+            Sounds_Trigger: SHEEP_SHEAR-2-1-0
+        Explosions:
+            Enable: true
+            Explosion_No_Grief: true
+            Explosion_Radius: 6
+            Explosion_Delay: 16
+            Sounds_Explode: ZOMBIE_WOOD-2-0-0
