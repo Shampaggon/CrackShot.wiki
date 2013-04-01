@@ -829,6 +829,7 @@ The <A HREF="#sounds">sound(s)</A> the device makes when triggered. For:
     Explosions:
         Enable: <true/false>
         Ignite_Victims: <ticks>
+        Damage_Multiplier: <percentage>
         Enable_Friendly_Fire: <true/false>
         Enable_Owner_Immunity: <true/false>
         Explosion_No_Damage: <true/false>
@@ -851,6 +852,11 @@ Note: These explosions are compatible with all region-protection plugins such as
 If the given value is greater than zero, the explosion will set victims on fire. Provide a <A HREF="#delay">duration</A> that determines how long the victims should stay alight for.
 
 Note: This node is _not_ to be confused with `Explosion_Incendiary:`, which sets _destroyed_ blocks on fire.
+
+#### Damage_Multiplier:
+The percentage to multiply the explosion's damage by.
+
+Example: A value of `50` would cause the explosion to deal half-damage (50%). A value of `200` would cause the explosion to deal double damage (200%).
 
 #### Enable_Friendly_Fire:
 If `true`, explosions will damage your teammates. In team-based arenas managed by plugins such as _MobArena_ and _PVP Arena_, it is generally a good idea to leave this node `false` to prevent team-killing.
