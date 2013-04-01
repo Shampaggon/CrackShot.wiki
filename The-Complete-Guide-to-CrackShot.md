@@ -808,6 +808,7 @@ There are currently 2 supported values:
 The value for this node differs depending on the device type. For:
 
 * _landmine_ - This node represents the <A HREF="#itemID">_item ID_</A> of the _fuse_ (the passenger of the minecart). All mines must carry a valid fuse, so a value is required if the landmine is to function correctly.
+
 * _remote_ - This node assumes the following format: `Amount-UniqueID-Headname`. `Amount` determines the maximum number of remote-detonated explosives the weapon can handle. `UniqueID` must be two characters long, and must contain a value _unique_ to the weapon - no other `remote`-type weapon should share the same value. `UniqueID` can contain numbers as well as uppercase and lowercase letters of the alphabet. Finally, `Headname` is a player-name that the skull will use upon being triggered.
 
 Example: If _Device_Type_ is set to `remote`, inputting `4-T7-Notch` will create a device that can place and store up to 4 explosives that will turn into Notch-heads upon activation.
@@ -816,6 +817,7 @@ Example: If _Device_Type_ is set to `remote`, inputting `4-T7-Notch` will create
 The <A HREF="#sounds">sound(s)</A> played when the device is deployed. For:
 
 * _landmine_ - This sound will be played when the mine is placed.
+
 * _remote_ - This sound will be played when an explosive mob-head is placed.
 
 #### Message_Disarm:
@@ -831,12 +833,14 @@ The message the victim will receive upon triggering an explosive device, such as
 The <A HREF="#sounds">sound(s)</A> the _owner of the device_ hears when the device is triggered. For:
 
 * _landmine_ - This sound will be played when the mine is triggered by an enemy, alerting the mine-placer to possible victims.
+
 * _remote_ - This sound will be played when a remote-detonated explosive is manually activated by the placer, or when the explosive is set off by someone trying to break it.
 
 #### Sounds_Trigger:
 The <A HREF="#sounds">sound(s)</A> the device makes when triggered. For:
 
 * _landmine_ - This sound will be emitted by the mine when an enemy triggers it.
+
 * _remote_ - This sound will be emitted by the explosive when manually activated by the placer, or when an enemy tries to break it.
 
 ## **░ Explosions** <A NAME="kaboom">
