@@ -874,7 +874,7 @@ Note: This node is _not_ to be confused with `Explosion_Incendiary:`, which sets
 #### Damage_Multiplier:
 The percentage to multiply the explosion's damage by.
 
-Example: A value of `50` would cause the explosion to deal half damage (50%). A value of `200` would cause the explosion to deal double damage (200%).
+Example: A value of `50` would cause the explosion to deal half damage (50%). A value of `200` would cause the explosion to deal double damage (200%). Please note that you cannot _completely_ nullify the damage of the explosion by giving this node a value of `0` (0%).
 
 #### Enable_Friendly_Fire:
 If `true`, explosions will damage your teammates. In team-based arenas managed by plugins such as _MobArena_ and _PVP Arena_, it is generally a good idea to leave this node `false` to prevent team-killing.
