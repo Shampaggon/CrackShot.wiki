@@ -811,7 +811,7 @@ The value for this node differs depending on the device type. For:
 
 * _landmine_ - This node represents the <A HREF="#itemID">_item ID_</A> of the _fuse_ (the passenger of the minecart). All mines must carry a valid fuse, so a value is required if the landmine is to function correctly.
 
-* _remote_ - This node assumes the following format: `Amount-UniqueID-Headname`. `Amount` determines the maximum number of remote-detonated explosives the weapon can handle. `UniqueID` must be two characters long, and must contain a value _unique_ to the weapon - no other `remote`-type weapon should share the same value. `UniqueID` can contain numbers as well as uppercase and lowercase letters of the alphabet. Finally, `Headname` is a player-name that the skull will use upon being triggered.
+* _remote_ - This node assumes the following format: `Amount-UniqueID-Headname`. `Amount` determines the maximum number of remote-detonated explosives the weapon can handle. `UniqueID` must be two characters long, and must contain a value _unique_ to the weapon - no other `remote`-type weapon should share the same value. `UniqueID` can contain numbers as well as uppercase and lowercase letters of the alphabet. Finally, `Headname` is a player-name that the mob-head will use upon being triggered.
 
 Example: If _Device_Type_ is set to `remote`, inputting `4-T7-Notch` will create a device that can place and store up to 4 explosives that will turn into Notch-heads upon activation.
 
