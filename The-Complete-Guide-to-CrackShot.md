@@ -119,7 +119,10 @@ Note: If a color-code is used in a particular string, that entire string _must_ 
     &r 	    Reset
 
 #### **Stackable values** <A NAME="stacks">
-In the examples below, you may come across `(...)` in things like `Sounds_Acquired: <sound>,(...)`, `Firework_Shoot: <firework>,(...)` and `Make_Victim_Run_Commmand: <command>|(...)`.
+In the examples below, you may come across `(...)` in things like:
+* `Sounds_Acquired: <sound>,(...)`
+* `Firework_Shoot: <firework>,(...)`
+* `Make_Victim_Run_Commmand: <command>|(...)`
 
 While at first glance it may appear a little bizarre, `(...)` simply means that the values are _stackable_. That is, _multiple values_ are supported.
 
