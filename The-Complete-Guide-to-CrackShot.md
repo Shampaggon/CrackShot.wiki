@@ -800,14 +800,18 @@ If `true`, the weapon will become an explosive device. For:
 
 * _remote-detonated explosives_ - the act of shooting will involve placing an explosive mob-head.
 
+* _trap_ - in layman's terms: place this in a dispenser; triggering the dispenser will result in an explosion. Place this in a chest; opening the chest will result in an explosion. Drop this item onto the ground; picking it up will result in an explosion. Owners cannot trigger their own traps.
+
 Note: This module takes information from the _Explosions_ module to determine the nature of the explosion.
 
 #### Device_Type:
-There are currently 2 supported values:
+There are currently 3 supported values:
 
 * _landmine_ - Deploys a minecart that will explode upon contact with enemies. These mines are _permanent_ - they will be active even after server restarts - and will explode if shot by projectiles. Given that the placer is _online_ at the time, friendly-fire checking is implemented, allowing the mine to distinguish between enemies and teammates in environments managed by other plugins, such as _Factions_ or _PVPArena_. These mines can be used to guard personal property, and can be non-lethal or deadly depending on how you configure it.
 
-* _remote_ - Places an explosive mob-head (Steve) that can be remotely detonated from _any_ world, from _any_ position on the map. Friendly-fire checking is implemented - enemies attempting to break the device will set it off, while allies will not be able to break the device at all. These devices will be disarmed when broken by the person who placed it. Inherits the building properties of the item specified in the _Item_Type_ node of the _Item_Information_ module, so make sure it's a placeable block! **Fully compatible with the Ammo module.**
+* _remote_ - Places an explosive mob-head (Steve) that can be remotely detonated from _any_ world, from _any_ position on the map. Friendly-fire checking is implemented - enemies attempting to break the device will set it off, while allies will not be able to break the device at all. These devices will be disarmed when broken by the person who placed it. Inherits the building properties of the item specified in the _Item_Type_ node of the _Item_Information_ module, so make sure it's a placeable block! **Fully compatible with the Ammo module and the One_Time_Use node.**
+
+* _trap_ - An item which will explode when a chest containing the item is opened, when shot out of a dispenser or when picked up by enemies. When activated, these items will bind with their _owner_, who will not be able to trigger their own traps. As usual, friendly-fire checking is implemented as long as the owner is online at the time - allies who attempt to pick up the item or open a chest containing the item will not trigger the device. Note that traps will never run out when fired from dispensers.
 
 #### Device_Info:
 The value for this node differs depending on the device type. For:
@@ -815,6 +819,8 @@ The value for this node differs depending on the device type. For:
 * _landmine_ - This node represents the <A HREF="#itemID">_item ID_</A> of the _fuse_ (the passenger of the minecart). All mines must carry a valid fuse, so a value is required if the landmine is to function correctly.
 
 * _remote_ - This node assumes the following format: `Amount-UniqueID-Headname`. `Amount` determines the maximum number of remote-detonated explosives the weapon can handle. `UniqueID` must be two characters long, and must contain a value _unique_ to the weapon - no other `remote`-type weapon should share the same value. `UniqueID` can contain numbers as well as uppercase and lowercase letters of the alphabet. Finally, `Headname` is a player-name that the mob-head will use upon being triggered.
+
+* _trap_ - This node assumes the following format: `Chests-Pickups-Dispensers-Reusable-NoItemDespawn`. Each value requires a simple `true` or `false` value. `Chests`, `Pickups` and `Dispensers` refers to whether or not the trap will be triggered when a chest containing the item is _opened_, when the dropped item is picked up or when the item is fired from a dispenser. Setting `Reusable` to `true` will make traps _never_ run out (dropped items can be triggered more than once, and so forth). Setting `NoItemDespawn` to `true` will cause the dropped item to _never_ despawn - useful for minefields that are composed of dropped item-traps.
 
 Example: If _Device_Type_ is set to `remote`, inputting `4-T7-Notch` will create a device that can place and store up to 4 explosives that will turn into Notch-heads upon activation.
 
@@ -825,6 +831,8 @@ The <A HREF="#sounds">sound(s)</A> played when the device is deployed. For:
 
 * _remote_ - This sound will be played when an explosive mob-head is placed.
 
+* _trap_ - This sound will be played when the device is activated by a player.
+
 #### Message_Disarm:
 Used only for `remote`-type devices. This will represent the message the _placer_ of the device will receive when breaking and disarming devices that he himself has placed. Supports no <A HREF="#variables">special variables</A>.
 
@@ -832,7 +840,7 @@ Used only for `remote`-type devices. This will represent the message the _placer
 The message the _placer_ of the device will receive when the device is triggered. Supports all <A HREF="#variables">special variables</A> except for `<flight>` and `<damage>`.
 
 #### Message_Trigger_Victim:
-The message the victim will receive upon triggering an explosive device, such as bumping into a landmine or breaking someone's remote-detonated explosive. Supports all <A HREF="#variables">special variables</A> except for `<flight>` and `<damage>`.
+The message the victim will receive upon triggering an explosive device, such as bumping into a landmine, breaking someone's remote-detonated explosive, or opening a chest containing a booby trap. Supports all <A HREF="#variables">special variables</A> except for `<flight>` and `<damage>`.
 
 #### Sounds_Alert_Placer:
 The <A HREF="#sounds">sound(s)</A> the _owner of the device_ hears when the device is triggered. For:
@@ -841,12 +849,16 @@ The <A HREF="#sounds">sound(s)</A> the _owner of the device_ hears when the devi
 
 * _remote_ - This sound will be played when a remote-detonated explosive is manually activated by the placer, or when the explosive is set off by someone trying to break it.
 
+* _trap_ - This sound will be played when a booby trap is activated by either a player opening a chest containing a booby trap, or a player picking up a booby-trap item.
+
 #### Sounds_Trigger:
 The <A HREF="#sounds">sound(s)</A> the device makes when triggered. For:
 
 * _landmine_ - This sound will be emitted by the mine when an enemy triggers it.
 
 * _remote_ - This sound will be emitted by the explosive when manually activated by the placer, or when an enemy tries to break it.
+
+* _trap_ - This sound will be emitted by the trap when an enemy opens a chest containing the trap, an enemy picks up a booby-trap item, or when shot out of a dispenser.
 
 ## **░ Explosions** <A NAME="kaboom">
     Explosions:
@@ -1138,6 +1150,10 @@ The <A HREF="#sounds">sound(s)</A> played at the victim's position upon being hi
 
 #### One_Time_Use:
 Highly recommended for grenades and the like. If `true`, each time the weapon is used, one will be taken out of the player's hand.
+
+For **remote-type** explosive devices, setting this node to `true` will:
+* prevent the device from recharging its ammo after each detonation and
+* -destroy the device after its ammo reaches zero
 
 Example: _MrDerp_ is holding onto 6 _Frag Grenades_ that have `One_Time_Use:` set to `true`. He right-clicks and throws one of the grenades. He now has 5 _Frag Grenades_ left.
 
