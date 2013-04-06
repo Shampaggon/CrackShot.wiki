@@ -811,7 +811,7 @@ There are currently 3 supported values:
 
 * _remote_ - Places an explosive mob-head (Steve) that can be remotely detonated from _any_ world, from _any_ position on the map. Friendly-fire checking is implemented - enemies attempting to break the device will set it off, while allies will not be able to break the device at all. These devices will be disarmed when broken by the person who placed it. Inherits the building properties of the item specified in the _Item_Type_ node of the _Item_Information_ module, so make sure it's a placeable block! **Fully compatible with the Ammo module and the One_Time_Use node.**
 
-* _trap_ - An item which will explode when a chest containing the item is opened, when shot out of a dispenser or when picked up by enemies. When activated, these items will bind with their _owner_, who will not be able to trigger their own traps. As usual, friendly-fire checking is implemented as long as the owner is online at the time - allies who attempt to pick up the item or open a chest containing the item will not trigger the device. Note that traps will never run out when fired from dispensers.
+* _trap_ - An item which will explode when a chest containing the item is opened, when shot out of a dispenser or when picked up by enemies. A trap will not work until a player has given it an owner by _activating_ it. Owners will not be able to trigger their own traps. As usual, friendly-fire checking is implemented as long as the owner is online at the time - allies who attempt to pick up the item or open a chest containing the item will not trigger the device. Note that traps will never run out when fired from dispensers.
 
 #### Device_Info:
 The value for this node differs depending on the device type. For:
@@ -849,7 +849,7 @@ The <A HREF="#sounds">sound(s)</A> the _owner of the device_ hears when the devi
 
 * _remote_ - This sound will be played when a remote-detonated explosive is manually activated by the placer, or when the explosive is set off by someone trying to break it.
 
-* _trap_ - This sound will be played when a booby trap is activated by either a player opening a chest containing a booby trap, or a player picking up a booby-trap item.
+* _trap_ - This sound will be played when a booby trap is triggered by either a player opening a chest containing a booby trap, or a player picking up a booby-trap item.
 
 #### Sounds_Trigger:
 The <A HREF="#sounds">sound(s)</A> the device makes when triggered. For:
@@ -858,7 +858,7 @@ The <A HREF="#sounds">sound(s)</A> the device makes when triggered. For:
 
 * _remote_ - This sound will be emitted by the explosive when manually activated by the placer, or when an enemy tries to break it.
 
-* _trap_ - This sound will be emitted by the trap when an enemy opens a chest containing the trap, an enemy picks up a booby-trap item, or when shot out of a dispenser.
+* _trap_ - This sound will be emitted by the trap when an enemy opens a chest containing the trap, an enemy picks up a booby-trap item, or when the trap is shot out of a dispenser.
 
 ## **░ Explosions** <A NAME="kaboom">
     Explosions:
