@@ -148,7 +148,7 @@
         Item_Information:
             Item_Name: "&eM40A3"
             Item_Type: 104
-            Item_Lore: "&eBolt-action sniper rifle.|&eDeals double damage on headshots."
+            Item_Lore: "&eBolt-action sniper rifle.|&eEquipped with a night vision scope.|&eDeals double damage on headshots."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Cancel_Left_Click_Block_Damage: true
