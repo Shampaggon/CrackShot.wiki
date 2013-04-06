@@ -784,8 +784,8 @@ The <A HREF="#sounds">sound(s)</A> played whenever an airstrike is called.
 ## **░ Explosive devices** <A NAME="devices">
     Explosive_Devices:
         Enable: <true/false>
-        Device_Type: <landmine> OR <remote>
-        Device_Info: <itemID> OR <itemID~data> OR <Amount-UniqueID-Headname>
+        Device_Type: <landmine> OR <remote> OR <trap>
+        Device_Info: <itemID> OR <itemID~data> OR <Amount-UniqueID-Headname> OR <Chest-Pickup-Dispenser-Reusable-NoItemDespawn>
         Sounds_Deploy: <sound>,(...)
         Message_Disarm: <message>
         Message_Trigger_Placer: <message>
