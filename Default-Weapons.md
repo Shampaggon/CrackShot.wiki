@@ -1,4 +1,4 @@
-## **░ All default weapons of CrackShot v0.815 and above**
+## **░ All default weapons of CrackShot v0.816 and above**
 #### Python (Revolver)
     Python:
         Item_Information:
@@ -419,6 +419,10 @@
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Cancel_Left_Click_Block_Damage: true
+#    Ammo:
+#        Enable: true
+#        Ammo_Item_ID: 46
+#        Take_Ammo_Per_Shot: true
         Explosive_Devices:
             Enable: true
             Device_Type: remote
@@ -435,3 +439,32 @@
             Explosion_Radius: 6
             Explosion_Delay: 16
             Sounds_Explode: ZOMBIE_WOOD-2-0-0
+#    Extras:
+#        One_Time_Use: true
+
+***
+
+#### Trinket (Booby trap)
+    Trinket:
+        Item_Information:
+            Item_Name: "&eTrinket"
+            Item_Type: 264
+            Item_Lore: "&eLeft-click to set the owner.|&eExplodes when:|&e- picked up|&e- shot out of a dispenser (unlimited)|&e- a chest containing this item is opened"
+            Sounds_Acquired: BAT_TAKEOFF-1-1-0
+        Explosive_Devices:
+            Enable: true
+            Device_Type: trap
+            Device_Info: true-true-true-false-false
+            Sounds_Deploy: ITEM_PICKUP-2-0-0
+            Message_Trigger_Placer: "&e<victim> has triggered your booby trap!"
+            Message_Trigger_Victim: "&eYou have triggered <shooter>'s booby trap!"
+            Sounds_Trigger: SHEEP_IDLE-2-1-0
+        Explosions:
+            Enable: true
+            Explosion_No_Grief: true
+            Enable_Owner_Immunity: true
+            Damage_Multiplier: 25
+            Explosion_Radius: 5
+            Explosion_Potion_Effect: POISON-100-2,HUNGER-100-2
+            Explosion_Delay: 10
+            Sounds_Explode: WITHER_SHOOT-2-2-0
