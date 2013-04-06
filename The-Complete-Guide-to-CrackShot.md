@@ -831,7 +831,7 @@ The <A HREF="#sounds">sound(s)</A> played when the device is deployed. For:
 
 * _remote_ - This sound will be played when an explosive mob-head is placed.
 
-* _trap_ - This sound will be played when the device is activated by a player.
+* _trap_ - This sound will be played when the device is first activated by a player.
 
 #### Message_Disarm:
 Used only for `remote`-type devices. This will represent the message the _placer_ of the device will receive when breaking and disarming devices that he himself has placed. Supports no <A HREF="#variables">special variables</A>.
@@ -1153,7 +1153,7 @@ Highly recommended for grenades and the like. If `true`, each time the weapon is
 
 For **remote-type** explosive devices, setting this node to `true` will:
 * prevent the device from recharging its ammo after each detonation and
-* -destroy the device after its ammo reaches zero
+* destroy the device after its ammo reaches zero
 
 Example: _MrDerp_ is holding onto 6 _Frag Grenades_ that have `One_Time_Use:` set to `true`. He right-clicks and throws one of the grenades. He now has 5 _Frag Grenades_ left.
 
