@@ -816,7 +816,7 @@ There are currently 3 supported values:
 #### Device_Info:
 The value for this node differs depending on the device type. For:
 
-* _landmine_ - This node represents the <A HREF="#itemID">_item ID_</A> of the _fuse_ (the passenger of the minecart). All mines must carry a valid fuse, so a value is required if the landmine is to function correctly. Supports secondary data values - a value of `35` would represent _Wool_, while a value of `35~6` would represent _Pink Wool_.
+* _landmine_ - Assumes the following format: `<itemID>` or `<itemID~data>`. This node represents the <A HREF="#itemID">_item ID_</A> of the _fuse_ (the passenger of the minecart). All mines must carry a valid fuse, so a value is required if the landmine is to function correctly. Supports secondary data values - a value of `35` would represent _Wool_, while a value of `35~6` would represent _Pink Wool_.
 
 * _remote_ - This node assumes the following format: `Amount-UniqueID-Headname`. `Amount` determines the maximum number of remote-detonated explosives the weapon can handle. `UniqueID` must be two characters long, and must contain a value _unique_ to the weapon - no other `remote`-type weapon should share the same value. `UniqueID` can contain numbers as well as uppercase and lowercase letters of the alphabet. Finally, `Headname` is a player-name that the mob-head will use upon being triggered.
 
