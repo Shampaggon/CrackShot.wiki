@@ -345,7 +345,7 @@
         Item_Information:
             Item_Name: "&eToaster"
             Item_Type: 343
-            Item_Lore: "&eAnti-personnel mine.|&eTriggers a fiery explosion upon contact."
+            Item_Lore: "&eAnti-personnel mine.|&eTriggers a fiery explosion when:|&e- walked into by mobs or players|&e- struck with fists or items|&e- shot by projectiles"
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Right_Click_To_Shoot: true
