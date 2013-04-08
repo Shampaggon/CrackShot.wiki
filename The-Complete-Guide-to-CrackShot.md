@@ -215,7 +215,7 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
         Delay_Between_Shots: <ticks>
         Recoil_Amount: <amount>
         Projectile_Amount: <amount>
-        Projectile_Type: <snowball/arrow/egg/grenade>
+        Projectile_Type: <snowball/arrow/egg/grenade/flare>
         Projectile_Subtype: <itemID> OR <itemID~data>
         Remove_Arrows_On_Impact: <true/false>
         Projectile_Speed: <amount>
