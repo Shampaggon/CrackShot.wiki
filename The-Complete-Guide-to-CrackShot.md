@@ -62,7 +62,7 @@ Be aware that all _Bullet_Spread_ nodes will default to 0 if no value is provide
 Note: All nodes that require either `true` or `false` will default to `false` if no value is provided, or if the node is removed. Therefore, if you have a node set to `false`, you don't need to leave it hanging around - you can simply remove it!
 
 #### **Weapons folder** <A NAME="folder">
-_CrackShot_ will load any configuration file that it can find in the 'weapons' folder. As shown by the default configuration files _defaultWeapons.yml_ and _defaultExplosives.yml_, you can have multiple weapons in one file. You can even fit _all_ your weapons into one file, if you want. Some people prefer to have an individual file for each weapon, some don't. It's up to you how you want to organize your creations.
+_CrackShot_ will load any configuration file that it can find in the 'weapons' folder - the name of the files don't matter. As shown by the default configuration files _defaultWeapons.yml_ and _defaultExplosives.yml_, you can have multiple weapons in one file. You can even fit _all_ your weapons into one file, if you want. Some people prefer to have an individual file for each weapon, some don't. It's up to you how you want to organize your creations.
 
 #### **Item IDs** <A NAME="itemID">
 Unsure of what the ID of a particular item is? I like to refer this <a href="http://www.minecraftinfo.com/IDList.htm" target="_blank">_fantastic website_</a>. It updates whenever new content is introduced, so it is essentially _always_ up to date.
