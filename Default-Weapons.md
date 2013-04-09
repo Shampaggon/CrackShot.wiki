@@ -4,7 +4,7 @@
         Item_Information:
             Item_Name: "&ePython"
             Item_Type: 104
-            Item_Lore: "&eRevolver.|&eDeals bonus damage on shots|&eto the victim's back."
+            Item_Lore: "&eRevolver.|&eDeals bonus damage on headshots."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Cancel_Left_Click_Block_Damage: true
@@ -40,7 +40,7 @@
             Zoom_Amount: 5
             Zoom_Bullet_Spread: 0
             Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-2-2-0
-        Backstab:
+        Headshot:
             Enable: true
             Bonus_Damage: 2
 
