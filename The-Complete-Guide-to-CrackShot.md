@@ -232,7 +232,7 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
         Sounds_Shoot: <sound>,(...)
 
 #### Disable:
-If true, shooting will be disabled entirely. Generally, you would only disable shooting if you decide to turn the weapon into a riot shield.
+If true, shooting will be disabled entirely. Generally, you would only disable shooting if you decide to turn the weapon into a <A HREF="#shield">riot shield</A> or some <A HREF="#devices">explosive device</A>.
 
 #### Right_Click_To_Shoot:
 By default, left-click is used to shoot, while right-click is used for the iron sights (zooming in). Enabling this will switch things around. 
