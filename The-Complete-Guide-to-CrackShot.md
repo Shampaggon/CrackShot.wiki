@@ -503,7 +503,7 @@ The <A HREF="#sounds">sound(s)</A> played when the shield runs out of durability
 Whether or not a store for this weapon is able to be created and purchased from.
 
 #### Price:
-Specify the <A HREF="#itemID">item-type</A> and amount required for a successful transaction.
+Specify the <A HREF="#itemID">item-type</A> and amount required for a successful transaction. Does not currently support secondary data values.
 
 Example: A weapon named `Volleyball` has `Price: 266-12`. `266` is the <A HREF="#itemID">ID</A> for _Gold Ingot_, thus, purchasing a `Volleyball` from a store will cost 12 _Gold Ingots_.
 
