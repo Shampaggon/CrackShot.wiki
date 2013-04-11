@@ -366,7 +366,10 @@ Example: A player trying to shoot a weapon while having no ammunition in his inv
         Sounds_Reloading: <sound>,(...)
 
 #### Enable:
-Whether or not reloading should be enabled for this weapon. Press `Q` - or the button you use to drop your weapon - to reload. To drop weapons normally, drag them out of your inventory.
+Whether or not reloading should be enabled for this weapon. When this module is enabled:
+
+* `Q` - or the button you use to drop your weapon - will be used to reload.
+* To drop weapons normally, drag them out of your inventory.
 
 #### Reload_Amount:
 This value essentially determines the _magazine capacity_ of the weapon. In other words, how many bullets can this weapon hold and fire before a reload is required? And how many bullets will be restored to the weapon upon a reload?
