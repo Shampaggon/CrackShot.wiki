@@ -229,6 +229,7 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
             Duration: <ticks>
         Bullet_Spread: <amount>
         Reset_Fall_Distance: <true/false>
+        Sounds_Projectile: <sound>,(...)
         Sounds_Shoot: <sound>,(...)
 
 #### Disable:
@@ -291,6 +292,9 @@ Remember, this is not _accuracy_, this is _spread_. The closer this value is to 
 Sometimes a firearm's recoil is so great that you can break falls with it. That's what this node is for. If set to `true`, each time this weapon is fired, the shooter's fall-damage will be cleared.
 
 Clarification: Yes. You can now jump off a cliff, fire your gun at the feet _just_ before you hit the ground, and survive the fall.
+
+#### Sounds_Projectile:
+The <A HREF="#sounds">sound(s)</A> played by the projectile. Use this node for beeping grenades and so forth.
 
 #### Sounds_Shoot:
 The <A HREF="#sounds">sound(s)</A> played whenever the weapon is fired.
