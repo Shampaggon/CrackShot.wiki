@@ -1167,6 +1167,9 @@ For **remote-type** explosive devices, setting this node to `true` will:
 * prevent the device from recharging its ammo after each detonation and
 * destroy the device after its ammo reaches zero
 
+For ordinary firearms, setting this node to `true` will:
+* destroy the weapon after a single shot
+
 Example: _MrDerp_ is holding onto 6 _Frag Grenades_ that have `One_Time_Use:` set to `true`. He right-clicks and throws one of the grenades. He now has 5 _Frag Grenades_ left.
 
 #### Disable_Underwater:
