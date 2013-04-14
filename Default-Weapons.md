@@ -1,4 +1,4 @@
-## **░ All default weapons of CrackShot v0.816 and above**
+## **░ All default weapons of CrackShot v0.817 and above**
 #### Python (Revolver)
     Python:
         Item_Information:
@@ -8,6 +8,7 @@
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Cancel_Left_Click_Block_Damage: true
+            Cancel_Right_Click_Interactions: true
             Delay_Between_Shots: 1
             Projectile_Amount: 1
             Projectile_Type: snowball
@@ -55,6 +56,7 @@
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Right_Click_To_Shoot: true
+            Cancel_Right_Click_Interactions: true
             Projectile_Type: grenade
             Projectile_Subtype: 46
             Projectile_Speed: 10
@@ -94,6 +96,7 @@
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Cancel_Left_Click_Block_Damage: true
+            Cancel_Right_Click_Interactions: true
             Delay_Between_Shots: 3
             Recoil_Amount: 10
             Projectile_Amount: 8
@@ -152,6 +155,7 @@
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Cancel_Left_Click_Block_Damage: true
+            Cancel_Right_Click_Interactions: true
             Recoil_Amount: 5
             Projectile_Amount: 1
             Projectile_Type: snowball
@@ -218,6 +222,7 @@
             Sign_Gun_ID: 95
         Shooting:
             Cancel_Left_Click_Block_Damage: true
+            Cancel_Right_Click_Interactions: true
             Delay_Between_Shots: 7
             Recoil_Amount: 1
             Projectile_Amount: 1
@@ -322,6 +327,7 @@
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Right_Click_To_Shoot: true
+            Cancel_Right_Click_Interactions: true
             Projectile_Type: grenade
             Projectile_Subtype: 351~8
             Projectile_Speed: 10
