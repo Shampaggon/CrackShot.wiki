@@ -2,12 +2,13 @@
     /shot,/cra,/cs
 
 ## **░ Commands**
-    /shot                       - Displays information on the plugin.
-    /shot list all              - Lists all weapons, excluding the ones that are hidden.
-    /shot list <page>           - Lists weapons by page number, excluding the ones that are hidden.
-    /shot config reload         - Reloads the configuration.
-    /shot get <weapon> <amount> - Gives the player a weapon. You may specify an amount.
-    /shot reload                - Reloads the weapon in hand.
+    /shot                               - Displays information on the plugin.
+    /shot list all                      - Lists all weapons, excluding the ones that are hidden.
+    /shot list <page>                   - Lists weapons by page number, excluding the ones that are hidden.
+    /shot config reload                 - Reloads the configuration.
+    /shot give <user> <weapon> <amount> - Gives another player a weapon with or without a specified amount.
+    /shot get <weapon> <amount>         - Gives the player a weapon. You may specify an amount.
+    /shot reload                        - Reloads the weapon in hand.
 
 ## **░ Permissions**
 By default, users can craft, buy, and use all weapons.
