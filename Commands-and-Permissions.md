@@ -23,7 +23,7 @@ By default, users can craft, buy and use all weapons.
     crackshot.shops.all         - Permission to create and destroy stores for any weapon.
     crackshot.bypass.all        - Permission to bypass region-checks for any weapon.
 
-    crackshot.give.<weapon>     - Permission to give a specific weapon.
+    crackshot.give.<weapon>     - Permission to give a specific weapon to a player.
     crackshot.get.<weapon>      - Permission to get a specific weapon.
     crackshot.use.<weapon>      - Permission to use a specific weapon.
     crackshot.craft.<weapon>    - Permission to craft a specific weapon.
