@@ -11,7 +11,7 @@
     /shot reload                        - Reloads the weapon in hand.
 
 ## **░ Permissions**
-By default, users can craft, buy, and use all weapons.
+By default, users can craft, buy and use all weapons.
 
     crackshot.reloadplugin      - Permission to reload the plugin.
     crackshot.list              - Permission to list weapons.
