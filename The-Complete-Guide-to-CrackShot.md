@@ -42,6 +42,7 @@
 * <A HREF="#flight_time">Base damage on flight time</A>
 * <A HREF="#airstrikes">Airstrikes (New!)</A>
 * <A HREF="#devices">Explosive devices (New!)</A>
+* <A HREF="#cluster">Cluster bombs (New!)</A>
 * <A HREF="#kaboom">Explosions</A>
 * <A HREF="#lightning">Lightning</A>
 * <A HREF="#potions">Potion effects</A>
@@ -871,6 +872,55 @@ The <A HREF="#sounds">sound(s)</A> the device makes when triggered. For:
 * _remote_ - This sound will be emitted by the explosive when manually activated by the placer, or when an enemy tries to break it.
 
 * _trap_ - This sound will be emitted by the trap when an enemy opens a chest containing the trap, an enemy picks up a booby-trap item, or when the trap is shot out of a dispenser.
+
+## **░ Cluster bombs** <A NAME="cluster">
+    Cluster_Bombs:
+        Enable: <true/false>
+        Bomblet_Type: <itemID> OR <itemID~data>
+        Delay_Before_Split: <ticks>
+        Number_Of_Splits: <amount>
+        Number_Of_Bomblets: <amount>
+        Speed_Of_Bomblets: <amount>
+        Delay_Before_Detonation: <ticks>
+        Detonation_Delay_Variation: <ticks>
+        Particle_Release: <particle-effect>,(...)
+        Sounds_Release: <sound>,(...)
+
+#### Enable:
+#### Bomblet_Type:
+The <A HREF="#itemID">_item ID_</A> of the released bomblets. Secondary data values are supported.
+
+#### Delay_Before_Split:
+This node represents the <A HREF="#delay">delay</A> in ticks before a cluster bomb _splits_ and releases its bomblets.
+
+#### Number_Of_Splits:
+This node represents the number of times the cluster bomb will split.
+
+Note: The amount of bomblets released is calculated by _Number_Of_Bomblets_ to the power of _Number_Of_Splits_. This means having a value of 5 for `Number_Of_Splits` and a value of 6 for `Number_Of_Bomblets` will equate to a total of 15,625 (5⁶) bomblets and consequent explosions!
+
+For your own safety, CrackShot will reject cluster bombs that release over 1000 bomblets in total.
+
+#### Number_Of_Bomblets:
+The number of bomblets a single cluster bomb will release.
+
+#### Speed_Of_Bomblets:
+The speed of the released bomblets. The higher the value, the further these bomblets will travel away from the point of release.
+
+#### Delay_Before_Detonation:
+The delay before the released bomblets _explode_.
+
+Clarification: cluster bombs _do not_ use the `Explosion_Delay:` node from the `Explosions` module.
+
+#### Detonation_Delay_Variation:
+If you do not want all of the bomblets to explode all at once, you can use this node to vary the delay by a specified amount. This node serves to randomize the nature of the explosions.
+
+Example: `Delay_Before_Detonation:` is set to 40 (2 seconds). `Detonation_Delay_Variation:` is set to 20 (1 second). This means the bomblets will have random delay from 1-3 seconds before exploding.
+
+#### Particle_Release:
+The <A HREF="#particles">particle effect(s)</A> created when a cluster bomb _splits_ and releases its bomblets. Visit the <A HREF="#particles">Particles</A> module for more information on how particle-effects are formatted.
+
+#### Sounds_Release:
+The <A HREF="#sounds">sound(s)</A> played when a cluster bomb _splits_ and releases its bomblets.
 
 ## **░ Explosions** <A NAME="kaboom">
     Explosions:
