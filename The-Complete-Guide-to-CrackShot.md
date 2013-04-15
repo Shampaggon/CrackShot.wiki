@@ -889,7 +889,7 @@ The <A HREF="#sounds">sound(s)</A> the device makes when triggered. For:
 #### Enable:
 If set to `true`, _all_ explosions caused by the weapon will release cluster bombs (with the exception of the explosions caused by <A HREF="#airstrikes">_airstrikes_</A>). Uses the _Explosions_ module to determine the nature of the bomblet-explosions.
 
-Clarification: Yes, this module can be used for landmines, remote-detonated devices, grenades, booby traps - everything that explodes except for airstrikes.
+Clarification: Yes, this module can be used for landmines, remote-detonated devices, grenades, booby traps - everything that explodes except for airstrikes. "Oh, but why no airstrike?!" - because frankly, if every bomb of an airstrike were to split and release bomblets, one's computer would probably implode.
 
 #### Bomblet_Type:
 The <A HREF="#itemID">_item ID_</A> of the released bomblets. Secondary data values are supported.
