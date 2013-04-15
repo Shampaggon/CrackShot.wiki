@@ -918,7 +918,7 @@ Clarification: Cluster bombs _do not_ use the `Explosion_Delay:` node from the `
 #### Detonation_Delay_Variation:
 If you do not want all of the bomblets to explode all at once, you can use this node to vary the delay by a specified amount. This node serves to randomize the nature of the explosions.
 
-Example: `Delay_Before_Detonation:` is set to 40 (2 seconds). `Detonation_Delay_Variation:` is set to 20 (1 second). This means the bomblets will have random delay from 1-3 seconds before exploding.
+Example: `Delay_Before_Detonation:` is set to 40 (2 seconds). `Detonation_Delay_Variation:` is set to 20 (1 second). This means the bomblets will have a delay of 2±1 seconds before exploding.
 
 #### Particle_Release:
 The <A HREF="#particles">particle effect(s)</A> created when a cluster bomb _splits_ and releases its bomblets. Visit the <A HREF="#particles">Particles</A> module for more information on how particle-effects are formatted.
