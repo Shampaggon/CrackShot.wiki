@@ -183,6 +183,17 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Message_Trigger_Victim:
             Sounds_Alert_Placer:
             Sounds_Trigger:
+        Cluster_Bombs:
+            Enable:
+            Bomblet_Type:
+            Delay_Before_Split:
+            Number_Of_Splits:
+            Number_Of_Bomblets:
+            Speed_Of_Bomblets:
+            Delay_Before_Detonation:
+            Detonation_Delay_Variation:
+            Particle_Release:
+            Sounds_Release:
         Explosions:
             Enable:
             Ignite_Victims:
