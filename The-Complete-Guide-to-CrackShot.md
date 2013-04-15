@@ -913,7 +913,7 @@ The speed of the released bomblets. The higher the value, the further these bomb
 #### Delay_Before_Detonation:
 The delay before the released bomblets _explode_.
 
-Clarification: cluster bombs _do not_ use the `Explosion_Delay:` node from the `Explosions` module.
+Clarification: Cluster bombs _do not_ use the `Explosion_Delay:` node from the `Explosions` module.
 
 #### Detonation_Delay_Variation:
 If you do not want all of the bomblets to explode all at once, you can use this node to vary the delay by a specified amount. This node serves to randomize the nature of the explosions.
