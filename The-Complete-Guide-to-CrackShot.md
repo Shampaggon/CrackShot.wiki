@@ -221,7 +221,7 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
         Delay_Between_Shots: <ticks>
         Recoil_Amount: <amount>
         Projectile_Amount: <amount>
-        Projectile_Type: <snowball/arrow/egg/grenade/flare>
+        Projectile_Type: <snowball/arrow/egg/grenade/flare/fireball/witherskull>
         Projectile_Subtype: <itemID> OR <itemID~data>
         Remove_Arrows_On_Impact: <true/false>
         Projectile_Speed: <amount>
@@ -260,15 +260,17 @@ Note: Shooting a weapon straight down with `Recoil_Amount: 40` is enough to send
 The number of projectiles that are launched per shot. For shotguns, this would generally be a value greater than one.
 
 #### Projectile_Type:
-There are five values that you can input: `snowball`, `egg`, `arrow`, `grenade` and `flare`.
+There are seven values that you can input: `snowball`, `egg`, `arrow`, `grenade`, `flare`, `fireball`, `witherskull`.
 
 * _Snowballs_ are highly recommended for ordinary projectiles.
 * _Arrows_ will completely ignore most of the settings and deal damage based on its own _velocity_.
 * _Eggs_ are not recommended unless you _really_, _really_ like baby-chickens.
 * _Grenades_ will launch a grenade in the form of a dropped item, which will explode after a specified amount of time. They do _not_ explode on impact. When a grenade _explodes_, it will use the settings defined in the `Explosions:` and `Lightning:` modules.
 * _Flares_ are similar to grenades. Instead of exploding, however, they will <A HREF="#airstrikes">_call in an airstrike_</A> after a certain period of time.
+* _Fireballs_ travel in a relatively straight line and explode upon impact. The explosion created is determined by the settings defined in the `Explosions:` module.
+* _Wither skulls_ are exactly the same as fireballs. The only differences are: [1] wither skulls look cooler, [2] they do not get deflected when punched and [3] they do not explode when hit by other projectiles.
 
-In a nutshell, you should stick with using only `snowball`, `grenade` and `flare`.
+Note that `fireball` and `witherskull` can never be truly accurate, and do not take the 'Bullet_Spread:' nodes very effectively.
 
 #### Projectile_Subtype:
 A value is only necessary if `Projectile_Type:` is set to `grenade` or `flare`, and will represent the <A HREF="#itemID">item-ID</A> of the thrown item-drop.
