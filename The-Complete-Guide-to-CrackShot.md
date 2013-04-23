@@ -956,7 +956,7 @@ The number of shrapnel released. As always, try to provide an _appropriate_ valu
 The speed of the released shrapnel. The larger the value, the further away from the explosion the shrapnel will travel.
 
 #### Place_Blocks:
-If set to `true`, the shrapnel-blocks will place themselves upon landing. If you had ever wanted an explosion that dispersed water, lava, fire and so forth, then this node is your dream.
+If set to `true`, the shrapnel-blocks will place themselves upon landing. If you had ever wanted an explosion that dispersed water, lava, fire and so forth, then this node is right for you.
 
 ## **░ Explosions** <A NAME="kaboom">
     Explosions:
