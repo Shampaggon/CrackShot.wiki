@@ -1,4 +1,4 @@
-## **░ All modules for CrackShot v0.817**
+## **░ All modules for CrackShot v0.90**
 Take a deep breath. This is the _complete list of modules_, and should only be used as a reference. You would _never_ use all of these modules for a single weapon! Pick the modules and respective nodes that you desire, slap them together like blocks of _Lego_, and that will form your final weapon.
 
 Any particular node or module you would like to read more about? Visit the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot" target="_blank">_complete guide to CrackShot_</a> for information on everything that exists in the configuration file.
@@ -178,6 +178,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Device_Type:
             Device_Info:
             Sounds_Deploy:
+            Remote_Place_Anywhere:
             Message_Disarm:
             Message_Trigger_Placer:
             Message_Trigger_Victim:
@@ -194,8 +195,15 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Detonation_Delay_Variation:
             Particle_Release:
             Sounds_Release:
+        Shrapnel:
+            Enable:
+            Block_Type:
+            Amount:
+            Speed:
+            Place_Blocks:
         Explosions:
             Enable:
+            Knockback:
             Ignite_Victims:
             Damage_Multiplier:
             Enable_Friendly_Fire:
@@ -208,6 +216,9 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Explosion_Delay:
             On_Impact_With_Anything:
             Projectile_Activation_Time:
+            Message_Shooter:
+            Message_Victim:
+            Sounds_Shooter:
             Sounds_Victim:
             Sounds_Explode:
         Lightning:
