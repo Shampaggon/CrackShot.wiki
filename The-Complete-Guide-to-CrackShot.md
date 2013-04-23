@@ -43,6 +43,7 @@
 * <A HREF="#airstrikes">Airstrikes (New!)</A>
 * <A HREF="#devices">Explosive devices (New!)</A>
 * <A HREF="#cluster">Cluster bombs (New!)</A>
+* <A HREF="#shrapnel">Shrapnel (New!)</A>
 * <A HREF="#kaboom">Explosions</A>
 * <A HREF="#lightning">Lightning</A>
 * <A HREF="#potions">Potion effects</A>
@@ -800,6 +801,7 @@ The <A HREF="#sounds">sound(s)</A> played whenever an airstrike is called.
         Device_Type: <landmine> OR <remote> OR <trap>
         Device_Info: <information>
         Sounds_Deploy: <sound>,(...)
+        Remote_Place_Anywhere: <true/false>
         Message_Disarm: <message>
         Message_Trigger_Placer: <message>
         Message_Trigger_Victim: <message>
@@ -845,6 +847,9 @@ The <A HREF="#sounds">sound(s)</A> played when the device is deployed. For:
 * _remote_ - This sound will be played when an explosive mob-head is placed.
 
 * _trap_ - This sound will be played when the device is first activated by a player.
+
+#### Remote_Place_Anywhere:
+Used only for `remote`-type devices. Setting this node to `true` will allow placement of remote-detonated explosives _anywhere_, bypassing all region-protection plugins.
 
 #### Message_Disarm:
 Used only for `remote`-type devices. This will represent the message the _placer_ of the device will receive when breaking and disarming devices that he himself has placed. Supports no <A HREF="#variables">special variables</A>.
@@ -926,9 +931,35 @@ The <A HREF="#particles">particle effect(s)</A> created when a cluster bomb _spl
 #### Sounds_Release:
 The <A HREF="#sounds">sound(s)</A> played when a cluster bomb _splits_ and releases its bomblets.
 
+## **░ Shrapnel** <A NAME="shrapnel">
+    Shrapnel:
+        Enable: <true/false>
+        Block_Type: <itemID> OR <itemID~data>
+        Amount: <amount>
+        Speed: <amount>
+        Place_Blocks: <true/false>
+
+#### Enable:
+If set to `true`, _all_ explosions caused by the weapon will release blocks of "shrapnel".
+
+#### Block_Type:
+The <A HREF="#itemID">_item ID_</A> of the dropped bombs. These item IDs must be _blocks_. Secondary data values are supported.
+
+Example: Setting `Block_Type:` to `35~4` will use _Yellow Wool_ as the shrapnel.
+
+#### Amount:
+The number of shrapnel released. As always, try to provide an _appropriate_ value.
+
+#### Speed:
+The speed of the released shrapnel. The larger the value, the further away from the explosion the shrapnel will travel.
+
+#### Place_Blocks:
+If set to `true`, the shrapnel-blocks will place themselves upon landing. If you had ever wanted an explosion that dispersed water, lava, fire and so forth, then this node is your dream.
+
 ## **░ Explosions** <A NAME="kaboom">
     Explosions:
         Enable: <true/false>
+        Knockback: <amount>
         Ignite_Victims: <ticks>
         Damage_Multiplier: <percentage>
         Enable_Friendly_Fire: <true/false>
@@ -941,6 +972,9 @@ The <A HREF="#sounds">sound(s)</A> played when a cluster bomb _splits_ and relea
         Explosion_Delay: <ticks>
         On_Impact_With_Anything: <true/false>
         Projectile_Activation_Time: <ticks>
+        Message_Shooter: <message>
+        Message_Victim: <message>
+        Sounds_Shooter: <sound>,(...)
         Sounds_Victim: <sound>,(...)
         Sounds_Explode: <sound>,(...)
 
@@ -948,6 +982,11 @@ The <A HREF="#sounds">sound(s)</A> played when a cluster bomb _splits_ and relea
 If `true`, the projectile will cause an explosion. This module applies to _all_ projectile-types, _especially_ grenades, which will rely on this module for the grenade's detonation.
 
 Note: These explosions are compatible with all region-protection plugins such as WorldGuard, Factions, and Towny. If a projectile lands in a region where explosions are disabled, it _will_ be cancelled.
+
+#### Knockback:
+Provide a value that determines the amount of knockback the explosion will deliver. Negative values are supported.
+
+Example: Giving this node a value of `-10` will cause an _implosion_ that pulls everything towards the center.
 
 #### Ignite_Victims:
 If the given value is greater than zero, the explosion will set victims on fire. Provide a <A HREF="#delay">duration</A> that determines how long the victims should stay alight for.
@@ -996,6 +1035,15 @@ By default, the projectile will only trigger an explosion when it strikes a livi
 Only works if `On_Impact_With_Anything:` is set to `true`. This node represents the <A HREF="#delay">time</A> in ticks that the projectile has to be airborne before it is primed to explode upon impact.
 
 Use: Grenade launchers (AKA "noob-tubes") from FPS games such as _Call of Duty_ fire grenades that explode upon impact after traveling in the air for a certain amount of time. Firing one straight down at your feet _will not_ cause an explosion.
+
+#### Message_Shooter:
+The <A HREF="#variables">message</A> the shooter will receive when the explosion damages an entity. This node supports `<shooter>` and `<victim>` as <A HREF="#variables">special variables</A>.
+
+#### Message_Victim:
+The <A HREF="#variables">message</A> the victim will receive upon being damaged by the explosion. The only <A HREF="#variables">special variable</A> this node supports is `<victim>`.
+
+#### Sounds_Shooter:
+The <A HREF="#sounds">sound(s)</A> the shooter will hear whenever the explosion damages an entity. Great for _hit marker_ noises.
 
 #### Sounds_Victim:
 The <A HREF="#sounds">sound(s)</A> victims hear when they are hurt by the explosion.
