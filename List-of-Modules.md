@@ -44,6 +44,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Enable:
             No_Recoil:
             Bullet_Spread:
+            Sneak_Before_Shooting:
         Burstfire:
             Enable:
             Shots_Per_Burst:
