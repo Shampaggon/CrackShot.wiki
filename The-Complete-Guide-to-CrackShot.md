@@ -308,6 +308,7 @@ The <A HREF="#sounds">sound(s)</A> played whenever the weapon is fired.
         Enable: <true/false>
         No_Recoil: <true/false>
         Bullet_Spread: <amount>
+        Sneak_Before_Shooting: <true/false>
 
 #### Enable:
 Whether or not sneaking should be taken into account.
@@ -319,6 +320,9 @@ If set to `true`, the player will experience no recoil while sneaking, that is, 
 The spread of the projectiles fired while sneaking.
 
 Trivia: In games like _Left 4 Dead 2_, you cannot aim down the sights of most weapons. In order to improve accuracy, players will need to crouch while shooting. This is exactly what this node is provided for.
+
+#### Sneak_Before_Shooting:
+If set to `true`, the player must _crouch_ by sneaking before being able to shoot. Sneaking while airborne does not count.
 
 ## **░ Burst fire** <A NAME="burst">
         Enable: <true/false>
