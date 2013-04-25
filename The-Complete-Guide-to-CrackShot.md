@@ -270,7 +270,7 @@ There are seven values that you can input: `snowball`, `egg`, `arrow`, `grenade`
 * _Fireballs_ travel in a relatively straight line and explode upon impact. The explosion created is determined by the settings defined in the `Explosions:` module.
 * _Wither skulls_ are exactly the same as fireballs. The only differences are: [1] wither skulls look cooler, [2] they do not get deflected when punched and [3] they do not explode when hit by other projectiles.
 
-Note that `fireball` and `witherskull` can never be truly accurate, and do not take the `Bullet_Spread:` nodes very effectively.
+Note that `fireball` and `witherskull` can never be truly accurate, and do not take the `Bullet_Spread:` nodes very effectively. They also deal 2-3 hearts of bonus damage upon direct hits.
 
 #### Projectile_Subtype:
 A value is only necessary if `Projectile_Type:` is set to `grenade` or `flare`, and will represent the <A HREF="#itemID">item-ID</A> of the thrown item-drop.
