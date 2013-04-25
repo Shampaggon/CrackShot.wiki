@@ -11,7 +11,7 @@
             Cancel_Right_Click_Interactions: true
             Recoil_Amount: 1
             Projectile_Amount: 1
-            Projectile_Type: witherskull
+            Projectile_Type: fireball
             Projectile_Speed: 10
             Sounds_Shoot: ZOMBIE_WOOD-2-0-0,FIZZ-2-1-0
         Abilities:
@@ -32,7 +32,7 @@
         Explosions:
             Enable: true
             Knockback: 5
-            Damage_Multiplier: 5
+            Damage_Multiplier: 10
             Explosion_No_Grief: true
             Explosion_Radius: 6
             Sounds_Shooter: SHOOT_ARROW-2-2-0
