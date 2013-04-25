@@ -457,7 +457,7 @@ Whether or not scopes or iron sights should be enabled on the weapon.
 Whether or not the scope is a night-vision scope.
 
 #### Zoom_Amount:
-The amount of zoom the scope offers. A value between 1-5 is recommended. Any value above 10 _may_ give the player a fairly accurate representation of what it might feel like to be under the influence.
+The amount of zoom the scope offers. A value between 1-5 is recommended.
 
 #### Zoom_Bullet_Spread:
 The amount of spread the fired projectile should have upon being fired.
