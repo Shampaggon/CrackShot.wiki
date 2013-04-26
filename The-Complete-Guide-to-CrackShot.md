@@ -834,6 +834,8 @@ There are currently 3 supported values:
 
 * _trap_ - An item which will explode when a chest containing the item is opened, when shot out of a dispenser or when picked up by enemies. A trap will not work until a player has given it an owner by _activating_ it. Owners will not be able to trigger their own traps. As usual, friendly-fire checking is implemented as long as the owner is online at the time - allies who attempt to pick up the item or open a chest containing the item will not trigger the device. Note that traps will never run out when fired from dispensers - the explosion will also be created on the _top_ of the dispenser.
 
+**Pressure-plate mines:** _traps_ have one unique property. When placed in an item frame, all pressure-plates within 4 blocks will generate an explosion whenever they are stepped on.
+
 #### Device_Info:
 The value for this node differs depending on the device type. For:
 
@@ -841,7 +843,7 @@ The value for this node differs depending on the device type. For:
 
 * _remote_ - This node assumes the following format: `Amount-UniqueID-Headname`. `Amount` determines the maximum number of remote-detonated explosives the weapon can handle. `UniqueID` must be two characters long, and must contain a value _unique_ to the weapon - no other `remote`-type weapon should share the same value. `UniqueID` can contain numbers as well as uppercase and lowercase letters of the alphabet. Finally, `Headname` is a player-name that the mob-head will use upon being triggered.
 
-* _trap_ - This node assumes the following format: `Chest-Pickup-Dispenser-Reusable-NoItemDespawn`. Each value requires a simple _true_ or _false_. "Chest", "Pickup" and "Dispenser" refer to whether or not the trap will be triggered when a chest containing the item is _opened_, when the dropped item is picked up or when the item is fired from a dispenser. Setting "Reusable" to _true_ will make traps _never_ run out (dropped items can be triggered more than once, and so forth). Setting "NoItemDespawn" to _true_ will cause the dropped item to _never_ despawn - useful for minefields that are composed of dropped item-traps.
+* _trap_ - This node assumes the following format: `Chest-Pickup-DispenserAndPressurePlate-Reusable-NoItemDespawn`. Each value requires a simple _true_ or _false_. "Chest", "Pickup" and "Dispenser" refer to whether or not the trap will be triggered when a chest containing the item is _opened_, when the dropped item is picked up; or when the item is fired from a dispenser or triggered by a nearby pressure plate while the item is mounted on an item frame. Setting "Reusable" to _true_ will make traps _never_ run out (dropped items can be triggered more than once, and so forth). Setting "NoItemDespawn" to _true_ will cause the dropped item to _never_ despawn - useful for minefields that are composed of dropped item-traps.
 
 Example: If _Device_Type_ is set to `remote`, inputting `4-T7-Notch` will create a device that can place and store up to 4 explosives that will turn into Notch-heads upon activation.
 
@@ -873,7 +875,7 @@ The <A HREF="#sounds">sound(s)</A> the _owner of the device_ hears when the devi
 
 * _remote_ - This sound will be played when a remote-detonated explosive is manually activated by the placer, or when the explosive is set off by someone trying to break it.
 
-* _trap_ - This sound will be played when a booby trap is triggered by either a player opening a chest containing a booby trap, or a player picking up a booby-trap item.
+* _trap_ - This sound will be played when a booby trap is triggered by either a player opening a chest containing a booby trap, a victim stepping on a pressure-plate within four blocks of an item-frame booby trap, or a player picking up a booby trap item.
 
 #### Sounds_Trigger:
 The <A HREF="#sounds">sound(s)</A> the device makes when triggered. For:
@@ -882,7 +884,7 @@ The <A HREF="#sounds">sound(s)</A> the device makes when triggered. For:
 
 * _remote_ - This sound will be emitted by the explosive when manually activated by the placer, or when an enemy tries to break it.
 
-* _trap_ - This sound will be emitted by the trap when an enemy opens a chest containing the trap, an enemy picks up a booby-trap item, or when the trap is shot out of a dispenser.
+* _trap_ - This sound will be emitted by the trap when an enemy opens a chest containing the trap, an enemy picks up a booby trap item, an enemy steps on a pressure-plate within four blocks of an item-frame booby trap, or when the trap is shot out of a dispenser.
 
 ## **░ Cluster bombs** <A NAME="cluster">
     Cluster_Bombs:
