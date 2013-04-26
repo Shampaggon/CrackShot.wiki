@@ -489,7 +489,7 @@
         Item_Information:
             Item_Name: "&eTrinket"
             Item_Type: 264
-            Item_Lore: "&eLeft-click to set the owner.|&eExplodes when:|&e- picked up|&e- shot out of a dispenser (unlimited)|&e- a chest containing this item is opened"
+            Item_Lore: "&eLeft-click to set the owner. Owners|&ecannot trigger their own traps.|&eExplodes when:|&e- picked up|&e- shot out of a dispenser|&e- a chest containing this item is opened|&eWhen placed in an item frame, causes|&epressure-plates within four blocks|&eto explode when stepped on."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Explosive_Devices:
             Enable: true
@@ -501,6 +501,7 @@
             Sounds_Trigger: SHEEP_IDLE-2-1-0
         Explosions:
             Enable: true
+            Damage_Multiplier: 50
             Explosion_No_Grief: true
             Enable_Owner_Immunity: true
             Damage_Multiplier: 25
