@@ -821,8 +821,13 @@ If `true`, the weapon will become an explosive device. For:
 
 * _remote-detonated explosives_ - the act of shooting will involve placing an explosive mob-head.
 
-* _trap_ - in layman's terms: place this in a dispenser; triggering the dispenser will result in an explosion. Place this in a chest; opening the chest will result in an explosion. Drop this item onto the ground; picking it up will result in an explosion. Place this in an item frame; pressure-plates within 4 blocks that are stepped on will result in an explosion. Owners cannot trigger their own traps.
-
+* _trap_ - traps are items with the following qualities:
+    * Place this in a dispenser; triggering the dispenser will result in an explosion.
+    * Place this in a chest; opening the chest will result in an explosion.
+    * Drop this item onto the ground; picking it up will result in an explosion.
+    * Place this in an item frame; pressure-plates within 4 blocks that are stepped on will result in an explosion.
+    * Owners cannot trigger their own traps.
+ 
 Note: This module takes information from the _Explosions_ module to determine the nature of the explosion.
 
 #### Device_Type:
@@ -833,17 +838,24 @@ There are currently 3 supported values:
 * _remote_ - Places an explosive mob-head (Steve) that can be remotely detonated from _any_ world, from _any_ position on the map. Friendly-fire checking is implemented - enemies attempting to break the device will set it off, while allies will not be able to break the device at all. These devices will be disarmed when broken by the person who placed it. Inherits the building properties of the item specified in the _Item_Type_ node of the _Item_Information_ module, so make sure it's a placeable block! **Compatible with the Ammo module and the One_Time_Use node.**
 
 * _trap_ - An item which will explode when a chest containing the item is opened, when shot out of a dispenser or when picked up by enemies. A trap will not work until a player has given it an owner by _activating_ it. Owners will not be able to trigger their own traps. As usual, friendly-fire checking is implemented as long as the owner is online at the time - allies who attempt to pick up the item or open a chest containing the item will not trigger the device. Note that traps will never run out when fired from dispensers - the explosion will also be created on the _top_ of the dispenser.
-
-**Pressure-plate mines:** _traps_ have one unique property. When placed in an item frame, all pressure-plates within 4 blocks will generate an explosion whenever they are stepped on.
+    * Pressure-plate mines - _traps_ have one unique property: when placed in an item frame, all pressure-plates within 4 blocks will generate an explosion whenever they are stepped on.
 
 #### Device_Info:
 The value for this node differs depending on the device type. For:
 
 * _landmine_ - Assumes the following format: `<itemID>` or `<itemID~data>`. This node represents the <A HREF="#itemID">_item ID_</A> of the _fuse_ (the passenger of the minecart). All mines must carry a valid fuse, so a value is required if the landmine is to function correctly. Supports secondary data values - a value of `35` would represent _Wool_, while a value of `35~6` would represent _Pink Wool_.
 
-* _remote_ - This node assumes the following format: `Amount-UniqueID-Headname`. `Amount` determines the maximum number of remote-detonated explosives the weapon can handle. `UniqueID` must be two characters long, and must contain a value _unique_ to the weapon - no other `remote`-type weapon should share the same value. `UniqueID` can contain numbers as well as uppercase and lowercase letters of the alphabet. Finally, `Headname` is a player-name that the mob-head will use upon being triggered.
-
-* _trap_ - This node assumes the following format: `Chest-Pickup-DispenserAndPressurePlate-Reusable-NoItemDespawn`. Each value requires a simple _true_ or _false_. "Chest", "Pickup" and "Dispenser" refer to whether or not the trap will be triggered when a chest containing the item is _opened_, when the dropped item is picked up; or when the item is fired from a dispenser or triggered by a nearby pressure plate while the item is mounted on an item frame. Setting "Reusable" to _true_ will make traps _never_ run out (dropped items can be triggered more than once, and so forth). Setting "NoItemDespawn" to _true_ will cause the dropped item to _never_ despawn - useful for minefields that are composed of dropped item-traps.
+* _remote_ - This node assumes the following format: `Amount-UniqueID-Headname`.
+    * `Amount` determines the maximum number of remote-detonated explosives the weapon can handle.
+    * `UniqueID` must be two characters long, and must contain a value _unique_ to the weapon - no other `remote`-type weapon should share the same value. `UniqueID` can contain numbers as well as uppercase and lowercase letters of the alphabet.
+    * `Headname` is a player-name that the mob-head will use upon being triggered.<br/>
+<br/>
+* _trap_ - This node assumes the following format: `Chest-Pickup-DispenserAndPressurePlate-Reusable-NoItemDespawn`. Each value requires a simple _true_ or _false_.
+    * `Chest` - whether or not the trap will be triggered when a chest containing the item is _opened_.
+    * `Pickup` - whether or not the trap will be triggered when the dropped item is picked up.
+    * `DispenserAndPressurePlate` - whether or not the trap will be triggered when the item is fired from a dispenser or triggered by a pressure plate within four blocks of a trap mounted on an item frame.
+    * `Reusable` - if set to _true_ will make traps _never_ run out (dropped items can be triggered more than once, and so forth). 
+    * `NoItemDespawn` - if set to _true_ will cause the dropped item to _never_ despawn - useful for minefields that are composed of dropped item-traps.
 
 Example: If _Device_Type_ is set to `remote`, inputting `4-T7-Notch` will create a device that can place and store up to 4 explosives that will turn into Notch-heads upon activation.
 
