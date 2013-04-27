@@ -826,7 +826,7 @@ If `true`, the weapon will become an explosive device. For:
     * Place this in a chest; opening the chest will result in an explosion.
     * Drop this item onto the ground; picking it up will result in an explosion.
     * Place this in an item frame; pressure-plates within 4 blocks that are stepped on will result in an explosion.
-    * Owners cannot trigger their own traps.
+    * **Owners cannot trigger their own traps**.
  
 Note: This module takes information from the _Explosions_ module to determine the nature of the explosion.
 
