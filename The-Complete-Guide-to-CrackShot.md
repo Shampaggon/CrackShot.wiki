@@ -13,6 +13,7 @@
 * <A HREF="#modules">Modules and nodes</A>
 * <A HREF="#modules">Weapons folder</A>
 * <A HREF="#itemID">Item IDs</A>
+* <A HREF="#intsplz">Integers for values</A>
 * <A HREF="#delay">Delays for dummies</A>
 * <A HREF="#damage">Damage for dummies</A>
 * <A HREF="#sounds">Customizable sounds</A>
@@ -70,6 +71,9 @@ _CrackShot_ will load any configuration file that it can find in the 'weapons' f
 Unsure of what the ID of a particular item is? I like to refer this <a href="http://www.minecraftinfo.com/IDList.htm" target="_blank">_fantastic website_</a>. It updates whenever new content is introduced, so it is essentially _always_ up to date.
 
 Note: Some nodes support _secondary data values_. For example, `98~2` will represent the item ID of _Cracked Stone Bricks_.
+
+#### **Integers for values** <A NAME="intsplz">
+Whenever a node requires a number for a value, the number must be an _integer_ or a _whole number_. In other words: `5` or `32` is supported, but `0.024` or `1.243` is not.
 
 #### **Delays for dummies** <A NAME="delay">
 _All delays_ in the configuration are in _ticks_. 20 ticks equate to 1 second.
