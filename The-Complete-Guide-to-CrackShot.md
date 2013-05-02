@@ -73,7 +73,9 @@ Unsure of what the ID of a particular item is? I like to refer this <a href="htt
 Note: Some nodes support _secondary data values_. For example, `98~2` will represent the item ID of _Cracked Stone Bricks_.
 
 #### **Integers for values** <A NAME="intsplz">
-Whenever a node requires a number for a value, the number must be an _integer_ or a _whole number_. In other words: `5` or `32` is supported, but `0.024` or `1.243` is not. Adding decimals won't cause your computer to explode; the values just won't _quite_ be taken into account.
+Whenever a node requires a number for a value, the number must be an _integer_ or a _whole number_. In other words: `5` or `32` is supported, but `0.024` or `1.243` is not.
+
+Trivia: So what happens if you add decimals? No, your computer _won't_ explode; the value will revert to zero and simply _not be taken into account_.
 
 #### **Delays for dummies** <A NAME="delay">
 _All delays_ in the configuration are in _ticks_. 20 ticks equate to 1 second.
