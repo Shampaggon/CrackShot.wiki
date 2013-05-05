@@ -543,7 +543,7 @@ This sign will use the shop configured in the <a href="https://github.com/Shampa
 
 Given that the creation was successful, this will be the final result.
 
-## **░ Custom crafting recipes (Post v0.89)** <A NAME="crafting">
+## **░ Crafting recipes ** <A NAME="crafting">
     Crafting:
         Enable: <true/false>
         Shaped: <true/false>
@@ -1225,7 +1225,7 @@ The firework effect(s) spawned at the victim when a critical hit is delivered.
 #### Particle_Backstab:
 The firework effect(s) spawned at the victim when a backstab is delivered.
 
-## **░ Special abilities** <A NAME="abilities">
+## **░ Abilities** <A NAME="abilities">
     Abilities:
         Bonus_Drops: <itemID>,(...)
         Reset_Hit_Cooldown: <true/false>
