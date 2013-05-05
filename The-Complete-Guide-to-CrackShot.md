@@ -33,7 +33,7 @@
 * <A HREF="#scope">Scopes and iron sights</A>
 * <A HREF="#shield">Riot shields</A>
 * <A HREF="#stores">Sign shops</A>
-* <A HREF="#crafting">Custom crafting recipes</A>
+* <A HREF="#crafting">Crafting recipes</A>
 * <A HREF="#regions">Region checks</A>
 * <A HREF="#death_messages">Custom death messages</A>
 * <A HREF="#headshot">Headshots</A>
@@ -50,7 +50,7 @@
 * <A HREF="#potions">Potion effects</A>
 * <A HREF="#particles">Particle effects</A>
 * <A HREF="#fireworks">Fireworks</A>
-* <A HREF="#abilities">Special abilities</A>
+* <A HREF="#abilities">Abilities</A>
 * <A HREF="#hit_events">Hit events</A>
 * <A HREF="#extras">Extras</A>
 
