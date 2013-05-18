@@ -75,7 +75,7 @@ Unsure of what the ID of a particular item is? I like to refer this <a href="htt
 Note: Some nodes support _secondary data values_. For example, `98~2` will represent the item ID of _Cracked Stone Bricks_.
 
 #### **Integers for values** <A NAME="intsplz">
-Whenever a node requires a number for a value, the number must be an _integer_ or a _whole number_. In other words: `5` or `32` is supported, but `0.024` or `1.243` is not.
+Whenever a node requires a number for a value, the number must be an _integer_ or a _whole number_. In other words: `5` or `32` is supported, but `0.024` or `1.243` is not. **However**, _all_ bullet spread nodes support decimal values.
 
 Trivia: So what happens if you add decimals? No, your computer _won't_ explode; the value will simply be considered as _zero_ and will not be taken into account.
 
@@ -273,8 +273,8 @@ The number of projectiles that are launched per shot. For shotguns, this would g
 There are seven values that you can input: `snowball`, `egg`, `arrow`, `grenade`, `flare`, `fireball`, `witherskull`.
 
 * _Snowballs_ are highly recommended for ordinary projectiles.
+* _Eggs_ are just as recommended as snowballs. Eggs fired from CrackShot weapons do not spawn chickens.
 * _Arrows_ will completely ignore most of the settings and deal damage based on its own _velocity_.
-* _Eggs_ are not recommended unless you _really_, _really_ like baby-chickens.
 * _Grenades_ will launch a grenade in the form of a dropped item, which will explode after a specified amount of time. They do _not_ explode on impact. When a grenade _explodes_, it will use the settings defined in the `Explosions:` and `Lightning:` modules.
 * _Flares_ are similar to grenades. Instead of exploding, however, they will <A HREF="#airstrikes">_call in an airstrike_</A> after a certain period of time.
 * _Fireballs_ travel in a relatively straight line and explode upon impact. The explosion created is determined by the settings defined in the `Explosions:` module.
