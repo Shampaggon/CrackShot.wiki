@@ -214,7 +214,7 @@ If set to `true`, works in a similar fashion to `Enchantment_To_Check:`. _All_ i
 
 Example: A weapon named _Fishy_ has `Item_Type: 349~7` and `Skip_Name_Check: true`. Any item with an <A HREF="#itemID">ID</A> that matches 349:7 will be automatically converted to _Fishy_, as long as that weapon does not have a name matching any other weapon in the configuration file.
 
-Note: Try to provide an appropriate <A HREF="#itemID">ID</A>! For example, if you have `Item_Type: 264` and `Skip_Name_Check: true`, then all _Diamonds_ (ID: 264) on the server will be converted into that particular _CrackShot_ weapon!
+Note: Try to provide an appropriate <A HREF="#itemID">item-ID</A> for conversion! For example, if you have `Item_Type: 264` and `Skip_Name_Check: true`, then all _Diamonds_ (ID: 264) on the server will be converted into that particular _CrackShot_ weapon!
 
 #### Sounds_Acquired:
 The <A HREF="#sounds">sound(s)</A> heard whenever a player either _spawns_ this item using `/shot get`, or purchases it through a sign shop.
