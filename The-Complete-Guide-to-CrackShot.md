@@ -1239,10 +1239,7 @@ Killing mobs with this weapon will cause them to drop the <A HREF="#itemID">item
 
 Uses: This ability can be used in conjunction with arena plugins such as MobArena for _Nazi Zombies_ styled arenas, where zombies are killed for their gold ingots, which are then used to purchase better weapons through weapon stores.
 
-Example: A weapon with `Bonus_Drops: 264,98,352` will cause a victim to drop a diamond, a stone brick, and a bone upon death.
-
-#### (Bonus_Drops) Add_Directly_Into_Inv:
-This feature has not yet been implemented. It will aim to add the bonus drops directly into the killer's inventory to prevent others from stealing the loot.
+Example: A weapon with `Bonus_Drops: 264,98,352` will cause the victim to drop a diamond, a stone brick, and a bone upon death.
 
 #### Reset_Hit_Cooldown:
 This is a particularly useful ability. You may have realized by now that hitting an entity will grant them invulnerability for a split second. This prevents them from getting hit too many times in one second. Setting this to `true` will reset the temporary invulnerability. If this node is `false`, weapons with a high rate of fire, or weapons like shotguns that fire more than one projectile, would not be as effective.
