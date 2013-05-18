@@ -93,7 +93,7 @@ _All sounds_ follow this format `SOUND-VOLUME-PITCH-DELAY`, where `SOUND` is the
 View the <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Sounds" target="_blank">_complete list of sounds_</a> to determine which sound is right for you.
 
 #### **Strings | Special variables** <A NAME="variables">
-_All strings_, unless otherwise specified, can use four special variables which are automatically converted to their corresponding values upon use.
+_All strings_, unless otherwise specified, can use four special variables which are automatically converted to their corresponding values upon interaction.
 
     <shooter> - Will be converted to the shooter's name.
     <victim> - Will be converted to the victim's name.
