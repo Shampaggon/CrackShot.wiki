@@ -545,7 +545,7 @@ This sign will use the shop configured in the <a href="https://github.com/Shampa
 
 Given that the creation was successful, this will be the final result.
 
-## **░ Custom crafting recipes ** <A NAME="crafting">
+## **░ Custom crafting recipes** <A NAME="crafting">
     Crafting:
         Enable: <true/false>
         Shaped: <true/false>
