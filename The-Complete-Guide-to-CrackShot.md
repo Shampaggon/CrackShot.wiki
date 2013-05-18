@@ -75,7 +75,7 @@ Unsure of what the ID of a particular item is? I like to refer this <a href="htt
 Note: Some nodes support _secondary data values_. For example, `98~2` will represent the item ID of _Cracked Stone Bricks_.
 
 #### **Integers for values** <A NAME="intsplz">
-Whenever a node requires a number for a value, the number must be an _integer_ or a _whole number_. In other words: `5` or `32` is supported, but `0.024` or `1.243` is not. **However**, _all_ bullet spread nodes support decimal values.
+Whenever a node requires a number for a value, the number must be an _integer_ or a _whole number_. In other words: `5` or `32` is supported, but `0.024` or `1.243` is not. Only **bullet spread** nodes support decimal values.
 
 Trivia: So what happens if you add decimals? No, your computer _won't_ explode; the value will simply be considered as _zero_ and will not be taken into account.
 
