@@ -708,7 +708,7 @@ Note: An entity that explodes upon death will create an explosion with a radius 
 Trivia: Did you know that _zombies_ and _zombie pigmen_ have baby forms?
 
 #### Make_Entities_Target_Victim:
-If `true`, will make the spawned entities target the victim.
+This node is _deprecated_ and may cause mobs to sink into the ground. If `true`, will make the spawned entities target the victim.
 
 #### Timed_Death:
 The time in ticks that the spawned entities will live for before dying.
