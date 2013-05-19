@@ -302,6 +302,8 @@ Incendiary projectiles will light victims on fire. Provide a <A HREF="#delay">du
 #### Bullet_Spread:
 Remember, this is not _accuracy_, this is _spread_. The closer this value is to 0, the more accurate the fired projectiles will be. _A value from 0-10 is recommended._ Input anything above 10 and the bullet would probably fly out the back of the barrel and hit you in the face.
 
+Note: This node supports **decimal values**, such as _2.354_, _0.22556_ or _3.5_.
+
 #### Reset_Fall_Distance:
 Sometimes a firearm's recoil is so great that you can break falls with it. That's what this node is for. If set to `true`, each time this weapon is fired, the shooter's fall-damage will be cleared.
 
@@ -328,6 +330,8 @@ If set to `true`, the player will experience no recoil while sneaking, that is, 
 
 #### Bullet_Spread:
 The spread of the projectiles fired while sneaking.
+
+Note: This node supports **decimal values**, such as _2.354_, _0.22556_ or _3.5_.
 
 Trivia: In games like _Left 4 Dead 2_, you cannot aim down the sights of most weapons. In order to improve accuracy, players will need to crouch while shooting. This is exactly what this node is provided for.
 
@@ -471,6 +475,8 @@ The amount of zoom the scope offers. A value between 1-5 is recommended.
 
 #### Zoom_Bullet_Spread:
 The amount of spread the fired projectile should have upon being fired.
+
+Note: This node supports **decimal values**, such as _2.354_, _0.22556_ or _3.5_.
 
 #### Zoom_Before_Shooting:
 If `true`, the player can _only_ shoot if zoomed in.
