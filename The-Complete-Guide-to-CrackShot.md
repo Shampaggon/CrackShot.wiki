@@ -77,7 +77,7 @@ Note: Some nodes support _secondary data values_. For example, `98~2` will repre
 #### **Integers for values** <A NAME="intsplz">
 Whenever a node requires a number for a value, the number must be an _integer_ or a _whole number_. In other words: `5` or `32` is supported, but `0.024` or `1.243` is not. Only **bullet spread** nodes support decimal values.
 
-Trivia: So what happens if you add decimals? No, your computer _won't_ explode; the value will simply be considered as _zero_ and will not be taken into account.
+Trivia: So what happens if you add decimals to nodes that aren't for bullet spread? No, your computer _won't_ explode; the value will simply be considered as _zero_ and will not be taken into account.
 
 #### **Delays for dummies** <A NAME="delay">
 _All delays_ in the configuration are in _ticks_. 20 ticks equate to 1 second.
@@ -291,7 +291,7 @@ Note: Secondary data values are supported. Simply separate the primary and secon
 If `Projectile_Type:` is set to `arrow`, arrows will be removed _immediately_ upon impact. After all, nobody likes swimming in arrows, especially if a machine-gun has been customized to fire them.
 
 #### Projectile_Speed:
-The speed of the fired projectile(s). A value from 0-100 is recommended. Anything traveling at a speed above 100 would probably enter another dimension.
+The speed of the fired projectile(s). A value from 0-40 is recommended. Values exceeding 40 will begin to show signs of _warping_ due to a visual bug on Minecraft's side. Anything traveling at a speed above 100 would probably enter another dimension.
 
 #### Projectile_Damage:
 The amount of <A HREF="#damage">damage</A> each bullet will deal.
