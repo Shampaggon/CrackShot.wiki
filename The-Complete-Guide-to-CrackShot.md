@@ -291,7 +291,7 @@ Note: Secondary data values are supported. Simply separate the primary and secon
 If `Projectile_Type:` is set to `arrow`, arrows will be removed _immediately_ upon impact. After all, nobody likes swimming in arrows, especially if a machine-gun has been customized to fire them.
 
 #### Projectile_Speed:
-The speed of the fired projectile(s). A value from 0-40 is recommended. Values exceeding 40 will begin to show signs of _warping_ due to a visual bug on Minecraft's side. Anything traveling at a speed above 100 would probably enter another dimension.
+The speed of the fired projectile(s). A value from 0-40 is recommended. Projectiles with a speed exceeding 40 will begin to show signs of _path warping_ due to a visual bug on Minecraft's side. Anything traveling at a speed above 100 would probably enter another dimension.
 
 #### Projectile_Damage:
 The amount of <A HREF="#damage">damage</A> each bullet will deal.
