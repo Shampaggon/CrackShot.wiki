@@ -269,12 +269,12 @@
             Projectile_Type: snowball
             Projectile_Speed: 40
             Projectile_Damage: 4
-            Bullet_Spread: 3
+            Bullet_Spread: 2
             Sounds_Shoot: ITEM_BREAK-2-2-2,NOTE_SNARE_DRUM-2-0-2
         Sneak:
             Enable: true
             No_Recoil: true
-            Bullet_Spread: 2
+            Bullet_Spread: 1
         Burstfire:
             Enable: true
             Shots_Per_Burst: 3
@@ -324,12 +324,12 @@
             Projectile_Type: snowball
             Projectile_Speed: 40
             Projectile_Damage: 4
-            Bullet_Spread: 3
+            Bullet_Spread: 2
             Sounds_Shoot: IRONGOLEM_HIT-2-2-0,SKELETON_HURT-2-2-0,ZOMBIE_WOOD-1-2-0
         Sneak:
             Enable: true
             No_Recoil: true
-            Bullet_Spread: 2
+            Bullet_Spread: 1
         Burstfire:
             Enable: true
             Shots_Per_Burst: 2
