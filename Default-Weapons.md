@@ -54,12 +54,8 @@
             Projectile_Type: snowball
             Projectile_Speed: 40
             Projectile_Damage: 4
-            Bullet_Spread: 2
+            Bullet_Spread: 1
             Sounds_Shoot: IRONGOLEM_HIT-2-2-0,ZOMBIE_METAL-2-2-0
-        Sneak:
-            Enable: true
-            No_Recoil: true
-            Bullet_Spread: 2
         Reload:
             Enable: true
             Reload_Amount: 6
