@@ -52,7 +52,7 @@
             Delay_Between_Shots: 1
             Projectile_Amount: 1
             Projectile_Type: snowball
-            Projectile_Speed: 60
+            Projectile_Speed: 40
             Projectile_Damage: 4
             Bullet_Spread: 2
             Sounds_Shoot: IRONGOLEM_HIT-2-2-0,ZOMBIE_METAL-2-2-0
@@ -199,7 +199,7 @@
             Recoil_Amount: 5
             Projectile_Amount: 1
             Projectile_Type: snowball
-            Projectile_Speed: 60
+            Projectile_Speed: 40
             Projectile_Damage: 10
             Bullet_Spread: 3
             Reset_Fall_Distance: true
@@ -267,7 +267,7 @@
             Recoil_Amount: 1
             Projectile_Amount: 1
             Projectile_Type: snowball
-            Projectile_Speed: 80
+            Projectile_Speed: 40
             Projectile_Damage: 4
             Bullet_Spread: 3
             Sounds_Shoot: ITEM_BREAK-2-2-2,NOTE_SNARE_DRUM-2-0-2
@@ -322,7 +322,7 @@
             Recoil_Amount: 1
             Projectile_Amount: 1
             Projectile_Type: snowball
-            Projectile_Speed: 60
+            Projectile_Speed: 40
             Projectile_Damage: 4
             Bullet_Spread: 3
             Sounds_Shoot: IRONGOLEM_HIT-2-2-0,SKELETON_HURT-2-2-0,ZOMBIE_WOOD-1-2-0
