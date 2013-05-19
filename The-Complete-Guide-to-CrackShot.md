@@ -77,7 +77,7 @@ Note: Some nodes support _secondary data values_. For example, `98~2` will repre
 #### **Integers for values** <A NAME="intsplz">
 Whenever a node requires a number for a value, the number must be an _integer_ or a _whole number_. In other words: `5` or `32` is supported, but `0.024` or `1.243` is not. Only **bullet spread** nodes support decimal values.
 
-Trivia: So what happens if you add decimals to nodes that aren't for bullet spread? No, your computer _won't_ explode; the value will simply be considered as _zero_ and will not be taken into account.
+Trivia: So what happens if you add decimals to values that aren't for bullet spread? No, your computer _won't_ explode; the value will simply be considered as _zero_ and will not be taken into account.
 
 #### **Delays for dummies** <A NAME="delay">
 _All delays_ in the configuration are in _ticks_. 20 ticks equate to 1 second.
