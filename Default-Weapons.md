@@ -9,11 +9,14 @@
         Shooting:
             Cancel_Left_Click_Block_Damage: true
             Cancel_Right_Click_Interactions: true
-            Recoil_Amount: 1
+            Recoil_Amount: 2
             Projectile_Amount: 1
             Projectile_Type: fireball
             Projectile_Speed: 10
             Sounds_Shoot: ZOMBIE_WOOD-2-0-0,FIZZ-2-1-0
+        Sneak:
+            Enable: true
+            No_Recoil: true
         Abilities:
             No_Fall_Damage: true
         Reload:
@@ -333,7 +336,6 @@
         Reload:
             Enable: true
             Reload_Amount: 30
-            Take_Ammo_On_Reload: true
             Reload_Duration: 40
             Sounds_Out_Of_Ammo: ITEM_BREAK-2-1-0
             Sounds_Reloading: FIRE_IGNITE-2-1-4,DOOR_OPEN-2-2-6,FIRE_IGNITE-2-1-36,HURT_FLESH-2-0-37,DOOR_CLOSE-2-2-38
