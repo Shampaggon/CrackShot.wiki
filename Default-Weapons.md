@@ -213,7 +213,6 @@
             Enable: true
             Reload_Amount: 5
             Reload_Bullets_Individually: true
-            Take_Ammo_On_Reload: false
             Reload_Duration: 10
             Sounds_Reloading: NOTE_STICKS-2-1-0
         Firearm_Action:
