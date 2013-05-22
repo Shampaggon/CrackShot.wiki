@@ -1,4 +1,4 @@
-## **░ All modules for CrackShot v0.90**
+## **░ All modules for CrackShot v0.91**
 Take a deep breath. This is the _complete list of modules_, and should only be used as a reference. You would _never_ use all of these modules for a single weapon! Pick the modules and respective nodes that you desire, slap them together like blocks of _Lego_, and that will form your final weapon.
 
 Any particular node or module you would like to read more about? Visit the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot" target="_blank">_complete guide to CrackShot_</a> for information on everything that exists in the configuration file.
@@ -22,6 +22,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Ingredients:
         Shooting:
             Disable:
+            Dual_Wield:
             Right_Click_To_Shoot:
             Cancel_Left_Click_Block_Damage:
             Cancel_Right_Click_Interactions:
@@ -66,9 +67,14 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Reload_Amount:
             Reload_Bullets_Individually:
             Take_Ammo_On_Reload:
+            Take_Ammo_As_Magazine:
             Reload_Duration:
             Sounds_Out_Of_Ammo:
             Sounds_Reloading:
+            Dual_Wield:
+                Single_Reload_Duration:
+                Sounds_Single_Reload:
+                Sounds_Shoot_With_No_Ammo:
         Firearm_Action:
             Type:
             Open_Duration:
