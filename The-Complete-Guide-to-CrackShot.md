@@ -389,6 +389,7 @@ Example: A player trying to shoot a weapon while having no ammunition in his inv
         Reload_Amount: <amount>
         Reload_Bullets_Individually: <true/false>
         Take_Ammo_On_Reload: <true/false>
+        Take_Ammo_As_Magazine: <true/false>
         Reload_Duration: <ticks>
         Sounds_Out_Of_Ammo: <sound>,(...)
         Sounds_Reloading: <sound>,(...)
@@ -410,6 +411,11 @@ If set to `true`, will reload bullets one by one. This would generally be used f
 
 #### Take_Ammo_On_Reload:
 Similar to the `Take_Ammo_Per_Shot` node of the `Ammo` module. Setting this to `true` will take ammunition from the shooter's inventory upon reload.
+
+Note: This node depends on the information provided in the `Ammo` module.
+
+#### Take_Ammo_As_Magazine:
+Similar to the `Take_Ammo_Per_Shot` node of the `Ammo` module. Setting this to `true` will cause a single item ("magazine") to be taken from the player's inventory upon each reload. If the weapon is being _dual wielded_, two magazines will be taken for a complete reload, as there are two firearms.
 
 Note: This node depends on the information provided in the `Ammo` module.
 
