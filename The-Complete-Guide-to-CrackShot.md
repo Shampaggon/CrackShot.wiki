@@ -225,6 +225,7 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
 ## **░ Shooting** <A NAME="shooting">
     Shooting:
         Disable: <true/false>
+        Dual_Wield: <true/false>
         Right_Click_To_Shoot: <true/false>
         Cancel_Left_Click_Block_Damage: <true/false>
         Cancel_Right_Click_Interactions: <true/false>
@@ -246,6 +247,11 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
 
 #### Disable:
 If true, shooting will be disabled entirely. Generally, you would only disable shooting if you decide to turn the weapon into a <A HREF="#shield">riot shield</A> or some <A HREF="#devices">explosive device</A>.
+
+#### Dual_Wield:
+If true, the weapon will be _dual wielded_ (one weapon held in each hand). Left-clicking the weapon will fire the weapon on the left, while right-clicking the weapon will fire the weapon on the right. Both weapons can be fired simultaneously.
+
+Note: When this node is set to true, the `Right_Click_To_Shoot:` node will obviously be ignored. The `Scope` and `Firearm_Action:` modules will also be ignored.
 
 #### Right_Click_To_Shoot:
 By default, left-click is used to shoot, while right-click is used for the iron sights (zooming in). Enabling this will switch things around. 
@@ -393,6 +399,10 @@ Example: A player trying to shoot a weapon while having no ammunition in his inv
         Reload_Duration: <ticks>
         Sounds_Out_Of_Ammo: <sound>,(...)
         Sounds_Reloading: <sound>,(...)
+        Dual_Wield:
+            Single_Reload_Duration:
+            Sounds_Single_Reload:
+            Sounds_Shoot_With_No_Ammo:
 
 #### Enable:
 Whether or not reloading should be enabled for this weapon. When this node is enabled:
@@ -430,6 +440,16 @@ Note: _Not_ to be confused with `Sounds_Out_Of_Ammo:` of the `Ammo:` module, whi
 #### Sounds_Reloading:
 The <A HREF="#sounds">sound(s)</A> played when the weapon is being reloaded.
 
+#### Dual_Wield:
+There is a special case for reloading _dual wielded_ weapons. For example: if both weapons are empty, then you would obviously reload both. But what if only one weapon is empty? You would only reload one of the weapons, which would take significantly less time than reloading both weapons at once.
+
+* **Single_Reload_Duration:**
+    * The amount of time in <A HREF="#delay">ticks</A> it will take to reload one of the weapons.
+* **Sounds_Single_Reload:**
+    * The <A HREF="#sounds">sound(s)</A> played when a single weapon is being reloaded.
+* **Sounds_Shoot_With_No_Ammo:**
+    * The <A HREF="#sounds">sound(s)</A> played when the player attempts to fire one of the weapons that is out of ammo.
+
 ## **░ Firearm actions (gun mechanics)** <A NAME="firearm">
     Firearm_Action:
         Type: <slide/bolt/lever/pump/break/revolver>
@@ -441,15 +461,19 @@ The <A HREF="#sounds">sound(s)</A> played when the weapon is being reloaded.
 #### Type:
 Input one out of the total six accepted values below. Specifying a firearm-action is not compulsory.
 
-`slide` - Introduces the _slide mechanism_ or _charging handle_. The weapon will have two states: unlocked `■` and locked `□`. If the weapon runs out of ammo, the bolt will be locked to the rear `□ ➙ ■`. In order to shoot again, not only will the weapon need to be reloaded, but it will need to have the bolt released as well, which will place it back into its original position `■ ➙ □`. Suitable for pistols and other semi-automatic/fully-automatic firearms.
+* `slide`
+    * Introduces the _slide mechanism_ or _charging handle_. The weapon will have two states: unlocked `■` and locked `□`. If the weapon runs out of ammo, the bolt will be locked to the rear `□ ➙ ■`. In order to shoot again, not only will the weapon need to be reloaded, but it will need to have the bolt released as well, which will place it back into its original position `■ ➙ □`. Suitable for pistols and other semi-automatic/fully-automatic firearms.
 
-`bolt` or `lever` - Bolt-action or lever-action. Introduces three states to the weapon: bullet in firing chamber `■`, cartridge-case in firing chamber `□`, and empty firing chamber `_`. Every time a bullet is fired, the bolt/lever is opened and closed to re-chamber a new round. Furthermore, the weapon can only be reloaded when the bolt/lever is in the _open_ position `_`.
+* `bolt` or `lever`
+    * Bolt-action or lever-action. Introduces three states to the weapon: bullet in firing chamber `■`, cartridge-case in firing chamber `□`, and empty firing chamber `_`. Every time a bullet is fired, the bolt/lever is opened and closed to re-chamber a new round. Furthermore, the weapon can only be reloaded when the bolt/lever is in the _open_ position `_`.
 
-`pump` - Pump-action. Exactly the same as `bolt` and `lever` except the weapon does not have to be opened `_` for a reload to occur. Suitable for shotguns, as you basically insert shells directly into the weapon.
+* `pump`
+    * Pump-action. Exactly the same as `bolt` and `lever` except the weapon does not have to be opened `_` for a reload to occur. Suitable for shotguns, as you basically insert shells directly into the weapon.
 
-`break` or `revolver` - Upon reload, the weapon must be opened `□` and then closed `■` after the reload is complete. Suitable for, as you would have guessed, break-action shotguns, "noob-tubes" and revolvers.
+* `break` or `revolver`
+    * Upon reload, the weapon must be opened `□` and then closed `■` after the reload is complete. Suitable for, as you would have guessed, break-action shotguns, "noob-tubes" and revolvers.
 
-Note: Selecting `pump`, `bolt`, or `lever` will use the <A HREF="#delay">delays</A> provided in `Open_Duration` and `Close_Duration` to determine the weapon's rate of fire _instead_ of the value provided in `Delay_Between_Shots:`.
+Note: Selecting _pump_, _bolt_, or _lever_ will use the <A HREF="#delay">delays</A> provided in `Open_Duration` and `Close_Duration` to determine the weapon's rate of fire _instead_ of the value provided in `Delay_Between_Shots:`.
 
 #### Open_Duration:
 The <A HREF="#delay">duration</A> of the (bolt/lever/pump/...) opening. Might not be needed for `slide`.
