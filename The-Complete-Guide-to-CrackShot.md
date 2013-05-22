@@ -29,7 +29,7 @@
 * <A HREF="#burst">Burst fire</A>
 * <A HREF="#ammo">Ammunition</A>
 * <A HREF="#reload">Reloads</A>
-* <A HREF="#firearm">Firearm actions (gun mechanics)</A>
+* <A HREF="#firearm">Firearm actions</A>
 * <A HREF="#scope">Scopes and iron sights</A>
 * <A HREF="#shield">Riot shields</A>
 * <A HREF="#stores">Sign shops</A>
