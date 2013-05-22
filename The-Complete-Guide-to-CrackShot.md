@@ -357,7 +357,7 @@ The <A HREF="#delay">delay</A> between each shot in the burst.
 ## **░ Ammunition** <A NAME="ammo">
     Ammo:
         Enable: <true/false>
-        Ammo_Item_ID: <itemID>
+        Ammo_Item_ID: <itemID> OR <itemID~data>
         Take_Ammo_Per_Shot: <true/false>
         Sounds_Out_Of_Ammo: <sound>,(...)
         Sounds_Shoot_With_No_Ammo: <sound>,(...)
@@ -368,7 +368,7 @@ Whether or not ammunition should be taken into account.
 #### Ammo_Item_ID:
 The <A HREF="#itemID">ID</A> of the type of item being used as ammunition.
 
-Note: Secondary data values are supported. For example, if you would like the item to be a _Pink Dye_, you would put `Item_Type: 351~9`.
+Note: Secondary data values are supported. For example, if you would like the item to be a _Pink Dye_, you would put `Ammo_Item_ID: 351~9`.
 
 #### Take_Ammo_Per_Shot:
 Whether or not ammunition should be taken from the shooter's inventory after each shot.
