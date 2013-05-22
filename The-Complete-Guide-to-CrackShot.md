@@ -368,6 +368,8 @@ Whether or not ammunition should be taken into account.
 #### Ammo_Item_ID:
 The <A HREF="#itemID">ID</A> of the type of item being used as ammunition.
 
+Note: Secondary data values are supported. For example, if you would like the item to be a _Pink Dye_, you would put `Item_Type: 351~9`.
+
 #### Take_Ammo_Per_Shot:
 Whether or not ammunition should be taken from the shooter's inventory after each shot.
 
@@ -524,14 +526,14 @@ The <A HREF="#sounds">sound(s)</A> played when the shield runs out of durability
 ## **░ Weapon stores** <A NAME="stores">
     SignShops:
         Enable: <true/false>
-        Price: <itemID-amount>
+        Price: <itemID-amount> OR <itemID~data-amount>
         Sign_Gun_ID: <unique number>
 
 #### Enable:
 Whether or not a store for this weapon is able to be created and purchased from.
 
 #### Price:
-Specify the <A HREF="#itemID">item-type</A> and amount required for a successful transaction. Does not currently support secondary data values.
+Specify the <A HREF="#itemID">item-type</A> and amount required for a successful transaction. Supports secondary data values - `351~9-5` would equal 5 _Pink Dyes_.
 
 Example: A weapon named `Volleyball` has `Price: 266-12`. `266` is the <A HREF="#itemID">ID</A> for _Gold Ingot_, thus, purchasing a `Volleyball` from a store will cost 12 _Gold Ingots_.
 
