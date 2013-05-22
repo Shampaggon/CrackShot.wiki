@@ -7,6 +7,7 @@
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">Default weapons</a>
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Sounds" target="_blank">Sound types</a>
 * <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Mobs" target="_blank">Mob types</a>
+* <a href="https://github.com/Shampaggon/CrackShot/wiki/Hooking-into-CrackShot" target="_blank">Hooking into CrackShot</a>
 
 ### Getting started
 * <A HREF="#getting">Getting started</A>
