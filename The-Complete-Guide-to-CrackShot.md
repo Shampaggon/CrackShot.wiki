@@ -732,7 +732,7 @@ The <A HREF="#sounds">sound(s)</A> played at the victim upon receiving a critica
         Message_Victim: <message>
 
 #### Enable:
-Whether or not entities should be spawned should the projectile strike an enemy.
+Whether or not entities will be spawned when the projectile strikes an enemy.
 
 #### Chance:
 The percentage chance that entities will be spawned upon impact with an enemy. Must be a value from 1-100, where 100 means a 100% chance of success.
