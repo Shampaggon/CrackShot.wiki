@@ -451,7 +451,7 @@ There is a special case for reloading _dual wielded_ weapons. For example: if bo
 * **Sounds_Shoot_With_No_Ammo:**
     * The <A HREF="#sounds">sound(s)</A> played when the player attempts to fire one of the weapons that is out of ammo.
 
-## **░ Firearm actions ** <A NAME="firearm">
+## **░ Firearm actions** <A NAME="firearm">
     Firearm_Action:
         Type: <slide/bolt/lever/pump/break/revolver>
         Open_Duration: <ticks>
