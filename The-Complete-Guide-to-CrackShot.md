@@ -974,7 +974,7 @@ This node represents the <A HREF="#delay">delay</A> in ticks before a cluster bo
 #### Number_Of_Splits:
 This node represents the number of times the cluster bomb will split.
 
-Note: The amount of bomblets released is calculated by _Number_Of_Bomblets_ to the power of _Number_Of_Splits_. This means having a value of 5 for `Number_Of_Splits` and a value of 6 for `Number_Of_Bomblets` will equate to a total of 15,625 (5⁶) bomblets and consequent explosions!
+Note: The amount of bomblets released is calculated by _Number_Of_Bomblets_ to the power of _Number_Of_Splits_. This means having a value of 6 for `Number_Of_Splits` and a value of 5 for `Number_Of_Bomblets` will equate to a total of 15,625 (5⁶) bomblets and consequent explosions!
 
 For your own safety, CrackShot will reject cluster bombs that release over 1000 bomblets in total.
 
