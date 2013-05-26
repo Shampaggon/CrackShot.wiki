@@ -59,7 +59,7 @@ If you find that only some or no weapons show up in CrackShot's _list_ command a
 * each node or module is indented correctly.
 * all strings are surrounded by quotes.
 
-If you are really to get your weapons working, here are a list of things you can try:
+If you are really struggling to get your weapons working, here are a list of things you can try:
 * **Check the console for errors** - Errors printed out in the console will almost _always_ pinpoint the error. For example, if you've accidentally used a tab somewhere, the error message will tell you exactly which line it is located in.
 * **Paste your configuration into a YAML parser** - An [online YAML parser](http://yaml-online-parser.appspot.com/) can always be used to help locate the problem.
 * **Post your configuration on the forums** - Along with myself, there will be a large number of users on the forums who will be happy to help you, given that you post your configuration _in its correct format_ (i.e. with [Pastebin](http://pastebin.com/) or proper formatting codes).
