@@ -2,7 +2,7 @@
 #### FAQ
 * <A HREF="#flexibility">How do I use CrackShot weapons with other plugins? (kits, arenas, shops, classes etc.)</A>
 * <A HREF="#permissions">I configured my permissions file. How come players can still use all weapons?</A>
-* <A HREF="#config">I modified the configuration file. Why don't the weapons show up anymore?</A>
+* <A HREF="#config">I modified the configuration. Why don't the weapons show up anymore?</A>
 
 ## **░ Using CrackShot weapons with other plugins** <A NAME="flexibility">
 #### Method 1 - The _Skip_Name_Check_ node
@@ -52,7 +52,7 @@ Example permissions configuration:
 The above configuration will only allow users to use the default weapons _Desert Eagle_ and _Python_. If you did not negate the `crackshot.use.all` permission that all players have by default, then they will still have permission to use all _CrackShot_ weapons.
 
 ## **░ The configuration fails to load** <A NAME="config">
-If you find that only some or no weapons show up in CrackShot's _list_ command after modifying the configuration file(s), then you have clearly failed to configure the weapons correctly.
+If you find that only some or no weapons show up in CrackShot's _list_ command after modifying the configuration, then you have clearly failed to configure the weapons correctly.
 
 [YAML](http://yaml.org/) follows a very strict format. Make sure that:
 * you have not used any tabs.
