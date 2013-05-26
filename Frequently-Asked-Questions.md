@@ -1,8 +1,8 @@
 ## **░ Table of contents** <A NAME="table_contents">
 #### FAQ
 * <A HREF="#flexibility">How do I use CrackShot weapons with other plugins? (kits, arenas, shops, classes etc.)</A>
-* <A HREF="#permissions">I configured my permissions file but players can still use all weapons?</A>
-* <A HREF="#config">I modified the configuration file. Now the weapons don't show up?</A>
+* <A HREF="#permissions">I configured my permissions file. How come players can still use all weapons?</A>
+* <A HREF="#config">I modified the configuration file. Why don't the weapons show up?</A>
 
 ## **░ Using CrackShot weapons with other plugins** <A NAME="flexibility">
 #### Method 1 - The _Skip_Name_Check_ node
