@@ -13,7 +13,7 @@ Example usage:
     Item_Type: 264~10
     Skip_Name_Check: true
 
-All items on the server with an item ID of `264:10` will be automatically converted to that particular _CrackShot_ weapon. Hence, you can now simply give your players `264:10` via other plugins.
+All items on the server with an item ID of `264:10` will be automatically converted into that particular _CrackShot_ weapon. Hence, you can now simply give your players `264:10` via other plugins.
 
 > Note: Try to provide an appropriate item-ID for conversion! For example, if you have **Item_Type: 264** and **Skip_Name_Check: true**, then all _Diamonds_ (ID: 264) on the server will be converted into that particular _CrackShot_ weapon!
 
@@ -25,7 +25,7 @@ Example usage:
     Item_Type: 264
     Enchantment_To_Check: SILK_TOUCH-2
 
-All items on the server with an item ID of `264` as well as a _Silk Touch II_ enchantment will be automatically converted to that particular _CrackShot_ weapon. Hence, you can now simply give your players a _Diamond_ (ID: 264) with _Silk Touch II_.
+All items on the server with an item ID of `264` as well as a _Silk Touch II_ enchantment will be automatically converted into that particular _CrackShot_ weapon. Hence, you can now simply give your players a _Diamond_ (ID: 264) with _Silk Touch II_.
 
 #### Method 3 - The _CrackShot API_
 If you are a plugin developer who wishes to add direct support for _CrackShot_ weapons, you can [hook into _CrackShot_](https://github.com/Shampaggon/CrackShot/wiki/Hooking-into-CrackShot) and give weapons directly to players using the _giveWeapon_ function.
