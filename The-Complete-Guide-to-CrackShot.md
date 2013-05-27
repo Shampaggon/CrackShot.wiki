@@ -214,7 +214,7 @@ Example: The configuration for a particular weapon named _Chuck Norris_ has `Enc
 #### Skip_Name_Check:
 If set to `true`, works in a similar fashion to `Enchantment_To_Check:`. _All_ items matching the <A HREF="#itemID">item-ID</A> specified in `Item_Type` will be automatically converted, given that its name does not match the names of any other weapon in the configuration.
 
-Example: A weapon named _Fishy_ has `Item_Type: 349~7` and `Skip_Name_Check: true`. Any item that has an <A HREF="#itemID">ID</A> of `349:7` will be automatically converted into _Fishy_, as long as that weapon does not have a name matching any other weapon in the configuration file.
+Example: A weapon named _Fishy_ has `Item_Type: 349~7` and `Skip_Name_Check: true`. Any item that has an <A HREF="#itemID">ID</A> of 349:7 will be automatically converted into _Fishy_, as long as that weapon does not have a name matching any other weapon in the configuration file.
 
 Note: Try to provide an appropriate <A HREF="#itemID">item-ID</A> for conversion! For example, if you have `Item_Type: 264` and `Skip_Name_Check: true`, then all _Diamonds_ (ID: 264) on the server will be converted into that particular _CrackShot_ weapon!
 
