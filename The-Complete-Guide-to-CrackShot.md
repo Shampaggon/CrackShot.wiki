@@ -95,12 +95,12 @@ _All sounds_ follow this format `SOUND-VOLUME-PITCH-DELAY`, where `SOUND` is the
 View the <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Sounds" target="_blank">_complete list of sounds_</a> to determine which sound is right for you.
 
 #### **Strings | Special variables** <A NAME="variables">
-_All strings_, unless otherwise specified, can use four special variables which are automatically converted to their corresponding values upon interaction.
+_All strings_, unless otherwise specified, can use four special variables which are automatically converted into their corresponding values upon interaction.
 
-    <shooter> - Will be converted to the shooter's name.
-    <victim> - Will be converted to the victim's name.
-    <damage> - Will be converted to the total damage dealt.
-    <flight> - Will be converted to the total flight time of the projectile.
+    <shooter> - Will be converted into the shooter's name.
+    <victim> - Will be converted into the victim's name.
+    <damage> - Will be converted into the total damage dealt.
+    <flight> - Will be converted into the total flight time of the projectile.
 
 Example: A weapon has `Message_Shooter: "You shot <victim> for <damage> damage! Your name is <shooter>!"` in the `Hit_Events:` module. Using this weapon, a player named _MrDerp_ shoots another player named _Bieber_ for 20 damage. The message _MrDerp_ receives will be: "You shot Bieber for 20 damage! Your name is MrDerp!".
 
@@ -182,9 +182,9 @@ The item's description. This is what players will see when hovering their mouse 
 Example: `Item_Name: "&eThis is line one.|&eThis is line two.|&eThis is line three."`
 
 #### Enchantment_To_Check:
-Allows customized weapons to be brought into arenas run by plugins such as MobArena and PVPArena. An item with this particular enchantment will be automatically converted to its respective weapon, given that its <A HREF="#itemID">item-ID</A> matches as well.
+Allows customized weapons to be brought into arenas run by plugins such as MobArena and PVPArena. An item with this particular enchantment will be automatically converted into its respective weapon, given that its <A HREF="#itemID">item-ID</A> matches as well.
 
-Example: The configuration for a particular weapon named _Chuck Norris_ has `Enchantment_To_Check: DAMAGE_ALL-2` and `Item_Type: 352`. Any item that has an item-ID of 352 _as well_ as a level 2 Sharpness (DAMAGE_ALL) enchantment will be automatically converted to _Chuck Norris_ upon use.
+Example: The configuration for a particular weapon named _Chuck Norris_ has `Enchantment_To_Check: DAMAGE_ALL-2` and `Item_Type: 352`. Any item that has an item-ID of 352 _as well_ as a level 2 Sharpness (DAMAGE_ALL) enchantment will be automatically converted into _Chuck Norris_ upon use.
 
     List of enchantments:
     
@@ -214,7 +214,7 @@ Example: The configuration for a particular weapon named _Chuck Norris_ has `Enc
 #### Skip_Name_Check:
 If set to `true`, works in a similar fashion to `Enchantment_To_Check:`. _All_ items matching the <A HREF="#itemID">item-ID</A> specified in `Item_Type` will be automatically converted, given that its name does not match the names of any other weapon in the configuration.
 
-Example: A weapon named _Fishy_ has `Item_Type: 349~7` and `Skip_Name_Check: true`. Any item with an <A HREF="#itemID">ID</A> that matches 349:7 will be automatically converted to _Fishy_, as long as that weapon does not have a name matching any other weapon in the configuration file.
+Example: A weapon named _Fishy_ has `Item_Type: 349~7` and `Skip_Name_Check: true`. Any item with an <A HREF="#itemID">ID</A> that matches 349:7 will be automatically converted into _Fishy_, as long as that weapon does not have a name matching any other weapon in the configuration file.
 
 Note: Try to provide an appropriate <A HREF="#itemID">item-ID</A> for conversion! For example, if you have `Item_Type: 264` and `Skip_Name_Check: true`, then all _Diamonds_ (ID: 264) on the server will be converted into that particular _CrackShot_ weapon!
 
