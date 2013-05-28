@@ -180,7 +180,8 @@ Note: Secondary data values are supported. Simply separate the primary and secon
 * `Item_Type: 98~2` - 98:2 are _Cracked Stone Bricks_, so this is valid.
 * `Item_Type: 98~66` - 98:66 does not exist, so this is invalid and _Bukkit_ will reset it to 98:0.
 * `Item_Type: 104~23` - 104:23 does not exist, so this is invalid and _Bukkit_ will reset it to 104:0.
-* `Item_Type: 294~23` - 294 is _not_ a block item, so you can have whatever secondary data value you want!
+* `Item_Type: 294~23` - This is valid. 294 is _not_ a block item, so you can have whatever secondary data value you want!
+If you provide an invalid secondary data value for a _block item_, the weapon will not function when used.
 
 #### Item_Lore:
 The item's description. This is what players will see when hovering their mouse over the item. To indicate a new line, use a vertical bar `|`.
