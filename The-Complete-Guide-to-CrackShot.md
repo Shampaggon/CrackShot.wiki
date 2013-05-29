@@ -176,7 +176,7 @@ The <A HREF="#itemID">_ID_</A> of the item's type. For example, if you would lik
 
 Note: Secondary data values are supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like the item to be a _Pink Dye_, you would put `Item_Type: 351~9`.
 
-> ✖ BIGGER NOTE ✖ - If you are using a _block item_, the secondary data value you provide must be valid, or _Bukkit_ will set it to zero. _Block items_ are items with an ID from 1-255. Here are some examples:
+> Important note - If you are using a _block item_, the secondary data value you provide must be valid, or _Bukkit_ will set it to zero. _Block items_ are items with an ID from 1-255. Here are some examples:
 
 > * `Item_Type: 98~2` - 98:2 are _Cracked Stone Bricks_, so this is valid.
 * `Item_Type: 98~66` - 98:66 does not exist, so this is invalid and _Bukkit_ will change the item into 98:0.
