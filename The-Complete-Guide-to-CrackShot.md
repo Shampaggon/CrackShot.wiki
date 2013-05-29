@@ -176,14 +176,14 @@ The <A HREF="#itemID">_ID_</A> of the item's type. For example, if you would lik
 
 Note: Secondary data values are supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like the item to be a _Pink Dye_, you would put `Item_Type: 351~9`.
 
-✖ BIGGER NOTE ✖ - If you are using a _block item_, the secondary data value you provide must be valid, or _Bukkit_ will set it to zero. _Block items_ are items with an ID from 1-255. Here are some examples:
+> ✖ BIGGER NOTE ✖ - If you are using a _block item_, the secondary data value you provide must be valid, or _Bukkit_ will set it to zero. _Block items_ are items with an ID from 1-255. Here are some examples:
 
-* `Item_Type: 98~2` - 98:2 are _Cracked Stone Bricks_, so this is valid.
+> * `Item_Type: 98~2` - 98:2 are _Cracked Stone Bricks_, so this is valid.
 * `Item_Type: 98~66` - 98:66 does not exist, so this is invalid and _Bukkit_ will change the item into 98:0.
 * `Item_Type: 104~23` - 104:23 does not exist, so this is invalid and _Bukkit_ will change the item into 104:0.
 * `Item_Type: 294~23` - This is valid. 294 is _not_ a block item, so you can have whatever secondary data value you want!
 
-If you provide an invalid secondary data value for a _block item_, the weapon will not function when used.
+> If you provide an invalid secondary data value for a _block item_, the weapon will not function when used.
 
 #### Item_Lore:
 The item's description. This is what players will see when hovering their mouse over the item. To indicate a new line, use a vertical bar `|`.
@@ -226,6 +226,8 @@ If set to `true`, works in a similar fashion to `Enchantment_To_Check:`. _All_ i
 Example: A weapon named _Fishy_ has `Item_Type: 349~7` and `Skip_Name_Check: true`. Any item that has an <A HREF="#itemID">ID</A> of 349:7 will be automatically converted into _Fishy_, as long as that weapon does not have a name matching any other weapon in the configuration file.
 
 Note: Try to provide an appropriate <A HREF="#itemID">item-ID</A> for conversion! For example, if you have `Item_Type: 264` and `Skip_Name_Check: true`, then all _Diamonds_ (ID: 264) on the server will be converted into that particular _CrackShot_ weapon!
+
+> Important note - if you are using this node, you are advised against providing _block items_ or _durability items_ for the Item_Type node. _Block items_ are items with an ID from 1-255. _Durability items_ are any items with durability levels, such as tools and armor.
 
 #### Sounds_Acquired:
 The <A HREF="#sounds">sound(s)</A> heard whenever a player either _spawns_ this item using `/shot get`, or purchases it through a sign shop.
