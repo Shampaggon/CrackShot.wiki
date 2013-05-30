@@ -225,7 +225,7 @@ If set to `true`, works in a similar fashion to `Enchantment_To_Check:`. _All_ i
 
 Example: A weapon named _Fishy_ has `Item_Type: 349~7` and `Skip_Name_Check: true`. Any item that has an <A HREF="#itemID">ID</A> of 349:7 will be automatically converted into _Fishy_, as long as that weapon does not have a name matching any other weapon in the configuration file.
 
-Note: Try to provide an appropriate <A HREF="#itemID">item-ID</A> for conversion! For example, if you have `Item_Type: 264` and `Skip_Name_Check: true`, then all _Diamonds_ (ID: 264) that players interact with will be converted into that particular _CrackShot_ weapon!
+Note: Try to provide an appropriate <A HREF="#itemID">item-ID</A> for conversion! For example, if you have `Item_Type: 264` and `Skip_Name_Check: true`, then all _Diamonds_ (ID: 264) on the server will be converted into that particular _CrackShot_ weapon!
 
 > Important note - if you are using this node, you are advised against providing _block items_ or _durability items_ for the Item_Type node. _Block items_ are items with an ID from 1-255. _Durability items_ are any items with durability levels, such as tools and armor.
 
