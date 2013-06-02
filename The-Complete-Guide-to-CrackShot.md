@@ -1261,7 +1261,7 @@ Specify the _firework type_, which will either be `BALL`, `BALL_LARGE`, `BURST`,
 Example: `Firework_Headshot: CREEPER-TRUE-TRUE-255-128-64` would create an orange, creeper-type firework that has a trail and flickers.
 
 #### Enable:
-Whether or not fireworks are enabled.
+Whether or not fireworks are enabled. Fireworks can be emitted whenever the projectile strikes a victim, or whenever a player fires a weapon.
 
 #### Particle_Player_Shoot:
 The firework effect(s) spawned at the player upon shooting.
