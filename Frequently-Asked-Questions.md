@@ -31,7 +31,7 @@ All items on the server with an item ID of `264` as well as a _Silk Touch II_ en
 If you are a plugin developer who wishes to add direct support for _CrackShot_ weapons, you can [hook into _CrackShot_](https://github.com/Shampaggon/CrackShot/wiki/Hooking-into-CrackShot) and give weapons directly to players using the _giveWeapon_ function.
 
 #### Method 4 - The _CrackShot_ commands
-If the plugin you are using to spawn _CrackShot_ weapons supports commands, such as _BuyCraft_ or _CommandSigns_, then you can simply utilize the _give_ and _get_ commands of _CrackShot_ to grant weapons to players.
+If the plugin you are using to spawn _CrackShot_ weapons supports commands, such as _BuyCraft_ or _CommandSigns_, then you can simply utilize the [_give_ and _get_ commands of _CrackShot_](https://github.com/Shampaggon/CrackShot/wiki/Commands-and-Permissions) to grant weapons to players.
 
 ## **░ Setting up your permissions** <A NAME="permissions">
 As stated in the [commands and permissions](https://github.com/Shampaggon/CrackShot/wiki/Commands-and-Permissions) page, the following permission nodes are granted to _all_ users by default:
