@@ -471,6 +471,7 @@
         Shooting:
             Right_Click_To_Shoot: true
             Cancel_Right_Click_Interactions: true
+            Projectile_Amount: 1
             Projectile_Type: flare
             Projectile_Subtype: 76
             Projectile_Speed: 10
