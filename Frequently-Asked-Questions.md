@@ -15,7 +15,7 @@ Example usage:
 
 All items on the server with an item ID of `264:10` will be automatically converted into that particular _CrackShot_ weapon. Hence, you can now simply give your players `264:10` via other plugins.
 
-Note: Try to provide an appropriate item-ID for conversion! For example, if you have **Item_Type: 264** and **Skip_Name_Check: true**, then all _Diamonds_ (ID: 264) on the server will be converted into that particular _CrackShot_ weapon!
+> Note: Try to provide an appropriate item-ID for conversion! For example, if you have **Item_Type: 264** and **Skip_Name_Check: true**, then all _Diamonds_ (ID: 264) on the server will be converted into that particular _CrackShot_ weapon!
 
 > Important note - if you are using this node, you are advised against providing _block items_ or _durability items_ for the Item_Type node. _Block items_ are items with an ID from 1-255. _Durability items_ are any items with durability levels, such as tools and armor.
 
