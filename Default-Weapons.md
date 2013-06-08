@@ -1,4 +1,94 @@
-## **░ All default weapons of CrackShot v0.91 and above**
+## **░ All default weapons of CrackShot v0.92 and above**
+#### Carbine (Assault rifle w/ grenade launcher)
+    Carbine:
+        Item_Information:
+            Item_Name: "&eCarbine"
+            Item_Type: 104
+            Item_Lore: "&eDeals crits with a 10% chance.|&eSwitch to the grenade launcher|&ewith right click. Fired grenades|&earm themselves in 0.25 seconds."
+            Attachments:
+                Type: main
+                Info: "M320"
+                Toggle_Delay: 5
+                Sounds_Toggle: NOTE_STICKS-1-2-0
+            Sounds_Acquired: BAT_TAKEOFF-1-1-0
+        Shooting:
+            Cancel_Left_Click_Block_Damage: true
+            Cancel_Right_Click_Interactions: true
+            Delay_Between_Shots: 4
+            Recoil_Amount: 1
+            Projectile_Amount: 1
+            Projectile_Type: snowball
+            Projectile_Speed: 40
+            Projectile_Damage: 4
+            Bullet_Spread: 0.5
+            Sounds_Shoot: BLAZE_HIT-1-2-0,ZOMBIE_WOOD-1-2-0
+        Sneak:
+            Enable: true
+            No_Recoil: true
+            Bullet_Spread: 0.4
+        Reload:
+            Enable: true
+            Reload_Amount: 8
+            Reload_Duration: 30
+            Sounds_Reloading: SKELETON_IDLE-1-0-0,FIRE_IGNITE-1-1-14,DOOR_OPEN-1-2-16,FIRE_IGNITE-1-1-26,HURT_FLESH-1-0-27,DOOR_CLOSE-1-2-28
+        Firearm_Action:
+            Type: slide
+            Close_Duration: 8
+            Sound_Close: CLICK-1-1-0
+        Abilities:
+            Reset_Hit_Cooldown: true
+        Particles:
+            Enable: true
+            Particle_Critical: BLOCK_BREAK-55
+        Hit_Events:
+            Enable: true
+            Sounds_Shooter: SHOOT_ARROW-1-2-0
+        Critical_Hits:
+            Enable: true
+            Bonus_Damage: 2
+            Chance: 10
+            Sounds_Shooter: ORB_PICKUP-1-2-0
+
+***
+
+#### M320 (Attachment - grenade launcher)
+    M320:
+        Item_Information:
+            Attachments:
+                Type: accessory
+                Toggle_Delay: 5
+                Sounds_Toggle: NOTE_STICKS-1-2-0
+        Shooting:
+            Cancel_Left_Click_Block_Damage: true
+            Cancel_Right_Click_Interactions: true
+            Recoil_Amount: 2
+            Projectile_Amount: 1
+            Projectile_Type: egg
+            Projectile_Speed: 15
+            Projectile_Damage: 1
+            Sounds_Shoot: EXPLODE-1-2-0
+        Sneak:
+            Enable: true
+            No_Recoil: true
+        Reload:
+            Enable: true
+            Reload_Amount: 1
+            Reload_Duration: 45
+            Sounds_Reloading: PISTON_EXTEND-1-1-10,SKELETON_WALK-1-0-20,PISTON_RETRACT-1-1-35
+        Particles:
+            Enable: true
+            Particle_Impact_Anything: BLOCK_BREAK-24
+        Explosions:
+            Enable: true
+            Damage_Multiplier: 10
+            Explosion_No_Grief: true
+            Explosion_Radius: 5
+            On_Impact_With_Anything: true
+            Projectile_Activation_Time: 5
+            Sounds_Shooter: SHOOT_ARROW-2-2-0
+
+***
+
 #### Desert Eagle (Dual pistols)
     Deagle:
         Item_Information:
@@ -26,28 +116,27 @@
             Enable: true
             Reload_Amount: 7
             Reload_Duration: 40
-            Sounds_Out_Of_Ammo: CLICK-2-1-0
+            Sounds_Out_Of_Ammo: CLICK-1-1-0
             Sounds_Reloading: DOOR_OPEN-1-2-4,DOOR_OPEN-1-2-8,DOOR_CLOSE-1-2-23,DOOR_CLOSE-1-2-38
             Dual_Wield:
                 Single_Reload_Duration: 25
                 Sounds_Single_Reload: DOOR_OPEN-1-2-4,DOOR_CLOSE-1-2-23
-                Sounds_Shoot_With_No_Ammo: CLICK-2-2-0
+                Sounds_Shoot_With_No_Ammo: CLICK-1-2-0
         Abilities:
             Reset_Hit_Cooldown: true
         Backstab:
             Enable: true
             Bonus_Damage: 2
-            Sounds_Shooter: ORB_PICKUP-2-2-0
+            Sounds_Shooter: ORB_PICKUP-1-2-0
         Particles:
             Enable: true
             Particle_Backstab: BLOCK_BREAK-55
         Hit_Events:
             Enable: true
-            Sounds_Shooter: SHOOT_ARROW-2-2-0
+            Sounds_Shooter: SHOOT_ARROW-1-2-0
 
 ***
 
-#### Bazooka (Rocket launcher)
     Bazooka:
         Item_Information:
             Item_Name: "&eBazooka"
@@ -61,7 +150,7 @@
             Projectile_Amount: 1
             Projectile_Type: fireball
             Projectile_Speed: 10
-            Sounds_Shoot: ZOMBIE_WOOD-2-0-0,FIZZ-2-1-0
+            Sounds_Shoot: ZOMBIE_WOOD-1-0-0,FIZZ-1-1-0
         Sneak:
             Enable: true
             No_Recoil: true
@@ -71,7 +160,7 @@
             Enable: true
             Reload_Amount: 1
             Reload_Duration: 55
-            Sounds_Reloading: SKELETON_IDLE-2-0-10,PISTON_EXTEND-2-0-28,SKELETON_WALK-2-0-48
+            Sounds_Reloading: SKELETON_IDLE-1-0-10,PISTON_EXTEND-1-0-28,SKELETON_WALK-1-0-48
         Particles:
             Enable: true
             Particle_Player_Shoot: BLOCK_BREAK-35
@@ -86,11 +175,10 @@
             Damage_Multiplier: 10
             Explosion_No_Grief: true
             Explosion_Radius: 6
-            Sounds_Shooter: SHOOT_ARROW-2-2-0
+            Sounds_Shooter: SHOOT_ARROW-1-2-0
 
 ***
 
-#### Python (Revolver)
     Python:
         Item_Information:
             Item_Name: "&ePython"
@@ -106,28 +194,28 @@
             Projectile_Speed: 40
             Projectile_Damage: 4
             Bullet_Spread: 1
-            Sounds_Shoot: IRONGOLEM_HIT-2-2-0,ZOMBIE_METAL-2-2-0
+            Sounds_Shoot: IRONGOLEM_HIT-1-2-0,ZOMBIE_METAL-1-2-0
         Reload:
             Enable: true
             Reload_Amount: 6
             Reload_Duration: 45
-            Sounds_Reloading: LEVEL_UP-2-2-10,FIRE_IGNITE-2-2-38
+            Sounds_Reloading: LEVEL_UP-1-2-10,FIRE_IGNITE-1-2-38
         Firearm_Action:
             Type: revolver
             Open_Duration: 5
             Close_Duration: 5
-            Sound_Open: DOOR_OPEN-2-2-0
-            Sound_Close: DOOR_CLOSE-2-2-0
+            Sound_Open: DOOR_OPEN-1-2-0
+            Sound_Close: DOOR_CLOSE-1-2-0
         Abilities:
             Reset_Hit_Cooldown: true
         Hit_Events:
             Enable: true
-            Sounds_Shooter: SHOOT_ARROW-2-2-0
+            Sounds_Shooter: SHOOT_ARROW-1-2-0
         Scope:
             Enable: true
             Zoom_Amount: 5
             Zoom_Bullet_Spread: 0
-            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-2-2-0
+            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-1-2-0
         Headshot:
             Enable: true
             Bonus_Damage: 2
@@ -144,6 +232,7 @@
         Shooting:
             Right_Click_To_Shoot: true
             Cancel_Right_Click_Interactions: true
+            Projectile_Amount: 1
             Projectile_Type: grenade
             Projectile_Subtype: 46
             Projectile_Speed: 10
@@ -152,7 +241,6 @@
             Enable: true
             Explosion_No_Grief: true
             Explosion_Radius: 4
-            Explosion_Incendiary: true
             Explosion_Delay: 60
         Extras:
             One_Time_Use: true
@@ -164,7 +252,7 @@
         Item_Information:
             Item_Name: "&eRiot Shield"
             Item_Type: 267
-            Item_Lore: "&eRight-click to raise the shield.|&eBlocks all melee and ranged attacks.|&eIneffective against attacks from behind."
+            Item_Lore: "&eHold right-click to raise the shield.|&eBlocks all melee and ranged attacks.|&eIneffective against attacks from behind."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Riot_Shield:
             Enable: true
@@ -187,42 +275,42 @@
             Delay_Between_Shots: 3
             Recoil_Amount: 10
             Projectile_Amount: 8
-            Projectile_Type: snowball
+            Projectile_Type: egg
             Projectile_Speed: 30
-            Projectile_Damage: 6
+            Projectile_Damage: 4
             Projectile_Incendiary:
                 Enable: true
                 Duration: 80
-            Bullet_Spread: 3
+            Bullet_Spread: 2
             Reset_Fall_Distance: true
-            Sounds_Shoot: ZOMBIE_WOOD-1-1-0,EXPLODE-2-2-0,GHAST_FIREBALL-2-1-0
+            Sounds_Shoot: ZOMBIE_WOOD-1-1-0,EXPLODE-1-2-0,GHAST_FIREBALL-1-1-0
         Sneak:
             Enable: true
             No_Recoil: true
-            Bullet_Spread: 3
+            Bullet_Spread: 2
         Reload:
             Enable: true
             Reload_Amount: 2
             Reload_Bullets_Individually: true
             Reload_Duration: 15
-            Sounds_Reloading: NOTE_STICKS-2-1-0,NOTE_SNARE_DRUM-2-6-1
+            Sounds_Reloading: NOTE_STICKS-1-1-0,NOTE_SNARE_DRUM-1-6-1
         Firearm_Action:
             Type: break
             Open_Duration: 10
             Close_Duration: 15
-            Sound_Open: DOOR_OPEN-2-2-0
-            Sound_Close: DOOR_CLOSE-2-2-0
+            Sound_Open: DOOR_OPEN-1-2-0
+            Sound_Close: DOOR_CLOSE-1-2-0
         Abilities:
             Reset_Hit_Cooldown: true
             No_Fall_Damage: true
         Hit_Events:
             Enable: true
-            Sounds_Shooter: SHOOT_ARROW-2-2-0
+            Sounds_Shooter: SHOOT_ARROW-1-2-0
         Scope:
             Enable: true
             Zoom_Amount: 5
-            Zoom_Bullet_Spread: 3
-            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-2-2-0
+            Zoom_Bullet_Spread: 2
+            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-1-2-0
         Damage_Based_On_Flight_Time:
             Enable: true
             Bonus_Damage_Per_Tick: -1
@@ -245,12 +333,12 @@
             Cancel_Right_Click_Interactions: true
             Recoil_Amount: 5
             Projectile_Amount: 1
-            Projectile_Type: snowball
+            Projectile_Type: egg
             Projectile_Speed: 40
             Projectile_Damage: 10
             Bullet_Spread: 3
             Reset_Fall_Distance: true
-            Sounds_Shoot: BLAZE_HIT-2-1-0,EXPLODE-2-50-0
+            Sounds_Shoot: BLAZE_HIT-1-1-0,EXPLODE-1-2-0
         Sneak:
             Enable: true
             No_Recoil: true
@@ -262,18 +350,18 @@
             Reload_Amount: 5
             Reload_Bullets_Individually: true
             Reload_Duration: 10
-            Sounds_Reloading: NOTE_STICKS-2-1-0
+            Sounds_Reloading: NOTE_STICKS-1-1-0
         Firearm_Action:
             Type: bolt
             Open_Duration: 8
             Close_Duration: 7
-            Sound_Open: NOTE_STICKS-2-0-0,PISTON_RETRACT-2-2-2
-            Sound_Close: PISTON_EXTEND-2-2-0
+            Sound_Open: NOTE_STICKS-1-0-0,PISTON_RETRACT-1-2-2
+            Sound_Close: PISTON_EXTEND-1-2-0
         Headshot:
             Enable: true
             Bonus_Damage: 10
-            Sounds_Shooter: NOTE_PLING-2-2-0
-            Sounds_Victim: HURT-2-1-0
+            Sounds_Shooter: NOTE_PLING-1-2-0
+            Sounds_Victim: HURT-1-1-0
         Abilities:
             Reset_Hit_Cooldown: true
             Knockback: 3
@@ -288,10 +376,10 @@
             Night_Vision: true
             Zoom_Amount: 5
             Zoom_Bullet_Spread: 0
-            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-2-2-0
+            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-1-2-0
         Hit_Events:
             Enable: true
-            Sounds_Shooter: SHOOT_ARROW-2-2-0
+            Sounds_Shooter: SHOOT_ARROW-1-2-0
 
 ***
 
@@ -316,7 +404,7 @@
             Projectile_Speed: 40
             Projectile_Damage: 4
             Bullet_Spread: 2
-            Sounds_Shoot: ITEM_BREAK-2-2-2,NOTE_SNARE_DRUM-2-0-2
+            Sounds_Shoot: ITEM_BREAK-1-2-2,NOTE_SNARE_DRUM-1-0-2
         Sneak:
             Enable: true
             No_Recoil: true
@@ -328,14 +416,14 @@
         Ammo:
             Enable: true
             Ammo_Item_ID: 370
-            Sounds_Out_Of_Ammo: NOTE_PLING-2-2-0
-            Sounds_Shoot_With_No_Ammo: NOTE_STICKS-2-2-0
+            Sounds_Out_Of_Ammo: NOTE_PLING-1-2-0
+            Sounds_Shoot_With_No_Ammo: NOTE_STICKS-1-2-0
         Reload:
             Enable: true
             Reload_Amount: 30
             Take_Ammo_On_Reload: true
             Reload_Duration: 40
-            Sounds_Reloading: FIRE_IGNITE-2-1-4,DOOR_OPEN-2-2-6,FIRE_IGNITE-2-1-36,HURT_FLESH-2-0-37,DOOR_CLOSE-2-2-38
+            Sounds_Reloading: FIRE_IGNITE-1-1-4,DOOR_OPEN-1-2-6,FIRE_IGNITE-1-1-36,HURT_FLESH-1-0-37,DOOR_CLOSE-1-2-38
         Firearm_Action:
             Type: slide
             Close_Duration: 10
@@ -344,12 +432,12 @@
             Enable: true
             Zoom_Amount: 5
             Zoom_Bullet_Spread: 0
-            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-2-2-0
+            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-1-2-0
         Abilities:
             Reset_Hit_Cooldown: true
         Hit_Events:
             Enable: true
-            Sounds_Shooter: SHOOT_ARROW-2-2-0
+            Sounds_Shooter: SHOOT_ARROW-1-2-0
 
 ***
 
@@ -371,7 +459,7 @@
             Projectile_Speed: 40
             Projectile_Damage: 4
             Bullet_Spread: 2
-            Sounds_Shoot: IRONGOLEM_HIT-2-2-0,SKELETON_HURT-2-2-0,ZOMBIE_WOOD-1-2-0
+            Sounds_Shoot: IRONGOLEM_HIT-1-2-0,SKELETON_HURT-1-2-0,ZOMBIE_WOOD-1-2-0
         Sneak:
             Enable: true
             No_Recoil: true
@@ -384,8 +472,8 @@
             Enable: true
             Reload_Amount: 30
             Reload_Duration: 40
-            Sounds_Out_Of_Ammo: ITEM_BREAK-2-1-0
-            Sounds_Reloading: FIRE_IGNITE-2-1-4,DOOR_OPEN-2-2-6,FIRE_IGNITE-2-1-36,HURT_FLESH-2-0-37,DOOR_CLOSE-2-2-38
+            Sounds_Out_Of_Ammo: ITEM_BREAK-1-1-0
+            Sounds_Reloading: FIRE_IGNITE-1-1-4,DOOR_OPEN-1-2-6,FIRE_IGNITE-1-1-36,HURT_FLESH-1-0-37,DOOR_CLOSE-1-2-38
         Firearm_Action:
             Type: slide
             Close_Duration: 10
@@ -394,12 +482,12 @@
             Enable: true
             Zoom_Amount: 5
             Zoom_Bullet_Spread: 0
-            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-2-2-0
+            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-1-2-0
         Abilities:
             Reset_Hit_Cooldown: true
         Hit_Events:
             Enable: true
-            Sounds_Shooter: SHOOT_ARROW-2-2-0
+            Sounds_Shooter: SHOOT_ARROW-1-2-0
 
 ***
 
@@ -413,6 +501,7 @@
         Shooting:
             Right_Click_To_Shoot: true
             Cancel_Right_Click_Interactions: true
+            Projectile_Amount: 1
             Projectile_Type: grenade
             Projectile_Subtype: 351~8
             Projectile_Speed: 10
@@ -550,7 +639,6 @@
             Damage_Multiplier: 50
             Explosion_No_Grief: true
             Enable_Owner_Immunity: true
-            Damage_Multiplier: 25
             Explosion_Radius: 5
             Explosion_Potion_Effect: POISON-100-2,HUNGER-100-2
             Explosion_Delay: 10
