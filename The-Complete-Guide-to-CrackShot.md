@@ -160,6 +160,11 @@ Example: To spawn the weapon above, one would type `/shot get my_little_friend`.
         Item_Name: <name>
         Item_Type: <itemID> OR <itemID~data>
         Item_Lore: <line1>|<line2>|<line3>|<line4> ... |<line9001>
+        Attachments:
+            Type: <main> OR <accessory>
+            Info: <weapon title>
+            Toggle_Delay: <ticks>
+            Sounds_Toggle: <sound>,(...)
         Enchantment_To_Check: <ENCHANTMENT-LEVEL>
         Skip_Name_Check: <true/false>
         Sounds_Acquired: <sound>,(...)
@@ -189,6 +194,20 @@ Note: Secondary data values are supported. Simply separate the primary and secon
 The item's description. This is what players will see when hovering their mouse over the item. To indicate a new line, use a vertical bar `|`.
 
 Example: `Item_Name: "&eThis is line one.|&eThis is line two.|&eThis is line three."`
+
+#### Attachments:
+Mains (weapons with `Type: main`) will use the attachment specified in the `Info:` node. These weapons can switch to their attachments with right click (or left click, if `Right_Click_To_Shoot: true`).
+
+Attachments (weapons with `Type: accessory`) do not require any other nodes in the _Item_Information_ module except for the ones in the _Attachments_ section. They are inaccessible using the list and get commands, and do not support the _Explosive_Devices_ and _Firearm_Action_ modules. They _can_, however, be used alongside weapons that use the _Firearm_Action_ module.
+
+* **Type:**
+    * If the weapon is using an attachment, set this to `main` and provide the attachment's <A HREF="#title">weapon-title</A> to the _Info_ node. If the weapon _is_ an attachment, set this to `accessory`.
+* **Info:**
+    * This node is only used if the weapon has `Type: main`. Represents the <A HREF="#title">weapon-title</A> of the attachment that the weapon will use.
+* **Toggle_Delay:**
+    * The <A HREF="#delay">delay</A> in ticks that the player must wait before the freshly toggled weapon can be fired or toggled again.
+* **Sounds_Toggle:**
+    * The <A HREF="#sounds">sound(s)</A> played whenever the weapon is toggled.
 
 #### Enchantment_To_Check:
 Allows customized weapons to be brought into arenas run by plugins such as MobArena and PVPArena. An item with this particular enchantment will be automatically converted into its respective weapon, given that its <A HREF="#itemID">item-ID</A> matches as well.
