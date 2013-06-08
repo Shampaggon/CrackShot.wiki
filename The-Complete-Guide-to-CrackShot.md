@@ -1248,6 +1248,7 @@ The particle effect(s) spawned at the victim when a backstab is delivered.
     Fireworks:
         Enable: <true/false>
         Firework_Shoot: <firework>,(...)
+        Firework_Explode: <firework>,(...)
         Firework_Hit: <firework>,(...)
         Firework_Headshot: <firework>,(...)
         Firework_Critical: <firework>,(...)
@@ -1263,19 +1264,22 @@ Example: `Firework_Headshot: CREEPER-TRUE-TRUE-255-128-64` would create an orang
 #### Enable:
 Whether or not fireworks are enabled. Fireworks can be emitted whenever the projectile strikes a victim, or whenever a player fires a weapon.
 
-#### Particle_Player_Shoot:
+#### Firework_Shoot:
 The firework effect(s) spawned at the player upon shooting.
 
-#### Particle_Hit:
+#### Firework_Explode:
+The firework effect(s) spawned during explosions.
+
+#### Firework_Hit:
 The firework effect(s) spawned at the victim upon impact.
 
-#### Particle_Headshot:
+#### Firework_Headshot:
 The firework effect(s) spawned at the victim when a headshot is delivered.
 
-#### Particle_Critical:
+#### Firework_Critical:
 The firework effect(s) spawned at the victim when a critical hit is delivered.
 
-#### Particle_Backstab:
+#### Firework_Backstab:
 The firework effect(s) spawned at the victim when a backstab is delivered.
 
 ## **░ Abilities** <A NAME="abilities">
