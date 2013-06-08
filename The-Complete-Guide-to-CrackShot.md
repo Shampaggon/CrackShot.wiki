@@ -196,7 +196,7 @@ The item's description. This is what players will see when hovering their mouse 
 Example: `Item_Name: "&eThis is line one.|&eThis is line two.|&eThis is line three."`
 
 #### Attachments:
-Mains (weapons with `Type: main`) will use the attachment specified in the `Info:` node. These weapons can switch to their attachments with right click (or left click, if `Right_Click_To_Shoot: true`). For obvious reasons, such weapons will not be able to have _scoping_ or _dual wield_ enabled.
+Mains (weapons with `Type: main`) will use the attachment specified in the `Info:` node. These weapons can switch to their attachments with right click (or left click, if `Right_Click_To_Shoot: true`). For obvious reasons, such weapons will not have proper access to _scoping_ or _dual wield_.
 
 Attachments (weapons with `Type: accessory`) do not require any other nodes in the _Item_Information_ module except for the ones in the _Attachments_ section. They are inaccessible using the list and get commands, and do not support the _Explosive_Devices_ and _Firearm_Action_ modules. They _can_, however, be used alongside weapons that use the _Firearm_Action_ module.
 
