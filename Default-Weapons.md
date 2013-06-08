@@ -137,6 +137,7 @@
 
 ***
 
+#### Bazooka (Rocket launcher)
     Bazooka:
         Item_Information:
             Item_Name: "&eBazooka"
@@ -179,6 +180,7 @@
 
 ***
 
+#### Python (Revolver)
     Python:
         Item_Information:
             Item_Name: "&ePython"
