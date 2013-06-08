@@ -200,6 +200,8 @@ Mains (weapons with `Type: main`) will use the attachment specified in the `Info
 
 Attachments (weapons with `Type: accessory`) do not require any other nodes in the _Item_Information_ module except for the ones in the _Attachments_ section. They are inaccessible using the list and get commands, and do not support the _Explosive_Devices_ and _Firearm_Action_ modules. They _can_, however, be used alongside weapons that use the _Firearm_Action_ module.
 
+Slightly confused? You are encouraged to look at the default weapons [Carbine (main)](https://github.com/Shampaggon/CrackShot/wiki/Default-weapons#carbine-assault-rifle-w-grenade-launcher) and [M320 (attachment)](https://github.com/Shampaggon/CrackShot/wiki/Default-weapons#m320-attachment---grenade-launcher).
+
 * **Type:**
     * If the weapon is using an attachment, set this to `main` and provide the attachment's <A HREF="#title">weapon-title</A> to the _Info_ node. If the weapon _is_ an attachment, set this to `accessory`.
 * **Info:**
