@@ -14,7 +14,7 @@
         Shooting:
             Cancel_Left_Click_Block_Damage: true
             Cancel_Right_Click_Interactions: true
-            Delay_Between_Shots: 4
+            Delay_Between_Shots: 3
             Recoil_Amount: 1
             Projectile_Amount: 1
             Projectile_Type: snowball
@@ -39,6 +39,7 @@
             Reset_Hit_Cooldown: true
         Particles:
             Enable: true
+            Particle_Impact_Anything: BLOCK_BREAK-80
             Particle_Critical: BLOCK_BREAK-55
         Hit_Events:
             Enable: true
