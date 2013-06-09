@@ -647,7 +647,7 @@ Example 2: Assume that `Shaped:` is `false` for this recipe. The recipe for the 
         Message_Of_Denial: <message>
 
 #### Enable:
-If `true`, the **weapon and its projectiles** will only be functional if the player is within the region(s) specified. Useful if you want to restrict the usage of weapons to certain arenas.
+If true, the **weapon and its projectiles** will only be functional if the player or projectile is within the region(s) specified. Useful if you want to restrict the usage of weapons to certain arenas.
 
 Clarification: Weapons will not function if it does not pass the region check. Its _projectiles_ will also fail to function. For example, if you fired a _Bazooka_ or threw a _Grenade_ from outside of a restricted region, the projectile will not explode if it lands inside the restricted region.
 
