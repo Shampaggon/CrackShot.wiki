@@ -643,16 +643,21 @@ Example 2: Assume that `Shaped:` is `false` for this recipe. The recipe for the 
 ## **░ Region checks** <A NAME="regions">
     Region_Check:
         Enable: <true/false>
-        World_And_Coordinates: <worldname,X1,Y1,Z1,X2,Y2,Z2>|(...)
+        World_And_Coordinates: <worldname,X1,Y1,Z1,X2,Y2,Z2,blacklist>|(...)
         Message_Of_Denial: <message>
 
 #### Enable:
 If `true`, the weapon will only be functional if the player is within the region(s) specified. Useful if you want to restrict the usage of weapons to certain arenas.
 
 #### World_And_Coordinates:
-Specify the world name. This is generally the name of the world's folder (e.g. The End is usually world_the_end). Follow this by the X,Y,Z coordinates of point 1 and point 2. You may specify _multiple regions_ by separating each region with a vertical bar `|`.
+Specify the world name. This is generally the name of the world's folder (e.g. The End is usually world_the_end). Follow this by the X,Y,Z coordinates of point 1 and point 2. Finally, specify whether or not the region is a blacklist with _true_ or _false_. You may specify _multiple regions_ by separating each region with a vertical bar `|`.
 
-Note: Use _integers_ only. For example, inputting `-356` for the X coordinate will work, while `-356.217552` will _not_.
+Note: Supports _decimal values_ such as `-356.217`, but their use is discouraged. Blacklisted regions will also override whitelisted regions should the two regions overlap.
+
+Examples:
+* `World_And_Coordinates: world,0,0,0,200,200,200,true` - A region blacklist. The weapon cannot be used inside the defined region, but can be used outside of it.
+* `World_And_Coordinates: world,0,0,0,200,200,200,false` - A region whitelist. The weapon can only be used inside the define region, and cannot be used outside of it.
+* `World_And_Coordinates: world,0,0,0,200,200,200` - Same as the example above. If true or false is not provided, the region will default to a whitelist.
 
 #### Message_Of_Denial:
 The message the player will receive upon being rejected. Does _not_ support any <A HREF="#variables">variables</A>.
