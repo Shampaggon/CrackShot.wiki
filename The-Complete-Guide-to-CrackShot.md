@@ -657,7 +657,7 @@ Note: Supports _decimal values_ such as `-356.217`, but their use is discouraged
 Examples:
 * `World_And_Coordinates: world,0,0,0,200,200,200,true` - A region blacklist. The weapon cannot be used inside the defined region, but can be used outside of it.
 * `World_And_Coordinates: world,0,0,0,200,200,200,false` - A region whitelist. The weapon can only be used inside the define region, and cannot be used outside of it.
-* `World_And_Coordinates: world,0,0,0,200,200,200` - Same as the example above. If true or false is not provided, the region will default to a whitelist.
+* `World_And_Coordinates: world,0,0,0,200,200,200` - Same as the example above. If true or false is not provided for the `blacklist` variable, it will default to _false_ to become a region whitelist.
 
 #### Message_Of_Denial:
 The message the player will receive upon being rejected. Does _not_ support any <A HREF="#variables">variables</A>.
