@@ -496,7 +496,7 @@ There is a special case for reloading _dual wielded_ weapons. For example: if bo
 Input one of the six acceptable values below. Specifying a firearm-action is not compulsory.
 
 * `slide`
-    * Introduces the _slide mechanism_ or _charging handle_. The weapon will have two states: unlocked `■` and locked `□`. If the weapon runs out of ammo, the bolt will be locked to the rear `■ ➙ □`. In order to shoot again, not only will the weapon need to be reloaded, but it will need to have the bolt moved back into its original position `□ ➙ ■`.
+    * Introduces the _slide mechanism_ or _charging handle_. The weapon will have two states: unlocked `■` and locked `□`. If the weapon runs out of ammo, the bolt will be locked to the rear `■ ➙ □`. In order to shoot again, not only will the weapon need to be reloaded, it will need to have the bolt moved back into its original position `□ ➙ ■`.
 
 * `bolt` or `lever`
     * Bolt-action or lever-action. Introduces three states to the weapon: bullet in firing chamber `■`, cartridge-case in firing chamber `□`, and empty firing chamber `_`. Every time a bullet is fired, the bolt/lever is opened and closed to re-chamber a new round. Furthermore, the weapon can only be reloaded when the bolt/lever is in the _open_ position `_`.
