@@ -922,7 +922,7 @@ Note: This module takes information from the _Explosions_ module to determine th
 #### Device_Type:
 There are currently 3 supported values:
 
-* _landmine_ - Deploys a minecart that will explode upon contact with enemies. These mines are _permanent_ - they will be active even after server restarts - and will explode if shot by projectiles. Given that the placer is _online_ at the time, friendly-fire checking is implemented, allowing the mine to distinguish between enemies and teammates in environments managed by other plugins, such as _Factions_ or _PVPArena_. These mines can be used to guard personal property, and can be non-lethal or deadly depending on how you configure it.
+* _landmine_ - Deploys a minecart that will explode upon contact with enemies. These mines are _permanent_ - they will be active even after server restarts - and will also explode if shot by projectiles. Given that the placer is _online_ at the time, friendly-fire checking is implemented, allowing the mine to distinguish between enemies and teammates in environments managed by other plugins, such as _Factions_ or _PVPArena_. These mines can be used to guard personal property, and can be non-lethal or deadly depending on how you configure it.
 
 * _remote_ - Places an explosive mob-head (Steve) that can be remotely detonated from _any_ world, from _any_ position on the map. Friendly-fire checking is implemented - enemies attempting to break the device will set it off, while allies will not be able to break the device at all. These devices will be disarmed when broken by the person who placed it. Inherits the building properties of the item specified in the _Item_Type_ node of the _Item_Information_ module, so make sure it's a placeable block! **Compatible with the Ammo module and the One_Time_Use node.**
 
@@ -937,8 +937,8 @@ The value for this node differs depending on the device type. For:
 * _remote_ - This node assumes the following format: `Amount-UniqueID-Headname`.
     * `Amount` determines the maximum number of remote-detonated explosives the weapon can handle.
     * `UniqueID` must be two characters long, and must contain a value _unique_ to the weapon - no other `remote`-type weapon should share the same value. `UniqueID` can contain numbers as well as uppercase and lowercase letters of the alphabet.
-    * `Headname` is a player-name that the mob-head will use upon being triggered. It is not possible to specify the player-name of the mob-head _before_ it is triggered; it will always be a _Steve_ head.<br/>
-<br/>
+    * `Headname` is the player-name that the mob-head will use upon being triggered. It is not possible to specify the player-name of the mob-head _before_ it is triggered; it will always be a _Steve_ head.
+
 * _trap_ - This node assumes the following format: `Chest-Pickup-DispenserAndPressurePlate-Reusable-NoItemDespawn`. Each value requires a simple _true_ or _false_.
     * `Chest` - whether or not the trap will be triggered when a chest containing the item is _opened_.
     * `Pickup` - whether or not the trap will be triggered when the dropped item is picked up.
