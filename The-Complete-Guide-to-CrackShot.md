@@ -1132,7 +1132,7 @@ The radius of the explosion. For your own protection, the radius is capped at 20
 Note: The radius of a TNT block is 4. Recommended values are between 1 and 10.
 
 #### Explosion_Incendiary:
-If `Explosion_No_Grief:` is set to 'false', setting this node to 'true' will set some of the destroyed blocks on fire.
+If `Explosion_No_Grief:` is set to `false`, setting this node to `true` will set some of the destroyed blocks on fire. If you would like to light blocks on fire _without_ destroying them, consider using the <A HREF="#shrapnel">Shrapnel</A> module.
 
 Note: This node is _not_ to be confused with `Ignite_Victims:`, which sets victims on fire.
 
