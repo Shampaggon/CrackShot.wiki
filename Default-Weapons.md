@@ -235,11 +235,12 @@
         Shooting:
             Right_Click_To_Shoot: true
             Cancel_Right_Click_Interactions: true
+            Delay_Between_Shots: 10
             Projectile_Amount: 1
             Projectile_Type: grenade
             Projectile_Subtype: 46
             Projectile_Speed: 10
-            Sounds_Shoot: FIRE_IGNITE-2-0-0
+            Sounds_Shoot: SHOOT_ARROW-2-0-0
         Explosions:
             Enable: true
             Explosion_No_Grief: true
@@ -504,11 +505,12 @@
         Shooting:
             Right_Click_To_Shoot: true
             Cancel_Right_Click_Interactions: true
+            Delay_Between_Shots: 10
             Projectile_Amount: 1
             Projectile_Type: grenade
             Projectile_Subtype: 351~8
             Projectile_Speed: 10
-            Sounds_Shoot: FIRE_IGNITE-2-0-0
+            Sounds_Shoot: SHOOT_ARROW-2-0-0
         Explosions:
             Enable: true
             Explosion_No_Grief: true
