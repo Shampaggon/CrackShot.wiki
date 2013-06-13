@@ -1145,7 +1145,7 @@ By default, the projectile will only trigger an explosion when it strikes a livi
 #### Projectile_Activation_Time:
 Only works if `On_Impact_With_Anything:` is set to `true`. This node represents the <A HREF="#delay">time</A> in ticks that the projectile has to be airborne before it is primed to explode upon impact.
 
-Use: Grenade launchers (AKA "noob-tubes") from FPS games such as _Call of Duty_ fire grenades that explode upon impact after traveling in the air for a certain amount of time. Firing one straight down at your feet _will not_ cause an explosion.
+Trivia: Grenade launchers from FPS games such as _Call of Duty_ fire grenades that explode upon impact after traveling in the air for a certain amount of time. Firing one straight down at your feet _will not_ cause an explosion.
 
 #### Message_Shooter:
 The <A HREF="#variables">message</A> the shooter will receive when the explosion damages an entity. This node supports `<shooter>` and `<victim>` as <A HREF="#variables">special variables</A>.
