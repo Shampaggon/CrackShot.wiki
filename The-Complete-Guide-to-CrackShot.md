@@ -1088,7 +1088,7 @@ If set to `true`, the shrapnel-blocks will place themselves upon landing. If you
         Sounds_Explode: <sound>,(...)
 
 #### Enable:
-If `true`, the projectile will cause an explosion. This module applies to _all_ projectile-types, _especially_ grenades, which will rely on this module for the grenade's detonation.
+If `true`, enables explosions for the weapon. This module applies to _all_ projectile-types, airstrikes, cluster bombs and <A HREF="#devices">explosive devices</A>.
 
 Note: These explosions are compatible with all region-protection plugins such as WorldGuard, Factions, and Towny. If a projectile lands in a region where explosions are disabled, it _will_ be cancelled.
 
