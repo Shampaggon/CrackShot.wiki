@@ -1092,6 +1092,8 @@ If `true`, the projectile will cause an explosion. This module applies to _all_ 
 
 Note: These explosions are compatible with all region-protection plugins such as WorldGuard, Factions, and Towny. If a projectile lands in a region where explosions are disabled, it _will_ be cancelled.
 
+★ //CrackShot// explosions have advanced friendly-fire checking. If you cannot damage your teammate, then neither will your explosions!
+
 #### Knockback:
 Provide a value that determines the amount of knockback the explosion will deliver. Negative values are supported.
 
