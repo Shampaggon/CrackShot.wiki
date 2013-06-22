@@ -1,5 +1,5 @@
 ## **░ Aliases**
-    /shot,/cra,/cs
+    /shot, /cra, /cs
 
 ## **░ Commands**
     /shot                                   - Displays information on the plugin.
