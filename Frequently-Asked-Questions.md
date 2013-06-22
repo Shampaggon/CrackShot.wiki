@@ -70,8 +70,8 @@ If you are really struggling to get your weapons working, here are a list of thi
 ## **░ Requesting generic default weapons** <A NAME="config">
 > Example 1: Can you please add Gold Desert Eagle and MP5?  
 Example 2: Please add G36C! :D  
-Example 3: Can you please add a mini-gun in  
+Example 3: Can you please add a mini-gun in?  
 
-These are all silly questions that get asked by people who are very clearly missing the point of the plugin. The default weapons are only there to demonstrate certain features of _CrackShot_: dual wield, attachments, firearm actions and so forth. Generic weapons that can already be achieved by the plugin will not be thrown in due to personal incompetence. [Read the guide](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot) and learn to create or modify weapons.
+These are all silly questions that get asked by people who are very clearly missing the point of the plugin. The default weapons are only there to demonstrate certain features of _CrackShot_ - dual wield, attachments, firearm actions and so forth. Generic weapons that can already be achieved by the plugin will not be thrown in due to personal incompetence. [Read the guide](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot) and learn to create or modify weapons.
 
 Such requests are almost guaranteed to be dismissed. However, if you are feeling lucky, you can always give the [forums](http://dev.bukkit.org/bukkit-plugins/crackshot/forum/) a try.
