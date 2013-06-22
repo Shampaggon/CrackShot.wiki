@@ -3,7 +3,7 @@
 * <A HREF="#flexibility">How do I use CrackShot weapons with other plugins? (kits, arenas, shops, classes etc.)</A>
 * <A HREF="#permissions">I configured my permissions file. How come players can still use all weapons?</A>
 * <A HREF="#config">I modified the configuration. Why don't the weapons show up anymore?</A>
-* <A HREF="#config">Can you please add 〈insert weapon name here〉?</A>
+* <A HREF="#pls">Can you please add 〈insert weapon name here〉?</A>
 
 ## **░ Using CrackShot weapons with other plugins** <A NAME="flexibility">
 #### Method 1 - The _Skip_Name_Check_ node
@@ -67,7 +67,7 @@ If you are really struggling to get your weapons working, here are a list of thi
 * **Paste your configuration into a YAML parser** - An [online YAML parser](http://yaml-online-parser.appspot.com/) can always be used to help locate the problem.
 * **Post your configuration on the forums** - Along with myself, there will be a large number of users on the forums who will be happy to help you, given that you post your configuration _in its correct format_ (i.e. with [Pastebin](http://pastebin.com/) or proper formatting codes).
 
-## **░ Requesting generic default weapons** <A NAME="config">
+## **░ Requesting generic default weapons** <A NAME="pls">
 > Example 1: Can you please add Gold Desert Eagle and MP5?  
 Example 2: Please add G36C!  
 Example 3: Can you please add a mini-gun in?  
