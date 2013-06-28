@@ -43,10 +43,10 @@
 * <A HREF="#Cr1TiKaL">Critical hits</A>
 * <A HREF="#entity">Summon entities</A>
 * <A HREF="#flight_time">Base damage on flight time</A>
-* <A HREF="#airstrikes">Airstrikes (New!)</A>
-* <A HREF="#devices">Explosive devices (New!)</A>
-* <A HREF="#cluster">Cluster bombs (New!)</A>
-* <A HREF="#shrapnel">Shrapnel (New!)</A>
+* <A HREF="#airstrikes">Airstrikes</A>
+* <A HREF="#devices">Explosive devices</A>
+* <A HREF="#cluster">Cluster bombs</A>
+* <A HREF="#shrapnel">Shrapnel</A>
 * <A HREF="#kaboom">Explosions</A>
 * <A HREF="#lightning">Lightning</A>
 * <A HREF="#potions">Potion effects</A>
