@@ -201,10 +201,12 @@ This node represents what group(s) the weapon belongs to. Use this node with the
 
 Example: A weapon named _Peacekeeper_ has `Inventory_Control: primary_weapons`.
 In the _Inventory_Control_ section of the _general.yml_ file:
-    primary_weapons:
-        Limit: 2
-        Message_Exceeded: "&eYou cannot have more than two primary weapons in the hot bar!"
-        Sounds_Exceeded: LAVA_POP-1-1-0
+
+        primary_weapons:
+            Limit: 2
+            Message_Exceeded: "&eYou cannot have more than two primary weapons in the hot bar!"
+            Sounds_Exceeded: LAVA_POP-1-1-0
+
 This means that the _Peacekeeper_ can only be used if there is no more than two weapons in the hot bar that belong to the _primary_weapons_ group.
 
 #### Attachments:
