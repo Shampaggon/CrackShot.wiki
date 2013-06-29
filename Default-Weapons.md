@@ -1,4 +1,4 @@
-## **░ All default weapons of CrackShot v0.92 and above**
+## **░ All default weapons of CrackShot v0.93 and above**
 #### Carbine (Assault rifle w/ grenade launcher)
     Carbine:
         Item_Information:
@@ -145,6 +145,7 @@
             Item_Type: 104
             Item_Lore: "&eRocket launcher.|&eFire down at your|&efeet to rocket-jump.|&eNegates fall damage."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
+            Inventory_Control: Group_Bazookas
         Shooting:
             Cancel_Left_Click_Block_Damage: true
             Cancel_Right_Click_Interactions: true
