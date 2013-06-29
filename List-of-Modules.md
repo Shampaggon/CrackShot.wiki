@@ -8,6 +8,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Item_Name:
             Item_Type:
             Item_Lore:
+            Inventory_Control:
             Attachments:
                 Type:
                 Info:
@@ -69,6 +70,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Sounds_Shoot_With_No_Ammo:
         Reload:
             Enable:
+            Reload_With_Mouse:
             Reload_Amount:
             Reload_Bullets_Individually:
             Take_Ammo_On_Reload:
@@ -110,10 +112,14 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Sounds_Shooter:
             Sounds_Victim:
         Abilities:
+            Super_Effective:
+            Death_No_Drop:
             Bonus_Drops:
             Reset_Hit_Cooldown:
             Knockback:
             No_Fall_Damage:
+            No_Vertical_Recoil:
+            Hurt_Effect:
         Potion_Effects:
             Activation:
             Potion_Effect_Shooter:
