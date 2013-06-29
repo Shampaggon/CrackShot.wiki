@@ -1331,10 +1331,24 @@ The firework effect(s) spawned at the victim when a backstab is delivered.
 
 ## **░ Abilities** <A NAME="abilities">
     Abilities:
+        Super_Effective: <entity-multiplier>,(...)
+        Death_No_Drop: <true/false>
         Bonus_Drops: <itemID>,(...)
         Reset_Hit_Cooldown: <true/false>
         Knockback: <amount>
         No_Fall_Damage: <true/false>
+        No_Vertical_Recoil: <true/false>
+        Hurt_Effect: <true/false>
+
+#### Super_Effective:
+Use this node to increase or decrease the damage dealt to players and certain mobs. This applies to the entire weapon, even explosions caused by it.
+
+Example usage: `Super_Effective: PLAYER-0,WITHER-4,ZOMBIE-0.75` will cause the weapon to deal no damage to players, quadruple damage to _Wither_ bosses and 75% damage to _Zombies_.
+
+#### Death_No_Drop:
+If set to `true`, the weapon will _not_ drop when the player dies. When the player respawns, the weapon will still be in the inventory. Perfect for hard-to-earn weapons, as it makes it much more difficult for players lose them.
+
+Clarification: This only prevents the weapon from dropping upon player death. You can drop it normally, place it in chests and so forth.
 
 #### Bonus_Drops:
 Killing mobs with this weapon will cause them to drop the <A HREF="#itemID">item(s)</A> specified. Bonus drops only apply to mobs, not players.
@@ -1353,6 +1367,12 @@ The amount of knockback the victim will experience upon being shot by the weapon
 
 #### No_Fall_Damage:
 If `true`, a player holding this weapon upon landing will receive _no_ fall damage.
+
+#### No_Vertical_Recoil:
+If `true`, all vertical components of the weapon's recoil will be nullified. This will mean players will only ever be pushed backwards or forwards by the recoil, and never upwards or downwards.
+
+#### Hurt_Effect:
+If `true`, the player will receive the _hurt effect_ whenever the weapon is used. A great effect for high-damage, single-shot weapons. However, using this node for fully automatic weapons with a high rate-of-fire may induce headaches.
 
 ## **░ Hit events** <A NAME="hit_events">
     Hit_Events:
