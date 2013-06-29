@@ -1344,36 +1344,37 @@ The firework effect(s) spawned at the victim when a backstab is delivered.
 Use this node to increase or decrease the damage dealt to players and certain mobs. This applies to the entire weapon, even explosions caused by it. The multiplier value supports _decimal places_.
 
 List of accepted values for entity type:
-    Bat
-    Blaze
-    CaveSpider
-    Chicken
-    Cow
-    Creeper
-    EnderDragon
-    Enderman
-    Ghast
-    Giant
-    Golem
-    IronGolem
-    MagmaCube
-    MushroomCow
-    Ocelot
-    Pig
-    PigZombie
-    Player
-    Sheep
-    Silverfish
-    Skeleton
-    Slime
-    Snowman
-    Spider
-    Squid
-    Villager
-    Witch
-    Wither
-    Wolf
-    Zombie
+
+        Bat
+        Blaze
+        CaveSpider
+        Chicken
+        Cow
+        Creeper
+        EnderDragon
+        Enderman
+        Ghast
+        Giant
+        Golem
+        IronGolem
+        MagmaCube
+        MushroomCow
+        Ocelot
+        Pig
+        PigZombie
+        Player
+        Sheep
+        Silverfish
+        Skeleton
+        Slime
+        Snowman
+        Spider
+        Squid
+        Villager
+        Witch
+        Wither
+        Wolf
+        Zombie
 
 Example usage: `Super_Effective: PLAYER-0,WITHER-4,ZOMBIE-0.75` will cause the weapon to deal no damage to players, quadruple damage to _Wither_ bosses and 75% damage to _Zombies_.
 
