@@ -160,6 +160,7 @@ Example: To spawn the weapon above, one would type `/shot get my_little_friend`.
         Item_Name: <name>
         Item_Type: <itemID> OR <itemID~data>
         Item_Lore: <line1>|<line2>|<line3>|<line4> ... |<line9001>
+        Inventory_Control: <group>,(...)
         Attachments:
             Type: <main> OR <accessory>
             Info: <weapon title>
@@ -194,6 +195,17 @@ Note: Secondary data values are supported. Simply separate the primary and secon
 The item's description. This is what players will see when hovering their mouse over the item. To indicate a new line, use a vertical bar `|`.
 
 Example: `Item_Name: "&eThis is line one.|&eThis is line two.|&eThis is line three."`
+
+#### Inventory_Control:
+This node represents what group(s) the weapon belongs to. Use this node with the _Inventory_Control_ section in the _general.yml_ configuration file. The _Inventory Control_ feature is used to limit the amount of weapons that can be in the hot bar in order for a weapon to be used, preventing players from having a whole arsenal of weapons that they can switch to and from.
+
+Example: A weapon named _Peacekeeper_ has `Inventory_Control: primary_weapons`.
+In the _Inventory_Control_ section of the _general.yml_ file:
+    primary_weapons:
+        Limit: 2
+        Message_Exceeded: "&eYou cannot have more than two primary weapons in the hot bar!"
+        Sounds_Exceeded: LAVA_POP-1-1-0
+This means that the _Peacekeeper_ can only be used if there is no more than two weapons in the hot bar that belong to the _primary_weapons_ group.
 
 #### Attachments:
 Mains (weapons with `Type: main`) will use the attachment specified in the `Info:` node. These weapons can switch to their attachments with right click (or left click, if `Right_Click_To_Shoot: true`). For obvious reasons, such weapons will not have proper access to _scoping_ or _dual wield_.
