@@ -199,7 +199,7 @@ Example: `Item_Name: "&eThis is line one.|&eThis is line two.|&eThis is line thr
 #### Inventory_Control:
 The _Inventory Control_ feature is used to limit the amount of specific weapons that can be in the hot bar in order for a weapon to be used, preventing players from having a whole arsenal of weapons that they can switch to and from.
 
-This node represents what group(s) the weapon belongs to, if any. Use this node with the _Inventory_Control_ section in the _general.yml_ configuration file.
+This node represents the group(s) that the weapon belongs to, if any. Use this node with the _Inventory_Control_ section in the _general.yml_ configuration file.
 
 Example: A weapon named _Peacekeeper_ has `Inventory_Control: primary_weapons`. In the _Inventory_Control_ section of the _general.yml_ file:
 
