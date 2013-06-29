@@ -455,12 +455,12 @@ Example: A player trying to shoot a weapon while having no ammunition in his inv
 #### Enable:
 Whether or not reloading should be enabled for this weapon. When this node is enabled:
 
-* `Q` - or the button you use to drop your weapon - will be used to reload. (Unless Reload_With_Mouse: true)
+* `Q` - or the button you use to drop your weapon - will be used to reload. (Unless `Reload_With_Mouse: true`)
 * You can drop weapons normally by dragging them out of your inventory.
 * The `/shot reload` command can be used to reload the weapon.
 
 #### Reload_With_Mouse:
-If set to true, the weapon will be reloaded with the left or right click - depending on whichever mouse button you are using to fire the weapon. Q - or the button you use to drop your weapon - will not longer be used to reload the weapon, and you will be able to drop it normally.
+If set to true, the weapon will be reloaded with the left or right click, depending on whichever mouse button you are using to fire the weapon. `Q`, or the button you use to drop your weapon, will not longer be used to reload the weapon, and you will be able to drop it normally.
 
 #### Reload_Amount:
 This value essentially determines the _magazine capacity_ of the weapon. In other words, how many bullets can this weapon hold and fire before a reload is required? And how many bullets will be restored to the weapon upon a reload?
