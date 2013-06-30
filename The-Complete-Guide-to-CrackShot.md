@@ -208,7 +208,7 @@ Example: A weapon named _Peacekeeper_ has `Inventory_Control: primary_weapons`. 
             Message_Exceeded: "&eYou cannot have more than two primary weapons in the hot bar!"
             Sounds_Exceeded: LAVA_POP-1-1-0
 
-This means that the _Peacekeeper_ can only be used if there are no more than two weapons in the hot bar that belong to the _primary_weapons_ group. Otherwise, the weapon will not fire. The sounds and messages are optional.
+This means that the _Peacekeeper_ can only be used if there are no more than two weapons in the hot bar that belong to the _primary_weapons_ group. The sounds and messages are optional.
 
 #### Attachments:
 Mains (weapons with `Type: main`) will use the attachment specified in the `Info:` node. These weapons can switch to their attachments with right click (or left click, if `Right_Click_To_Shoot: true`). For obvious reasons, such weapons will not have proper access to _scoping_ or _dual wield_.
