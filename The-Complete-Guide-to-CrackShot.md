@@ -659,6 +659,29 @@ Example 1: Assume that `Shaped:` is `true` for this recipe. Keep in mind that **
 
 Example 2: Assume that `Shaped:` is `false` for this recipe. The recipe for the image above would be: `Ingredients: 30,30,1`. You do not need to provide all 9 values, and the order of the items placed on the crafting grid _does not_ matter, as it is an _unshaped_ recipe. Furthermore, `Ingredients: 1,30,30` is the same as `Ingredients: 30,30,1` is the same as `Ingredients: 30,1,30`, and so on.
 
+#### Advanced usage:
+If you are interested in using _CrackShot_ weapons as viable ingredients, you will have to use _secondary data values_. For instance:
+
+    Hunting_Rifle:
+        Item_Information:
+            Item_Type: 280~1
+    
+    Hunting_Rifle_Part:
+        Item_Information:
+            Item_Type: 280~2
+    
+    Uber_Hunting_Rifle:
+        Item_Information:
+            Item_Type: 280~3
+        Crafting:
+            Enable: true
+            Shaped: false
+            Ingredients: 280~1,280~2
+
+From the simplified example above, you will be able to craft an _Uber_Hunting_Rifle_ using _Hunting_Rifle_Part_ and _Hunting_Rifle_.
+
+⚠ Note: When using secondary data values to individualize weapons, avoid _block items_ (unless you know what you are doing) and _durability items_. You will find information about those types of items in the <A HREF="#item_info">_Item Information_</A> section of the guide.
+
 ## **░ Region checks** <A NAME="regions">
     Region_Check:
         Enable: <true/false>
