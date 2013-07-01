@@ -657,7 +657,7 @@ Example 1: Assume that `Shaped:` is `true` for this recipe. Keep in mind that **
 
 ![alt text](http://img839.imageshack.us/img839/8607/craftexam2.png "Custom crafting recipe")
 
-Example 2: Assume that `Shaped:` is `false` for this recipe. The recipe for the image above would be: `Ingredients: 30,30,1`. You do not need to provide all 9 values, and the order of the items placed on the crafting grid _does not_ matter, as it is an _unshaped_ recipe. Furthermore, `Ingredients: 1,30,30` is the same as `Ingredients: 30,30,1` is the same as `Ingredients: 30,1,30`, and so on.
+Example 2: Assume that `Shaped:` is `false` for this recipe. The recipe for the image above would be: `Ingredients: 30,30,1`. You do not need to provide all 9 values, and the order of the items placed on the crafting grid _does not_ matter, as it is an _unshaped_ recipe. Furthermore, `Ingredients: 1,30,30` is the same as `Ingredients: 30,30,1` is the same as `Ingredients: 30,1,30` and so on.
 
 #### Advanced usage:
 If you are interested in using _CrackShot_ weapons as viable ingredients, you will have to use _secondary data values_. For instance:
