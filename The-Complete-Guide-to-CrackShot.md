@@ -1193,7 +1193,7 @@ Trivia: Grenade launchers from FPS games such as _Call of Duty_ fire grenades th
 The <A HREF="#variables">message</A> the shooter will receive when the explosion damages an entity. This node supports `<shooter>` and `<victim>` as <A HREF="#variables">special variables</A>.
 
 #### Message_Victim:
-The <A HREF="#variables">message</A> the victim will receive upon being damaged by the explosion. The only <A HREF="#variables">special variable</A> this node supports is `<victim>`.
+The <A HREF="#variables">message</A> the victim will receive upon being damaged by the explosion. This node supports `<shooter>` and `<victim>` as <A HREF="#variables">special variables</A>.
 
 #### Sounds_Shooter:
 The <A HREF="#sounds">sound(s)</A> the shooter will hear whenever the explosion damages an entity. Great for _hit marker_ noises.
