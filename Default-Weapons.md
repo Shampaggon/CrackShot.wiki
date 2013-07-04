@@ -202,8 +202,8 @@
         Reload:
             Enable: true
             Reload_Amount: 6
-            Reload_Duration: 45
-            Sounds_Reloading: LEVEL_UP-1-2-10,FIRE_IGNITE-1-2-38
+            Reload_Duration: 35
+            Sounds_Reloading: LEVEL_UP-1-1-10,FIRE_IGNITE-1-2-28
         Firearm_Action:
             Type: revolver
             Open_Duration: 5
