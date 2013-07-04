@@ -788,7 +788,9 @@ Whether or not critical hits should be taken into consideration. Applies only to
 How much extra <A HREF="#damage">damage</A> a critical hit will deal.
 
 #### Chance:
-The percentage chance that the shooter will score a critical hit. Must be a value from 1-100, where 100 means a 100% chance of success.
+The percentage chance that the shooter will score a critical hit. Must be a value from 1-100, where 100 means a 100% chance of success. Do _not_ provide a percentage sign!
+
+Example: `Chance: 25` will mean that the weapon will have a 25% chance of scoring a critical hit.
 
 #### Message_Shooter:
 The <A HREF="#variables">message</A> the shooter will receive upon delivering a critical hit.
