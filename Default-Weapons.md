@@ -11,7 +11,7 @@
             Cancel_Right_Click_Interactions: true
             Projectile_Amount: 1
             Projectile_Type: energy
-            Projectile_Subtype: 40-1-false-0
+            Projectile_Subtype: 40-1-NONE-0
             Projectile_Damage: 12
             Sounds_Shoot: WITHER_SHOOT-1-2-0,EXPLODE-1-2-0
         Reload:
