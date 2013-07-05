@@ -221,22 +221,24 @@
 
 ***
 
-#### Python (Revolver)
+#### Python (Revolver w/ tactical knife)
     Python:
         Item_Information:
             Item_Name: "&ePython"
             Item_Type: 104
-            Item_Lore: "&eRevolver.|&eDeals bonus damage on headshots."
+            Item_Lore: "&eRevolver with high power.|&eLeft click to melee enemies|&ewith the tactical knife."
+            Melee_Attachment: Tactical_Knife
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
+            Right_Click_To_Shoot: true
             Cancel_Left_Click_Block_Damage: true
             Cancel_Right_Click_Interactions: true
-            Delay_Between_Shots: 1
+            Delay_Between_Shots: 2
             Projectile_Amount: 1
             Projectile_Type: snowball
             Projectile_Speed: 40
-            Projectile_Damage: 4
-            Bullet_Spread: 1
+            Projectile_Damage: 6
+            Bullet_Spread: 0.5
             Sounds_Shoot: IRONGOLEM_HIT-1-2-0,ZOMBIE_METAL-1-2-0
         Reload:
             Enable: true
@@ -254,14 +256,29 @@
         Hit_Events:
             Enable: true
             Sounds_Shooter: SHOOT_ARROW-1-2-0
-        Scope:
+
+***
+
+#### Tactical Knife (Melee attachment)
+    Tactical_Knife:
+        Item_Information:
+            Item_Name: "&eTactical Knife"
+            Item_Type: 288
+            Item_Lore: "&eA melee attachment.|&eNot intended for standalone use."
+            Melee_Mode: true
+            Sounds_Acquired: SHOOT_ARROW-1-0-0
+            Hidden_From_List: true
+        Shooting:
+            Cancel_Left_Click_Block_Damage: true
+            Cancel_Right_Click_Interactions: true
+            Delay_Between_Shots: 20
+            Projectile_Damage: 40
+        Particles:
             Enable: true
-            Zoom_Amount: 5
-            Zoom_Bullet_Spread: 0
-            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-1-2-0
-        Headshot:
+            Particle_Hit: BLOCK_BREAK-55
+        Hit_Events:
             Enable: true
-            Bonus_Damage: 2
+            Sounds_Shooter: SHOOT_ARROW-1-0-0,SLIME_WALK-1-1-1
 
 ***
 
