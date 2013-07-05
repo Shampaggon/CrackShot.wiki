@@ -161,6 +161,8 @@ Example: To spawn the weapon above, one would type `/shot get my_little_friend`.
         Item_Type: <itemID> OR <itemID~data>
         Item_Lore: <line1>|<line2>|<line3>|<line4> ... |<line9001>
         Inventory_Control: <group>,(...)
+        Melee_Mode: <true/false>
+        Melee_Attachment: <weapon title>
         Attachments:
             Type: <main> OR <accessory>
             Info: <weapon title>
@@ -209,6 +211,25 @@ Example: A weapon named _Peacekeeper_ has `Inventory_Control: primary_weapons`. 
             Sounds_Exceeded: LAVA_POP-1-1-0
 
 This means that the _Peacekeeper_ can only be used if there are no more than two weapons in the hot bar that belong to the _primary_weapons_ group. The sounds and messages are optional.
+
+#### Melee_Mode:
+If set to true, **hitting an entity with this weapon would be the same as hitting the entity with a projectile fired from this weapon**. Remember the bolded text very carefully; you should be able to filter out the irrelevant nodes on your own.
+
+If melee-mode is enabled:
+* The weapon will no longer fire any projectiles.
+* The weapon can be used as a melee attachment by other weapons.
+* The _Delay_Between_Shots_ node will represent the delay between each time the weapon can hit someone.
+* Headshots are ignored, as they cannot be detected via a melee attack.
+* The _Damage_Based_On_Flight_Time_ module will be ignored, as there _is_ no projectile.
+
+Trivia: Did you know that weapons using _Melee_Mode_ or _Melee_Attachment_ can be used as ordinary attachments (`Type: accessory`)?
+
+Advice: For more advanced melee weapons - delays between each _swing_ of the weapon, chainsaws and so forth - consider using the _energy_ projectile type instead.
+
+#### Melee_Attachment:
+Represents the <A HREF="#title">weapon-title</A> of a melee weapon. Use this node to make the weapon inherit the melee properties of _another_ melee weapon. The weapon that you provide be a valid melee weapon - i.e. have `Melee_Mode: true`.
+
+Slightly confused? You are encouraged to look at the default weapons [Python](https://github.com/Shampaggon/CrackShot/wiki/Default-weapons#python-revolver-w-tactical-knife) and [Tactical Knife (melee attachment)](https://github.com/Shampaggon/CrackShot/wiki/Default-weapons#tactical-knife-melee-attachment).
 
 #### Attachments:
 Mains (weapons with `Type: main`) will use the attachment specified in the `Info:` node. These weapons can switch to their attachments with right click (or left click, if `Right_Click_To_Shoot: true`). For obvious reasons, such weapons will not have proper access to _scoping_ or _dual wield_.
