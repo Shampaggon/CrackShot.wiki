@@ -808,6 +808,7 @@ The <A HREF="#sounds">sound(s)</A> played at the victim upon receiving a critica
     Spawn_Entity_On_Hit:
         Enable: <true/false>
         Chance: <percentage>
+        Mob_Name: <name>
         EntityType_Baby_Explode_Amount: <entity-baby-explode-amount>,(...)
         Make_Entities_Target_Victim: <true/false>
         Timed_Death: <ticks>
@@ -816,10 +817,15 @@ The <A HREF="#sounds">sound(s)</A> played at the victim upon receiving a critica
         Message_Victim: <message>
 
 #### Enable:
-Whether or not entities will be spawned when the projectile strikes an enemy.
+Whether or not entities will be spawned when:
+* a projectile fired by the weapon strikes an enemy
+* an explosion caused by the weapon damages an enemy
 
 #### Chance:
-The percentage chance that entities will be spawned upon impact with an enemy. Must be a value from 1-100, where 100 means a 100% chance of success.
+The percentage chance that entities will be spawned when the enemy is hit. Must be a value from 1-100, where 100 means a 100% chance of success.
+
+#### Mob_Name:
+The name of the spawned mobs. This node is optional.
 
 #### EntityType_Baby_Explode_Amount:
 Specify the <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Mobs" target="_blank">entity type</a>, whether or not it is a baby, whether or not it will explode upon death, and the amount. You can spawn more than one type of entity by separating them with a comma `,`.
@@ -831,7 +837,7 @@ Note: An entity that explodes upon death will create an explosion with a radius 
 Trivia: Did you know that _zombies_ and _zombie pigmen_ have baby forms?
 
 #### Make_Entities_Target_Victim:
-This node is _deprecated_ and may cause mobs to sink into the ground. If `true`, will make the spawned entities target the victim.
+This node is _deprecated_ and may cause mobs to sink into the ground. If `true`, will attempt make the spawned entities target the victim.
 
 #### Timed_Death:
 The time in ticks that the spawned entities will live for before dying.
@@ -1366,6 +1372,7 @@ The firework effect(s) spawned at the victim when a backstab is delivered.
         No_Fall_Damage: <true/false>
         No_Vertical_Recoil: <true/false>
         Hurt_Effect: <true/false>
+        Jetpack_Mode: <true/false>
 
 #### Super_Effective:
 Use this node to increase or decrease the damage dealt to players and certain mobs. This applies to the entire weapon, even explosions caused by it. The multiplier value supports _decimal places_.
@@ -1433,6 +1440,11 @@ If `true`, all vertical components of the weapon's recoil will be nullified. Thi
 
 #### Hurt_Effect:
 If `true`, the player will receive the _hurt effect_ whenever the weapon is used. A great effect for high-damage, single-shot weapons. However, using this node for fully automatic weapons with a high rate-of-fire may induce headaches.
+
+#### Jetpack_Mode:
+If `true`, the recoil from the weapon will only launch the player upwards or downwards. Ideal for reaching great heights, but not so much for traveling, as your movement speed while airborne is incredibly slow.
+
+Tip: For actual _jets_, do not use this node. Instead, simply give weapons a negative recoil.
 
 ## **░ Hit events** <A NAME="hit_events">
     Hit_Events:
