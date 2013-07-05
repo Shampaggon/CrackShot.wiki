@@ -222,9 +222,9 @@ If melee-mode is enabled:
 * Headshots are ignored, as they cannot be detected via a melee attack.
 * The _Damage_Based_On_Flight_Time_ module will be ignored, as there _is_ no projectile.
 
-Trivia: Did you know that weapons using _Melee_Mode_ or _Melee_Attachment_ can be used as ordinary attachments (`Type: accessory`)?
+For more advanced melee weapons - delays between each _swing_ of the weapon, chainsaws and so forth - consider using the _energy_ projectile type instead.
 
-Advice: For more advanced melee weapons - delays between each _swing_ of the weapon, chainsaws and so forth - consider using the _energy_ projectile type instead.
+Trivia: Did you know that weapons using _Melee_Mode_ or _Melee_Attachment_ can be used as ordinary attachments (`Type: accessory`)?
 
 #### Melee_Attachment:
 Represents the <A HREF="#title">weapon-title</A> of a melee weapon. Use this node to make the weapon inherit the melee properties of _another_ melee weapon. The weapon that you provide be a valid melee weapon - i.e. have `Melee_Mode: true`.
@@ -302,8 +302,8 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
         Delay_Between_Shots: <ticks>
         Recoil_Amount: <amount>
         Projectile_Amount: <amount>
-        Projectile_Type: <snowball/arrow/egg/grenade/flare/fireball/witherskull>
-        Projectile_Subtype: <itemID> OR <itemID~data>
+        Projectile_Type: <snowball/arrow/egg/grenade/flare/fireball/witherskull/energy/splash>
+        Projectile_Subtype: <itemID> OR <itemID~data> OR <energy info>
         Remove_Arrows_On_Impact: <true/false>
         Projectile_Speed: <amount>
         Projectile_Damage: <amount>
@@ -346,7 +346,7 @@ Note: Shooting a weapon straight down with `Recoil_Amount: 40` is enough to send
 The number of projectiles that are launched per shot. For shotguns, this would generally be a value greater than one.
 
 #### Projectile_Type:
-There are seven values that you can input: `snowball`, `egg`, `arrow`, `grenade`, `flare`, `fireball`, `witherskull`.
+There are nine values that you can input: `snowball`, `egg`, `arrow`, `grenade`, `flare`, `fireball`, `witherskull`, `energy`, `splash`.
 
 * _Snowballs_ are highly recommended for ordinary projectiles.
 * _Eggs_ are just as recommended as snowballs. Eggs fired from CrackShot weapons do not spawn chickens.
@@ -355,13 +355,31 @@ There are seven values that you can input: `snowball`, `egg`, `arrow`, `grenade`
 * _Flares_ are similar to grenades. Instead of exploding, however, they will <A HREF="#airstrikes">_call in an airstrike_</A> after a certain period of time.
 * _Fireballs_ travel in a relatively straight line and explode upon impact. The explosion created is determined by the settings defined in the `Explosions:` module.
 * _Wither skulls_ are exactly the same as fireballs. The only differences are: [1] wither skulls look cooler, [2] they do not get deflected when punched and [3] they do not explode when hit by other projectiles. Due to a _Bukkit_ bug, wither skulls that score direct-hits on enemies may trigger a "Reach" violation in anti-cheat plugins. Aside from being a nuisance, this has no other effect.
+* _Splash potions_ are thrown potions that deal damage in a splash radius. These projectiles do not support the `Headshot` or `Damage_Based_On_Flight_Time` modules. You can change the color of the splash, and only the splash, by providing a valid splash potion in the _Projectile_Subtype_ node.
 
 Note that `fireball` and `witherskull` can never be truly accurate, and do not take the `Bullet_Spread:` nodes very effectively.
 
-#### Projectile_Subtype:
-A value is only necessary if `Projectile_Type:` is set to `grenade` or `flare`, and will represent the <A HREF="#itemID">item-ID</A> of the thrown item-drop.
+##### Energy:
+_Energy_ is an advanced projectile type that hits all entities in a specified _cuboid region_ in front the player. Think of it as a **giant laser-beam**. In the _Projectile_Subtype_ node, you will need to define its size (`RADIUS`), how far it travels _in blocks_ (`RANGE`), how many blocks it can penetrate before stopping (`WALLS`) and how many victims it can penetrate before stopping (`VICTIMS`).
 
-Note: Secondary data values are supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like the item to be a _Red Wool_, you would put `Item_Type: 35~14`.
+If you are using the `energy` projectile type, the _Projectile_Subtype_ node will follow this format:
+* `Projectile_Subtype: RANGE-RADIUS-WALLS-VICTIMS`
+
+Note:
+* For `WALLS`, you can input `NONE` if you want to turn off wall penetration completely, or you can input `ALL` if you want the projectile to pass through all blocks in its path. Otherwise, specify a number.
+* For `VICTIMS`, you can simply input `0` if you want the projectile to pass through all victims. Otherwise, specify a number.
+
+This projectile type can be used to mimic melee weapons such as chainsaws, area-of-effect weapons such as flamethrowers and highly-penetrative weapons that can pierce through multiple enemies and/or walls.
+
+#### Projectile_Subtype:
+A value is only necessary if `Projectile_Type:` is set to `grenade`, `flare`, `energy` or `splash`.
+
+For:
+* `grenade` and `flare` - This node represents the <A HREF="#itemID">item-ID</A> of the thrown item-drop.
+* `splash` - (Optional) This node represents the <A HREF="#itemID">item-ID</A> of the thrown splash potion. This will only change the _color_ of the splash and must be a valid splash potion.
+* `energy` - This node will represent the information required for the weapon to fire an _energy-type_ projectile.
+
+Note: Secondary data values are supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like an item to be a _Red Wool_, you would put `Item_Type: 35~14`.
 
 #### Remove_Arrows_On_Impact:
 If `Projectile_Type:` is set to `arrow`, arrows will be removed _immediately_ upon impact. After all, nobody likes swimming in arrows, especially if a machine-gun has been customized to fire them.
