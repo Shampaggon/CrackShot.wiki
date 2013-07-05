@@ -375,10 +375,9 @@ This projectile type can be used to mimic melee weapons such as chainsaws, area-
 #### Projectile_Subtype:
 A value is only necessary if `Projectile_Type:` is set to `grenade`, `flare`, `energy` or `splash`.
 
-For:
-* `grenade` and `flare` - This node represents the <A HREF="#itemID">item-ID</A> of the thrown item-drop.
-* `splash` - (Optional) This node represents the <A HREF="#itemID">item-ID</A> of the thrown splash potion. This will only change the _color_ of the splash and must be a valid splash potion.
-* `energy` - This node will represent the information required for the weapon to fire an _energy-type_ projectile.
+* For `grenade` and `flare` - This node represents the <A HREF="#itemID">item-ID</A> of the thrown item-drop.
+* For `splash` - (Optional) This node represents the <A HREF="#itemID">item-ID</A> of the thrown splash potion. This will only change the _color_ of the splash and must be a valid splash potion.
+* For `energy` - This node will represent the information required for the weapon to fire an _energy-type_ projectile.
 
 Note: Secondary data values are supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like an item to be a _Red Wool_, you would put `Item_Type: 35~14`.
 
