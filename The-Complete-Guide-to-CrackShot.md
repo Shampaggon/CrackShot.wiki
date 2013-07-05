@@ -227,7 +227,7 @@ For more advanced melee weapons - delays between each _swing_ of the weapon, cha
 Trivia: Did you know that weapons using _Melee_Mode_ or _Melee_Attachment_ can be used as ordinary attachments (`Type: accessory`)?
 
 #### Melee_Attachment:
-Represents the <A HREF="#title">weapon-title</A> of a melee weapon. Use this node to make the weapon inherit the melee properties of _another_ melee weapon. The weapon that you provide be a valid melee weapon - i.e. have `Melee_Mode: true`.
+Represents the <A HREF="#title">weapon-title</A> of a melee weapon. Use this node to make the weapon inherit the melee properties of _another_ weapon. The weapon that you provide must be a valid melee weapon - i.e. have `Melee_Mode: true`.
 
 Slightly confused? You are encouraged to look at the default weapons [Python](https://github.com/Shampaggon/CrackShot/wiki/Default-weapons#python-revolver-w-tactical-knife) and [Tactical Knife (melee attachment)](https://github.com/Shampaggon/CrackShot/wiki/Default-weapons#tactical-knife-melee-attachment).
 
