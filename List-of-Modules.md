@@ -173,6 +173,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
         Spawn_Entity_On_Hit:
             Enable:
             Chance:
+            Mob_Name:
             EntityType_Baby_Explode_Amount:
             Make_Entities_Target_Victim:
             Timed_Death:
