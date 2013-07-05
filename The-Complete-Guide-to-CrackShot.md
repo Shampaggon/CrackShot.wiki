@@ -359,13 +359,14 @@ There are nine values that you can input: `snowball`, `egg`, `arrow`, `grenade`,
 
 Note that `fireball` and `witherskull` can never be truly accurate, and do not take the `Bullet_Spread:` nodes very effectively.
 
-##### Energy:
-_Energy_ is an advanced projectile type that hits all entities in a specified _cuboid region_ in front the player. Think of it as a **giant laser-beam**. In the _Projectile_Subtype_ node, you will need to define its size (`RADIUS`), how far it travels _in blocks_ (`RANGE`), how many blocks it can penetrate before stopping (`WALLS`) and how many victims it can penetrate before stopping (`VICTIMS`).
+**Energy**  
+_Energy_ is an advanced projectile type that hits all entities in a specified _cuboid region_ in front the player. Think of it as a **giant laser-beam**.  
+In the _Projectile_Subtype_ node, you will need to define its size (`RADIUS`), how far it travels _in blocks_ (`RANGE`), how many blocks it can pass through before stopping (`WALLS`) and how many victims it can pass through before stopping (`VICTIMS`).
 
 If you are using the `energy` projectile type, the _Projectile_Subtype_ node will follow this format:
 * `Projectile_Subtype: RANGE-RADIUS-WALLS-VICTIMS`
 
-Note:
+Note that:
 * For `WALLS`, you can input `NONE` if you want to turn off wall penetration completely, or you can input `ALL` if you want the projectile to pass through all blocks in its path. Otherwise, specify a number.
 * For `VICTIMS`, you can simply input `0` if you want the projectile to pass through all victims. Otherwise, specify a number.
 
