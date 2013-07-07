@@ -355,12 +355,12 @@ There are nine values that you can input: `snowball`, `egg`, `arrow`, `grenade`,
 * _Flares_ are similar to grenades. Instead of exploding, however, they will <A HREF="#airstrikes">_call in an airstrike_</A> after a certain period of time.
 * _Fireballs_ travel in a relatively straight line and explode upon impact. The explosion created is determined by the settings defined in the `Explosions:` module.
 * _Wither skulls_ are exactly the same as fireballs. The only differences are: [1] wither skulls look cooler, [2] they do not get deflected when punched and [3] they do not explode when hit by other projectiles. Due to a _Bukkit_ bug, wither skulls that score direct-hits on enemies may trigger a "Reach" violation in anti-cheat plugins. Aside from being a nuisance, this has no other effect.
-* _Splash potions_ are thrown potions that deal damage in a splash radius. These projectiles do not support the `Headshot` or `Damage_Based_On_Flight_Time` modules. You can change the color of the splash, and only the splash, by providing a valid splash potion in the _Projectile_Subtype_ node.
+* _Splash potions_ are thrown potions that hit all enemies in a splash radius. These projectiles do not support the `Headshot` or `Damage_Based_On_Flight_Time` modules. You can change the color of the splash, and only the splash, by providing a valid splash potion in the _Projectile_Subtype_ node.
 
 Note that `fireball` and `witherskull` can never be truly accurate, and do not take the `Bullet_Spread:` nodes very effectively.
 
 **Energy**  
-_Energy_ is an advanced projectile type that hits all entities in a specified _cuboid region_ in front the player. Think of it as a **giant laser-beam**.  
+_Energy_ is an advanced projectile type that hits all enemies in a specified _cuboid region_ in front the player. Think of it as a **giant laser-beam**.  
 In the _Projectile_Subtype_ node, you will need to define its size (`RADIUS`), how far it travels _in blocks_ (`RANGE`), how many blocks it can pass through before stopping (`WALLS`) and how many victims it can pass through before stopping (`VICTIMS`).
 
 If you are using the `energy` projectile type, the _Projectile_Subtype_ node will follow this format:
