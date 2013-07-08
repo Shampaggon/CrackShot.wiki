@@ -218,6 +218,7 @@ If set to true, **hitting an entity with this weapon would be the same as hittin
 If melee-mode is enabled:
 * The weapon will no longer fire any projectiles.
 * The weapon can be used as a melee attachment by other weapons.
+* The weapon will still be compatible with the Ammo and Reload modules (not Firearm_Action). Ammo will be taken _per hit_.
 * The _Delay_Between_Shots_ node will represent the delay between each time the weapon can hit someone.
 * Headshots are ignored, as they cannot be detected via a melee attack.
 * The _Damage_Based_On_Flight_Time_ module will be ignored, as there _is_ no projectile.
