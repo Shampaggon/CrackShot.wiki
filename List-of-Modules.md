@@ -73,6 +73,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
         Reload:
             Enable:
             Reload_With_Mouse:
+            Starting_Amount:
             Reload_Amount:
             Reload_Bullets_Individually:
             Take_Ammo_On_Reload:
