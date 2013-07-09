@@ -482,6 +482,7 @@ Example: A player trying to shoot a weapon while having no ammunition in his inv
     Reload:
         Enable: <true/false>
         Reload_With_Mouse: <true/false>
+        Starting_Amount: <amount>
         Reload_Amount: <amount>
         Reload_Bullets_Individually: <true/false>
         Take_Ammo_On_Reload: <true/false>
@@ -503,6 +504,9 @@ Whether or not reloading should be enabled for this weapon. When this node is en
 
 #### Reload_With_Mouse:
 If set to true, the weapon will be reloaded with the left or right click, depending on whichever mouse button you are using to fire the weapon. `Q`, or the button you use to drop your weapon, will not longer be used to reload the weapon and you will be able to drop it normally.
+
+#### Starting_Amount:
+This node determines the amount of ammo the weapon starts with when first spawned. For example, if _Reload_Amount_ is set to 30, and _Starting_Amount_ is set to 15, then the weapon will be spawned with 15/30 ammo.
 
 #### Reload_Amount:
 This value essentially determines the _magazine capacity_ of the weapon. In other words, how many bullets can this weapon hold and fire before a reload is required? And how many bullets will be restored to the weapon upon a reload?
