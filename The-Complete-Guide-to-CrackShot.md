@@ -508,6 +508,8 @@ If set to true, the weapon will be reloaded with the left or right click, depend
 #### Starting_Amount:
 The amount of ammo the weapon starts with when it is first spawned. For example, if _Reload_Amount_ is set to 30, and _Starting_Amount_ is set to 15, then the weapon will start off with 15 out of 30 ammo.
 
+This node is optional. If no value is provided, the weapon will spawn with full ammo.
+
 #### Reload_Amount:
 This value essentially determines the _magazine capacity_ of the weapon. In other words, how many bullets can this weapon hold and fire before a reload is required? And how many bullets will be restored to the weapon upon a reload?
 
