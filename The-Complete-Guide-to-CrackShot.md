@@ -1283,7 +1283,7 @@ Note: Setting this node to `true` is not recommended unless the use of the weapo
 
 ## **░ Potion effects** <A NAME="potions">
     Potion_Effects:
-        Activation: <head,back,crit,hit,shoot>
+        Activation: <head,back,crit,hit,shoot,reload>
         Potion_Effect_Shooter: <POTIONTYPE-DURATION-LEVEL>,(...)
         Potion_Effect_Victim: <POTIONTYPE-DURATION-LEVEL>,(...)
 
@@ -1310,7 +1310,7 @@ Note: Setting this node to `true` is not recommended unless the use of the weapo
     WITHER
 
 #### Activation:
-Specify the event(s) upon which potion effects will be given. `head` for headshots, `back` for backstabs, `crit` for critical hits, `hit` for normal hits and `shoot` for every time the player shoots.
+Specify the event(s) upon which potion effects will be given. `head` for headshots, `back` for backstabs, `crit` for critical hits, `hit` for normal hits, `shoot` for every time the player shoots and `reload` for every time the player reloads.
 
 Example: A weapon has `Activation: back,crit`. Potion-effects will only be given out if the shooter scores either a backstab or a critical hit.
 
