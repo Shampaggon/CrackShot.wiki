@@ -155,7 +155,7 @@ These are all acceptable. Be sure to pay extra care to the _separator_ that is r
 
 ## **░ Weapon title** <A NAME="title">
     My_Little_Friend:
-This will be the name used to spawn the item using `/shot get <weapon>`, will be the name used for permissions `crackshot.<action>.<weapon>`, and will be the same name that appears in the list called by `/shot list`. It must be _unique_, must _not_ contain any spaces, and must always be the very first node of _any_ weapon.
+This will be the name used to spawn the item using `/shot get <weapon>`, will be the name used for permissions `crackshot.<action>.<weapon>`, and will be the same name that appears in the list called by `/shot list`. It must be _unique_, must _not_ contain any spaces and must always be the very first node of _any_ weapon.
 
 Example: To spawn the weapon above, one would type `/shot get my_little_friend`. Similarly, the permission node to use the weapon would be `crackshot.use.my_little_friend`.
 
