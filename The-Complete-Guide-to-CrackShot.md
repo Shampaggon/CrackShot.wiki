@@ -176,7 +176,6 @@ Example: To spawn the weapon above, one would type `/shot get my_little_friend`.
         Skip_Name_Check: <true/false>
         Sounds_Acquired: <sound>,(...)
         Hidden_From_List: <true/false>
-With the title specified, it's time to move onto the modules! Let's walk through each node in _Item_Information_.
 
 #### Item_Name:
 The item's _display name_ - the name that the players will see when selecting this item. It is highly recommended that you color the item's name, not only to make it look much fancier, but to prevent players from attempting to replicate weapons by renaming items with anvils!
