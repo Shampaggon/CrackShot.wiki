@@ -60,11 +60,15 @@
 This page should only be used as a reference! Attempting to read through all the modules from top to bottom won't be any different to reading a dictionary. I'd advise playing around with the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">_weapons that are provided by default_</a>, as well as having a look at the <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Modules" target="_blank">_complete list of modules_</a> and then using the <A HREF="#table_contents">_table of contents_</A> to navigate to the module you have interest in using.
 
 #### **Modules and nodes** <A NAME="modules">
-To keep your configuration looking clean, if you are not using a particular module or node, don't leave it sitting there. Remove it, and it won't be taken into account!
+To keep your configuration looking clean, remove any particular module or node that you are not using.  
+Removed modules and nodes will not be taken into account. It's as simple as that.
 
-Be aware that all _Bullet_Spread_ nodes will default to 0 if no value is provided. Thus, a value should always be provided for `Bullet_Spread:` and `Zoom_Bullet_Spread:`, unless a bullet spread of 0 is what you are looking for.
+It might also be good to remember that:
 
-Note: All nodes that require either `true` or `false` will default to `false` if no value is provided, or if the node is removed. Therefore, if you have a node set to `false`, you don't need to leave it hanging around - you can simply remove it!
+* All nodes that require a _number_ for a value will default to `0` if no value is provided.
+* All nodes that require _true or false_ for a value will default to `false` if no value is provided.
+
+So if you ever come across `Right_Click_To_Shoot: false` or `Explosion_Delay: 0`, you can simply remove them.
 
 #### **Weapons folder** <A NAME="folder">
 _CrackShot_ will load any configuration file that it can find in the 'weapons' folder - the names of the files don't matter. As shown by the default configuration files _defaultWeapons.yml_ and _defaultExplosives.yml_, you can have multiple weapons in one file. You can even fit _all_ your weapons into one file, if you want. Some people prefer to have an individual file for each weapon, some don't. It's up to you how you want to organize your creations.
@@ -77,9 +81,9 @@ Unsure of what the ID of a particular item is? I like to refer this <a href="htt
 Note: Some nodes support _secondary data values_. For example, `98~2` will represent the item ID of _Cracked Stone Bricks_.
 
 #### **Integers for values** <A NAME="intsplz">
-Whenever a node requires a number for a value, the number must be an _integer_ or a _whole number_. In other words: `5` or `32` is supported, but `0.024` or `1.243` is not. Only **bullet spread** nodes support decimal values.
+Whenever a node requires a number for a value, the number must be an _integer_ or a _whole number_. In other words: `5` or `32` is supported, but `0.024` or `1.243` is not. Only **some** nodes support decimal values, such as bullet spread.
 
-Trivia: So what happens if you add decimals to values that aren't for bullet spread? No, your computer _won't_ explode; the value will simply be considered as _zero_ and will not be taken into account.
+Trivia: So what happens if you add decimals to values that do not support it? No, your computer _won't_ explode; the value will simply be considered as _zero_ and will not be taken into account.
 
 #### **Delays for dummies** <A NAME="delay">
 _All delays_ in the configuration are in _ticks_. 20 ticks equate to 1 second.
