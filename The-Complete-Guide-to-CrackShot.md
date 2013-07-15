@@ -344,7 +344,7 @@ The <A HREF="#delay">delay</A> in ticks that the player must wait before the nex
 #### Recoil_Amount:
 The force by which the shooter will be pushed back for each shot. A negative value will pull the player _forwards_; I'm sure one could use that to their imagination.
 
-Note: Shooting a weapon straight down with `Recoil_Amount: 40` is enough to send the player airborne for quite a lengthy period of time. A value between 1-30 is recommended, but feel free to experiment.
+Note: Shooting a weapon straight down with `Recoil_Amount: 40` is enough to send the player airborne for quite a lengthy period of time. A value between 1-10 is recommended, but feel free to experiment.
 
 #### Projectile_Amount:
 The number of projectiles that are launched per shot. For shotguns, this would generally be a value greater than one.
