@@ -803,7 +803,7 @@ The <A HREF="#sounds">sound(s)</A> played at the victim upon receiving a headsho
         Sounds_Victim: <sound>,(...)
 
 #### Enable:
-Whether or not backstabs should be taken into consideration. Applies to _projectiles_ and weapons with melee mode.
+Whether or not backstabs should be taken into consideration. Applies to _projectiles_ and weapons with _melee mode_.
 
 #### Bonus_Damage:
 How much extra <A HREF="#damage">damage</A> shooting an entity in the back will deal.
@@ -831,7 +831,7 @@ The <A HREF="#sounds">sound(s)</A> played at the victim upon receiving a backsta
         Sounds_Victim: <sound>,(...)
 
 #### Enable:
-Whether or not critical hits should be taken into consideration. Applies to _projectiles_ and weapons with melee mode.
+Whether or not critical hits should be taken into consideration. Applies to _projectiles_ and weapons with _melee mode_.
 
 #### Bonus_Damage:
 How much extra <A HREF="#damage">damage</A> a critical hit will deal.
