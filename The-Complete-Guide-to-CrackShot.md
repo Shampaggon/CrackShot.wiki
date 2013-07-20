@@ -557,6 +557,7 @@ There is a special case for reloading _dual wielded_ weapons. For example: if bo
         Type: <slide/bolt/lever/pump/break/revolver>
         Open_Duration: <ticks>
         Close_Duration: <ticks>
+        Close_Shoot_Delay: <ticks>
         Sound_Open: <sound>,(...)
         Sound_Close: <sound>,(...)
 
@@ -582,6 +583,9 @@ The <A HREF="#delay">duration</A> of the (bolt/lever/pump/...) opening. Might no
 
 #### Close_Duration:
 The <A HREF="#delay">duration</A> of the (bolt/lever/pump/slide/...) closing.
+
+#### Close_Shoot_Delay:
+The <A HREF="#delay">delay</A> until the weapon can be fired again (after the bolt/lever/pump closes).
 
 #### Sound_Open:
 The <A HREF="#sounds">sound(s)</A> of the (...) opening.
