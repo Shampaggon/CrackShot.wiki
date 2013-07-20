@@ -1,4 +1,4 @@
-## **░ All default weapons of CrackShot v0.94 and above**
+## **░ All default weapons of CrackShot v0.95 and above**
 #### Gauss Shotgun (Advanced pump-action shotgun)
     Gauss:
         Item_Information:
@@ -382,32 +382,26 @@
 
 ***
 
-#### M40A3 (Bolt-action sniper rifle)
-    M40A3:
+#### Hunting Rifle (Bolt-action rifle)
+    Hunting:
         Item_Information:
-            Item_Name: "&eM40A3"
+            Item_Name: "&eHunting Rifle"
             Item_Type: 104
-            Item_Lore: "&eBolt-action sniper rifle.|&eEquipped with a night vision scope.|&eDeals double damage on headshots."
+            Item_Lore: "&eBolt-action rifle with high accuracy.|&eEquipped with a night vision scope.|&eDeals double damage on headshots."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Cancel_Left_Click_Block_Damage: true
             Cancel_Right_Click_Interactions: true
-            Recoil_Amount: 5
             Projectile_Amount: 1
-            Projectile_Type: egg
-            Projectile_Speed: 40
-            Projectile_Damage: 10
-            Bullet_Spread: 3
-            Reset_Fall_Distance: true
+            Projectile_Type: snowball
+            Projectile_Speed: 1000
+            Projectile_Damage: 12
             Sounds_Shoot: BLAZE_HIT-1-1-0,EXPLODE-1-2-0
-        Sneak:
-            Enable: true
-            No_Recoil: true
-            Bullet_Spread: 3
         Custom_Death_Message:
-            Normal: "&e<victim> was sniped by <shooter>'s M40A3!"
+            Normal: "&e<victim> was sniped by <shooter>'s Hunting Rifle!"
         Reload:
             Enable: true
+            Starting_Amount: 0
             Reload_Amount: 5
             Reload_Bullets_Individually: true
             Reload_Duration: 10
@@ -416,11 +410,12 @@
             Type: bolt
             Open_Duration: 8
             Close_Duration: 7
+            Close_Shoot_Delay: 6
             Sound_Open: NOTE_STICKS-1-0-0,PISTON_RETRACT-1-2-2
             Sound_Close: PISTON_EXTEND-1-2-0
         Headshot:
             Enable: true
-            Bonus_Damage: 10
+            Bonus_Damage: 12
             Sounds_Shooter: NOTE_PLING-1-2-0
             Sounds_Victim: HURT-1-1-0
         Abilities:
@@ -431,13 +426,12 @@
             Particle_Player_Shoot: BLOCK_BREAK-1
         Fireworks:
             Enable: true
-            Firework_Headshot: BALL_LARGE-TRUE-TRUE-80-200-10
+            Firework_Headshot: STAR-TRUE-TRUE-250-0-0
         Scope:
             Enable: true
             Night_Vision: true
             Zoom_Amount: 5
-            Zoom_Bullet_Spread: 0
-            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-1-2-0
+            Sounds_Toggle_Zoom: NOTE_STICKS-1-2-0
         Hit_Events:
             Enable: true
             Sounds_Shooter: SHOOT_ARROW-1-2-0
