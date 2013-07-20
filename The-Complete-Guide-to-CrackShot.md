@@ -91,7 +91,7 @@ _All delays_ in the configuration are in _ticks_. 20 ticks equate to 1 second.
 Quiz: How many seconds would 120 ticks equate to? If you answered with anything other than 6 seconds, there might be a problem...
 
 #### **Damage for dummies** <A NAME="damage">
-Whenever a node asks about _damage_, you must remember that 2 units of damage equates to _one heart_. If your mathematics is sub-par, that means healthy players can take 20 units of damage before raging about losing all their equipment.
+Whenever a node asks about _damage_, you must remember that 2 units of damage equates to _one heart_. If your mathematics is sub-par, that means healthy players can take 20 units of damage before dying.
 
 #### **Customizable sounds** <A NAME="sounds">
 _All sounds_ follow this format `SOUND-VOLUME-PITCH-DELAY`, where `SOUND` is the type of sound, `VOLUME` is a value from 0-2 that determines how loud the sound is, `PITCH` is a value from 0-2 that determines the pitch of the sound, and `DELAY` is the delay in ticks before the sound is played. By default, sounds have a `PITCH` and `VOLUME` of 1.
