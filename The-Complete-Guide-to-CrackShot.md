@@ -1295,6 +1295,7 @@ Note: Setting this node to `true` is not recommended unless the use of the weapo
         Potion_Effect_Victim: <POTIONTYPE-DURATION-LEVEL>,(...)
 
 #### List of accepted values for potion-type:
+    ABSORPTION
     BLINDNESS
     CONFUSION
     DAMAGE_RESISTANCE
@@ -1302,6 +1303,7 @@ Note: Setting this node to `true` is not recommended unless the use of the weapo
     FIRE_RESISTANCE
     HARM
     HEAL
+    HEALTH_BOOST
     HUNGER
     INCREASE_DAMAGE
     INVISIBILITY
@@ -1309,6 +1311,7 @@ Note: Setting this node to `true` is not recommended unless the use of the weapo
     NIGHT_VISION
     POISON
     REGENERATION
+    SATURATION
     SLOW
     SLOW_DIGGING
     SPEED
