@@ -1,20 +1,20 @@
 ## **░ All accepted values for mob-type**
 ```Bat
 Blaze
-CaveSpider
+Cave_Spider
 Chicken
 Cow
 Creeper
-EnderDragon
+Ender_Dragon
 Enderman
 Ghast
 Giant
-IronGolem
-MagmaCube
-MushroomCow
+Iron_Golem
+Magma_Cube
+Mushroom_Cow
 Ocelot
 Pig
-PigZombie
+Pig_Zombie
 Sheep
 Silverfish
 Skeleton
