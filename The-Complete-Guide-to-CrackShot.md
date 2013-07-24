@@ -1445,7 +1445,7 @@ List of accepted values for entity type (differs from [this list](https://github
     Enderman
     Ghast
     Giant
-    Golem
+    Horse
     Iron_Golem
     Magma_Cube
     Mushroom_Cow
