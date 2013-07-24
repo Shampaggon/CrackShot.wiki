@@ -1434,21 +1434,21 @@ List of accepted values for entity type:
 
     Bat
     Blaze
-    CaveSpider
+    Cave_Spider
     Chicken
     Cow
     Creeper
-    EnderDragon
+    Ender_Dragon
     Enderman
     Ghast
     Giant
     Golem
-    IronGolem
-    MagmaCube
-    MushroomCow
+    Iron_Golem
+    Magma_Cube
+    Mushroom_Cow
     Ocelot
     Pig
-    PigZombie
+    Pig_Zombie
     Player
     Sheep
     Silverfish
