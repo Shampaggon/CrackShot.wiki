@@ -1430,7 +1430,7 @@ The firework effect(s) spawned at the victim when a backstab is delivered.
 #### Super_Effective:
 Use this node to increase or decrease the damage dealt to players and certain mobs. This applies to the entire weapon, even explosions caused by it. The multiplier value supports _decimal places_.
 
-List of accepted values for entity type (differs from the list used for Spawn_Entity_On_Hit):
+List of accepted values for entity type (differs from [this list](https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Mobs), which used for the _Spawn_Entity_On_Hit_ module):
 
     Bat
     Blaze
