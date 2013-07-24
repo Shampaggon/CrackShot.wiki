@@ -9,6 +9,7 @@ Ender_Dragon
 Enderman
 Ghast
 Giant
+Horse
 Iron_Golem
 Magma_Cube
 Mushroom_Cow
