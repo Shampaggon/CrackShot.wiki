@@ -224,7 +224,7 @@
 #### Python (Revolver w/ tactical knife)
     Python:
         Item_Information:
-            Item_Name: "&ePython"
+            Item_Name: "&ePython &l/&e Knife"
             Item_Type: 104
             Item_Lore: "&eRevolver with high power.|&eLeft click to melee enemies|&ewith the tactical knife."
             Melee_Attachment: Tactical_Knife
