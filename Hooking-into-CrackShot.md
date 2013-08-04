@@ -13,6 +13,8 @@ You can give _CrackShot_ weapons directly to players using the function:
 * `weaponName` - the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon the player will receive.
 * `amount` - the amount of items the player will receive.
 
+No weapon will be given if the provided weapon title does not exist in the configuration, or if the player's inventory is full.
+
 #### **Generating weapons**
 You can generate a _CrackShot_ weapon using the function:
 
