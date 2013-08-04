@@ -390,7 +390,7 @@ Note: Secondary data values are supported. Simply separate the primary and secon
 If `Projectile_Type:` is set to `arrow`, arrows will be removed _immediately_ upon impact. After all, nobody likes swimming in arrows, especially if a machine-gun has been customized to fire them.
 
 #### Removal_Or_Drag_Delay:
-The <A HREF="#delay">delay</A> in ticks before the projectile is either _removed_ or _dragged_. When a projectile is _dragged_, its speed is significantly reduced.
+The <A HREF="#delay">delay</A> in ticks before the projectile is either _removed_ (`true`) or _dragged_ (`false`). When a projectile is _dragged_, its speed is significantly reduced.
 
 Example: `Removal_Or_Drag_Delay: 4-true` will _remove_ the projectile after 4 ticks. `Removal_Or_Drag_Delay: 3-false` will drastically _slow_ the projectile after 3 ticks.
 
