@@ -1345,6 +1345,7 @@ The potion effect that will be given to the _victim_ upon activation. Works in t
     Particles:
         Enable: <true/false>
         Particle_Player_Shoot: <particle-effect>,(...)
+        Particle_Terrain: <true/false>
         Particle_Impact_Anything: <particle-effect>,(...)
         Particle_Hit: <particle-effect>,(...)
         Particle_Headshot: <particle-effect>,(...)
@@ -1373,6 +1374,9 @@ Whether or not particle effects are enabled.
 
 #### Particle_Player_Shoot:
 The particle effect(s) spawned at the player upon shooting.
+
+#### Particle_Terrain:
+If set to `true`, whenever a projectile (arrow, snowball or egg) strikes a block, it will cause the said block to emit a _block break_ particle effect depending on its _block type_.
 
 #### Particle_Hit:
 The particle effect(s) spawned at the victim upon impact.
@@ -1520,7 +1524,7 @@ Format: `<whitelist-blockID,(...)>`
 Provide `true` or `false` for `whitelist`. If whitelist is set to true, the projectile will destroy all blocks that you do not list. If whitelist is set to false, the projectile will only destroy the blocks that you list. You can specify as many <A HREF="#itemID">block IDs</A> that you want.
 
 Examples:
-* `Break_Blocks: false-18,20,102` will cause the projectile to destroy any _Leaves_ `18`, _Glass_ `20` and _Glass Pane_ `102`.
+* `Break_Blocks: false-18,20,102` will cause the projectile to destroy all _Leaves_ `18`, _Glass_ `20` and _Glass Pane_ `102`.
 * `Break_Blocks: true-1,12` will cause the projectile to destroy _all blocks_ except for _Stone_ `1` and _Sand_ `12`.
 
 ## **░ Hit events** <A NAME="hit_events">
