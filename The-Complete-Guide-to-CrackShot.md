@@ -1438,6 +1438,7 @@ The firework effect(s) spawned at the victim when a backstab is delivered.
         No_Vertical_Recoil: <true/false>
         Hurt_Effect: <true/false>
         Jetpack_Mode: <true/false>
+        Break_Blocks: <whitelist-block1,block2,block3,(...)>
 
 #### Super_Effective:
 Use this node to increase or decrease the damage dealt to players and certain mobs. This applies to the entire weapon, even explosions caused by it. The multiplier value supports _decimal places_.
@@ -1510,6 +1511,17 @@ If `true`, the player will receive the _hurt effect_ whenever the weapon is used
 If `true`, the recoil from the weapon will only launch the player upwards or downwards. Ideal for reaching great heights, but not so much for traveling, as your movement speed while airborne is incredibly slow.
 
 Tip: For actual _jets_, do not use this node. Instead, simply give weapons a negative recoil.
+
+#### Break_Blocks:
+This node causes projectiles to destroy the blocks they hit. Applies only to arrows, snowballs and eggs. Note that this node will completely ignore other region protection plugins! Only _CrackShot's_ built-in `Region_Check` module considers projectiles using this node.
+
+Format: `<whitelist-blockID,(...)>`
+
+Provide `true` or `false` for `whitelist`. If whitelist is set to true, the projectile will destroy all blocks that you do not list. If whitelist is set to false, the projectile will only destroy the blocks that you list. You can specify as many <A HREF="#itemID">block IDs</A> that you want.
+
+Examples:
+* `Break_Blocks: false-18,20,102` will cause the projectile to destroy any _Leaves_ `18`, _Glass_ `20` and _Glass Pane_ `102`.
+* `Break_Blocks: true-1,12` will cause the projectile to destroy _all blocks_ except for _Stone_ `1` and _Sand_ `12`.
 
 ## **░ Hit events** <A NAME="hit_events">
     Hit_Events:
