@@ -1,4 +1,4 @@
-## **░ All default weapons of CrackShot v0.95 and above**
+## **░ All default weapons of CrackShot v0.96 and above**
 #### Gauss Shotgun (Advanced pump-action shotgun)
     Gauss:
         Item_Information:
