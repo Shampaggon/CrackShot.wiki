@@ -309,6 +309,7 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
         Projectile_Type: <snowball/arrow/egg/grenade/flare/fireball/witherskull/energy/splash>
         Projectile_Subtype: <itemID> OR <itemID~data> OR <energy info>
         Remove_Arrows_On_Impact: <true/false>
+        Removal_Or_Drag_Delay: <delay-removal>
         Projectile_Speed: <amount>
         Projectile_Damage: <amount>
         Projectile_Incendiary:
@@ -387,6 +388,11 @@ Note: Secondary data values are supported. Simply separate the primary and secon
 
 #### Remove_Arrows_On_Impact:
 If `Projectile_Type:` is set to `arrow`, arrows will be removed _immediately_ upon impact. After all, nobody likes swimming in arrows, especially if a machine-gun has been customized to fire them.
+
+#### Removal_Or_Drag_Delay:
+The <A HREF="#delay">delay</A> in ticks before the projectile is either _removed_ or _dragged_. When a projectile is _dragged_, its speed is significantly reduced.
+
+Example: `Removal_Or_Drag_Delay: 4-true` will _remove_ the projectile after 4 ticks. `Removal_Or_Drag_Delay: 3-false` will drastically _slow_ the projectile after 3 ticks.
 
 #### Projectile_Speed:
 The speed of the fired projectile(s). A value from 0-40 is recommended. Projectiles with a speed exceeding 40 will begin to show signs of _path warping_ due to a visual bug on Minecraft's side. Anything traveling at a speed above 100 would probably enter another dimension.
