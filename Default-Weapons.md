@@ -104,7 +104,7 @@
             Recoil_Amount: 2
             Projectile_Amount: 1
             Projectile_Type: egg
-            Projectile_Speed: 15
+            Projectile_Speed: 20
             Projectile_Damage: 1
             Sounds_Shoot: EXPLODE-1-2-0
         Sneak:
@@ -334,21 +334,22 @@
             Cancel_Left_Click_Block_Damage: true
             Cancel_Right_Click_Interactions: true
             Delay_Between_Shots: 3
-            Recoil_Amount: 10
+            Recoil_Amount: 5
             Projectile_Amount: 8
             Projectile_Type: egg
+            Removal_Or_Drag_Delay: 4-false
             Projectile_Speed: 30
             Projectile_Damage: 4
             Projectile_Incendiary:
                 Enable: true
                 Duration: 80
-            Bullet_Spread: 2
+            Bullet_Spread: 1
             Reset_Fall_Distance: true
             Sounds_Shoot: ZOMBIE_WOOD-1-1-0,EXPLODE-1-2-0,GHAST_FIREBALL-1-1-0
         Sneak:
             Enable: true
             No_Recoil: true
-            Bullet_Spread: 2
+            Bullet_Spread: 1
         Reload:
             Enable: true
             Reload_Amount: 2
@@ -367,11 +368,6 @@
         Hit_Events:
             Enable: true
             Sounds_Shooter: SHOOT_ARROW-1-2-0
-        Scope:
-            Enable: true
-            Zoom_Amount: 5
-            Zoom_Bullet_Spread: 2
-            Sounds_Toggle_Zoom: ENDERDRAGON_WINGS-1-2-0
         Damage_Based_On_Flight_Time:
             Enable: true
             Bonus_Damage_Per_Tick: -1
@@ -424,6 +420,7 @@
         Particles:
             Enable: true
             Particle_Player_Shoot: BLOCK_BREAK-1
+            Particle_Terrain: true
         Fireworks:
             Enable: true
             Firework_Headshot: STAR-TRUE-TRUE-250-0-0
