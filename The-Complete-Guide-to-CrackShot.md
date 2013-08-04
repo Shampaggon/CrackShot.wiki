@@ -1376,7 +1376,7 @@ Whether or not particle effects are enabled.
 The particle effect(s) spawned at the player upon shooting.
 
 #### Particle_Terrain:
-If set to `true`, whenever a projectile (arrow, snowball or egg) strikes a block, it will cause the said block to emit a _block break_ particle effect depending on its _block type_.
+If set to `true`, whenever a projectile (arrow, snowball or egg) strikes a block, it will cause the said block to emit a _block break_ particle effect depending on its _block type_. A unique effect that makes projectiles appear as though they are damaging the terrain.
 
 #### Particle_Hit:
 The particle effect(s) spawned at the victim upon impact.
