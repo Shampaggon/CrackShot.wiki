@@ -755,7 +755,7 @@ If true, the **weapon and its projectiles** will only be functional if the playe
 
 Clarification: Weapons will not function if it does not pass the region check. Its _projectiles_ will also fail to function. For example, if you fired a _Bazooka_ or threw a _Grenade_ from outside of a restricted region, the projectile will not explode if it lands inside the restricted region.
 
-Note: Projectiles using the _Block_Break_ node will fail to destroy blocks inside a restricted region.
+Note: Projectiles using the _Break_Blocks_ node will fail to destroy blocks inside a restricted region.
 
 #### World_And_Coordinates:
 Specify the world name. This is generally the name of the world's folder (e.g. The End is usually world_the_end). Follow this by the X,Y,Z coordinates of point 1 and point 2. Finally, specify whether or not the region is a blacklist with _true_ or _false_. You may specify _multiple regions_ by separating each region with a vertical bar `|`.
