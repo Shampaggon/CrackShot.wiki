@@ -1,4 +1,4 @@
-## **░ All modules for CrackShot v0.95**
+## **░ All modules for CrackShot v0.96**
 Take a deep breath. This is the _complete list of modules_ and should only be used as a reference. You would _never_ use all of these modules for a single weapon! Pick the modules and respective nodes that you desire, slap them together like blocks of _Lego_, and that will form your final weapon.
 
 Any particular node or module you would like to read more about? Visit the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot" target="_blank">_complete guide to CrackShot_</a> for information on everything that exists in the configuration file.
@@ -40,6 +40,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Projectile_Type:
             Projectile_Subtype:
             Remove_Arrows_On_Impact:
+            Removal_Or_Drag_Delay:
             Projectile_Speed:
             Projectile_Damage:
             Projectile_Incendiary:
@@ -125,6 +126,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             No_Vertical_Recoil:
             Hurt_Effect:
             Jetpack_Mode:
+            Break_Blocks:
         Potion_Effects:
             Activation:
             Potion_Effect_Shooter:
@@ -132,6 +134,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
         Particles:
             Enable:
             Particle_Player_Shoot:
+            Particle_Terrain:
             Particle_Impact_Anything:
             Particle_Hit:
             Particle_Headshot:
