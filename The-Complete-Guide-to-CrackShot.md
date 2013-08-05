@@ -594,7 +594,7 @@ The <A HREF="#delay">duration</A> of the (bolt/lever/pump/...) opening. This nod
 The <A HREF="#delay">duration</A> of the (bolt/lever/pump/slide/...) closing.
 
 #### Close_Shoot_Delay:
-The <A HREF="#delay">delay</A> until the weapon can be fired again _after_ the bolt, lever or pump closes.
+The <A HREF="#delay">delay</A> until the weapon can be fired again _after_ the bolt, lever, pump or slide closes.
 
 #### Sound_Open:
 The <A HREF="#sounds">sound(s)</A> of the (...) opening.
