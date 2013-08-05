@@ -936,7 +936,7 @@ The minimum bonus <A HREF="#damage">damage</A> the projectile must exceed to dea
 Example: A weapon has `Minimum_Damage: 10` and `Bonus_Damage_Per_Tick: 2`. The weapon fires a projectile that travels for 4 ticks before striking an enemy. During this time, it had gathered a total damage of 8 units. Since 8 falls below the minimum damage of 10, no bonus damage is added to the total damage dealt.
 
 #### Maximum_Damage:
-The maximum bonus <A HREF="#damage">damage</A> the projectile can gather or lose.
+The maximum bonus <A HREF="#damage">damage</A> the projectile can gain or lose.
 
 Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The weapon fires a projectile that travels for 4 ticks before striking an enemy. During this time, it had gathered a total damage of 8 units. Since 8 exceeds the maximum damage of 5, only 5 units of bonus damage is added to the total damage dealt.
 
