@@ -530,6 +530,7 @@
         Firearm_Action:
             Type: slide
             Close_Duration: 10
+            Close_Shoot_Delay: 12
             Sound_Close: PISTON_RETRACT-1-2-0,PISTON_RETRACT-1-2-3
         Scope:
             Enable: true
