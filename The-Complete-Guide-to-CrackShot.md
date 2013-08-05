@@ -931,7 +931,7 @@ Uses: Projectiles can be made to deal much more damage the longer it stays in th
 The extra <A HREF="#damage">damage</A> the projectile will deal upon striking a target after each tick. Can be set to a negative value to reduce damage the longer the projectile stays airborne.
 
 #### Minimum_Damage:
-The minimum bonus <A HREF="#damage">damage</A> the projectile must exceed to deal any damage at all.
+The minimum bonus <A HREF="#damage">damage</A> the projectile must exceed to deal any bonus damage at all.
 
 Example: A weapon has `Minimum_Damage: 10` and `Bonus_Damage_Per_Tick: 2`. The weapon fires a projectile that travels for 4 ticks before striking an enemy. During this time, it had gathered a total damage of 8 units. Since 8 falls below the minimum damage of 10, no bonus damage is added to the total damage dealt.
 
