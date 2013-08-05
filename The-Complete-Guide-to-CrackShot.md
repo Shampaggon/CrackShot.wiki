@@ -178,7 +178,7 @@ Example: To spawn the weapon above, one would type `/shot get my_little_friend`.
         Hidden_From_List: <true/false>
 
 #### Item_Name:
-The item's _display name_ - the name that the players will see when selecting this item. You have the option of coloring this name with color-codes.
+The item's _display name_ - the name that the players will see when selecting this item.
 
 Example: By using the <A HREF="#colors">color-code</A> for _yellow_ `&e`, you can color an item's name: `"&eA yellow display name"`
 
