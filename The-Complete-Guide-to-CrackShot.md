@@ -940,7 +940,7 @@ The maximum bonus <A HREF="#damage">damage</A> the projectile can gain or lose.
 
 Example: A weapon has `Maximum_Damage: 5` and `Bonus_Damage_Per_Tick: 2`. The weapon fires a projectile that travels for 4 ticks before striking an enemy. During this time, it had gathered a total damage of 8 units. Since 8 exceeds the maximum damage of 5, only 5 units of bonus damage is added to the total damage dealt.
 
-Note: If the value provided in `Bonus_Damage_Per_Tick` is negative, this node can be used to limit the amount of damage to be _deducted_! For example, having `Maximum_Damage: -4` and `Bonus_Damage_Per_Tick: -1` will cause the projectile to deal 1 less unit of damage for every tick until 4 ticks have elapsed.
+Note: If the value provided in `Bonus_Damage_Per_Tick` is negative, this node can be used to limit the amount of damage to be _deducted_! For example, having `Maximum_Damage: -4` and `Bonus_Damage_Per_Tick: -1` will cause the projectile to deal 1 less unit of damage for every tick it is airborne until 4 ticks have elapsed.
 
 ## **░ Airstrikes** <A NAME="airstrikes">
     Airstrikes:
