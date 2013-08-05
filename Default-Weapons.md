@@ -339,7 +339,7 @@
             Projectile_Type: egg
             Removal_Or_Drag_Delay: 4-false
             Projectile_Speed: 30
-            Projectile_Damage: 4
+            Projectile_Damage: 5
             Projectile_Incendiary:
                 Enable: true
                 Duration: 80
@@ -371,6 +371,7 @@
         Damage_Based_On_Flight_Time:
             Enable: true
             Bonus_Damage_Per_Tick: -1
+            Maximum_Damage: -4
         Particles:
             Enable: true
             Particle_Player_Shoot: FLAMES-1
