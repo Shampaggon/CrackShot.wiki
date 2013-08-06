@@ -7,7 +7,7 @@
 
 ## **░ Using CrackShot weapons with other plugins** <A NAME="flexibility">
 #### Method 1 - The _Skip_Name_Check_ node
-If you wish to spawn _CrackShot_ weapons in kits, arena classes and so forth, then you can use the _Skip_Name_Check_ node. It converts items with particular item-IDs into _CrackShot_ weapons. You will find more information about this node in the [complete guide to CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#skip_name_check).
+You can use the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#skip_name_check" target="_blank">_Skip_Name_Check_</a> node to convert items with particular item IDs into _CrackShot_ weapons.
 
 Example usage:
 
@@ -16,12 +16,8 @@ Example usage:
 
 All items on the server with an item ID of `264:10` will be automatically converted into that particular _CrackShot_ weapon. Hence, you can now simply give your players `264:10` via other plugins.
 
-> Note: Try to provide an appropriate item-ID for conversion! For example, if you have **Item_Type: 264** and **Skip_Name_Check: true**, then all _Diamonds_ (ID: 264) on the server will be converted into that particular _CrackShot_ weapon!
-
-> Important note - if you are using this node, you are advised against providing _block items_ or _durability items_ for the Item_Type node. _Block items_ are items with an ID from 1-255. _Durability items_ are any items with durability levels, such as tools and armor.
-
 #### Method 2 - The _Enchantment_To_Check_ node
-You can use the _Enchantment_To_Check_ node to spawn _CrackShot_ weapons in kits, arena classes and so forth. It converts certain items with particular enchantments into _CrackShot_ weapons. You will find more information about this node in the [complete guide to CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#enchantment_to_check).
+You can use the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#enchantment_to_check" target="_blank">_Enchantment_To_Check_</a> node to convert items with particular enchantments into _CrackShot_ weapons.
 
 Example usage:
 
