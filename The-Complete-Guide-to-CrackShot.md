@@ -254,7 +254,7 @@ Slightly confused? You are encouraged to look at the default weapons [Carbine (m
 #### Enchantment_To_Check:
 Allows customized weapons to be brought into arenas run by plugins such as MobArena and PVPArena. An item with this particular enchantment will be automatically converted into its respective weapon, given that its <A HREF="#itemID">item-ID</A> matches as well.
 
-Example: The configuration for a particular weapon named _Chuck Norris_ has `Enchantment_To_Check: DAMAGE_ALL-2` and `Item_Type: 352`. Any item that has an item-ID of 352 _as well_ as a level 2 Sharpness (DAMAGE_ALL) enchantment will be automatically converted into _Chuck Norris_ upon use.
+Example: The configuration for a particular weapon named _Chuck Norris_ has `Enchantment_To_Check: DAMAGE_ALL-2` and `Item_Type: 352`. Any item that has an item-ID of 352 _as well_ as a level 2 Sharpness (DAMAGE_ALL) enchantment will be automatically converted into _Chuck Norris_ upon interaction.
 
     List of enchantments:
     
@@ -282,11 +282,11 @@ Example: The configuration for a particular weapon named _Chuck Norris_ has `Enc
     WATER_WORKER
 
 #### Skip_Name_Check:
-If set to `true`, works in a similar fashion to `Enchantment_To_Check:`. _All_ items matching the <A HREF="#itemID">item-ID</A> specified in `Item_Type` will be automatically converted, given that its name does not match the names of any other weapon in the configuration.
+If set to `true`, works in a similar fashion to the _Enchantment_To_Check_ node. _All_ items matching the <A HREF="#itemID">item-ID</A> specified in `Item_Type` will be automatically converted into this weapon.
 
-Example: A weapon named _Fishy_ has `Item_Type: 349~7` and `Skip_Name_Check: true`. Any item that has an <A HREF="#itemID">ID</A> of 349:7 will be automatically converted into _Fishy_, as long as that weapon does not have a name matching any other weapon in the configuration file.
+Example: A weapon named _Fishy_ has `Item_Type: 349~7` and `Skip_Name_Check: true`. Any item that has an <A HREF="#itemID">ID</A> of 349:7 will be automatically converted into _Fishy_.
 
-Note: Try to provide an appropriate <A HREF="#itemID">item-ID</A> for conversion! For example, if you have `Item_Type: 264` and `Skip_Name_Check: true`, then all _Diamonds_ (ID: 264) on the server will be converted into that particular _CrackShot_ weapon!
+Note: Try to use secondary data values to avoid converting ordinary items that players can easily obtain. For instance, having `Item_Type: 264` and `Skip_Name_Check: true` is generally a bad idea, as all _Diamonds_ (ID: 264) would be converted into that particular weapon.
 
 > Important note - if you are using this node, you are advised against providing _block items_ or _durability items_ for the Item_Type node. _Block items_ are items with an ID from 1-255. _Durability items_ are any items with durability levels, such as tools and armor.
 
