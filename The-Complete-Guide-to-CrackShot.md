@@ -252,7 +252,7 @@ Slightly confused? You are encouraged to look at the default weapons [Carbine (m
     * The <A HREF="#sounds">sound(s)</A> played whenever the weapon is toggled.
 
 #### Enchantment_To_Check:
-Allows customized weapons to be brought into arenas run by plugins such as MobArena and PVPArena. An item with this particular enchantment will be automatically converted into its respective weapon, given that its <A HREF="#itemID">item-ID</A> matches as well.
+All items with this particular enchantment will be converted into this weapon, given that its <A HREF="#itemID">item-ID</A> matches as well.
 
 Example: The configuration for a particular weapon named _Chuck Norris_ has `Enchantment_To_Check: DAMAGE_ALL-2` and `Item_Type: 352`. Any item that has an item-ID of 352 _as well_ as a level 2 Sharpness (DAMAGE_ALL) enchantment will be automatically converted into _Chuck Norris_ upon interaction.
 
@@ -282,7 +282,7 @@ Example: The configuration for a particular weapon named _Chuck Norris_ has `Enc
     WATER_WORKER
 
 #### Skip_Name_Check:
-If set to `true`, works in a similar fashion to the _Enchantment_To_Check_ node. _All_ items matching the <A HREF="#itemID">item-ID</A> specified in `Item_Type` will be automatically converted into this weapon.
+If set to `true`, all items matching the <A HREF="#itemID">item-ID</A> specified in `Item_Type` will be converted into this weapon.
 
 Example: A weapon named _Fishy_ has `Item_Type: 349~7` and `Skip_Name_Check: true`. Any item that has an <A HREF="#itemID">ID</A> of 349:7 will be automatically converted into _Fishy_.
 
