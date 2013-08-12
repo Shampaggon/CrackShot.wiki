@@ -141,14 +141,14 @@ Note: If a color-code is used in a particular string, that entire string _must_ 
 #### **Stackable values** <A NAME="stacks">
 In the examples below, you may come across `(...)` in things like:
 * `Sounds_Acquired: <sound>,(...)`
-* `Firework_Shoot: <firework>,(...)`
+* `Firework_Player_Shoot: <firework>,(...)`
 * `Make_Victim_Run_Commmand: <command>|(...)`
 
 While at first glance it may appear a little bizarre, `(...)` simply means that the values are _stackable_. That is, _multiple values_ are supported.
 
 Examples:
 * `Sounds_Acquired: <sound1>,<sound2>,<sound3>`
-* `Firework_Shoot: <firework1>,<firework2>`
+* `Firework_Player_Shoot: <firework1>,<firework2>`
 * `Make_Victim_Run_Commmand: <command1>|<command2>|<command3>`
 
 These are all acceptable. Be sure to pay extra care to the _separator_ that is required for these values; it will usually be either `,` or `|` unless otherwise specified.
@@ -1400,7 +1400,7 @@ The particle effect(s) spawned at the victim when a backstab is delivered.
 ## **░ Fireworks** <A NAME="fireworks">
     Fireworks:
         Enable: <true/false>
-        Firework_Shoot: <firework>,(...)
+        Firework_Player_Shoot: <firework>,(...)
         Firework_Explode: <firework>,(...)
         Firework_Hit: <firework>,(...)
         Firework_Headshot: <firework>,(...)
@@ -1417,7 +1417,7 @@ Example: `Firework_Headshot: CREEPER-TRUE-TRUE-255-128-64` would create an orang
 #### Enable:
 Whether or not fireworks are enabled. Fireworks can be emitted whenever the projectile strikes a victim, or whenever a player fires a weapon.
 
-#### Firework_Shoot:
+#### Firework_Player_Shoot:
 The firework effect(s) spawned at the player upon shooting.
 
 #### Firework_Explode:
