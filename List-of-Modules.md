@@ -142,7 +142,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Particle_Backstab:
         Fireworks:
             Enable:
-            Firework_Shoot:
+            Firework_Player_Shoot:
             Firework_Explode:
             Firework_Hit:
             Firework_Headshot:
