@@ -446,6 +446,7 @@ Trivia: In games like _Left 4 Dead 2_, you cannot aim down the sights of most we
 If set to `true`, the player must _crouch_ by sneaking before being able to shoot. Sneaking while airborne does not count.
 
 ## **░ Burst fire** <A NAME="burst">
+    Burstfire:
         Enable: <true/false>
         Shots_Per_Burst: <amount>
         Delay_Between_Shots_In_Burst: <ticks>
