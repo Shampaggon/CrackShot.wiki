@@ -27,7 +27,7 @@ Returns the ItemStack of the given weapon or null if the given weapon does not e
 #### **Events - WeaponShootEvent**
 This event is called when a player uses a _CrackShot_ weapon to fire any of the [9 supported projectiles](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#projectile_type).
 
-Methods:
-* getPlayer() - Returns the player involved in this event.
-* getProjectile() - Returns the fired projectile as an Entity, or null if the projectile is of the _energy_ type.
-* getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon this projectile was fired from.
+* Methods:
+  * getPlayer() - Returns the player involved in this event.
+  * getProjectile() - Returns the fired projectile as an Entity, or null if the projectile is of the _energy_ type.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon this projectile was fired from.
