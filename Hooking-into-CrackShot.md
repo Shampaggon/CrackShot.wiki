@@ -36,9 +36,11 @@ This event is called when a player uses a _CrackShot_ weapon to fire any of the 
 This event is called when an entity is damaged by a projectile or explosion caused by a _CrackShot_ weapon.
 
 * Methods:
-  * getDamager() - Returns the damager as an Entity.
-          * This entity could be a Projectile, Player or TNTPrimed object depending on whether or not the damage was caused by a projectile (direct impact); melee attack, energy or splash projectile; or explosion, respectively.
-  * getPlayer() - Returns the Player involved in this event, or null if the player is offline.
+  * getDamager() - Returns the damager as an Entity. This entity could be of the type:
+          * Projectile, if the damage was caused by a projectile (direct impact).
+          * Player, if the damage was caused by a melee attack, energy projectile or splash projectile.
+          * TNTPrimed, if the damage was caused by an explosion.
+  * getPlayer() - Returns the Player who caused this event, or null if the player is offline.
   * getVictim() - Returns the victim as an Entity.
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
   * getDamage() - Returns the amount of damage caused by this event.
