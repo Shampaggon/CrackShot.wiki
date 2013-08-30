@@ -33,7 +33,7 @@ This event is called when a player uses a _CrackShot_ weapon to fire any of the 
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
 
 #### **WeaponDamageEntityEvent**
-This event is called when an entity is damaged by projectiles and explosions caused by _CrackShot_ weapons.
+This event is called when an entity is damaged by a projectile or explosion caused by a _CrackShot_ weapon.
 
 * Methods:
   * getDamager() - Returns the damager as an Entity, or null if the damage was caused by _energy_ or _splash_ projectiles.
