@@ -28,6 +28,23 @@ Returns the ItemStack of the given weapon or null if the given weapon does not e
 This event is called when a player uses a _CrackShot_ weapon to fire any of the [9 supported projectiles](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#projectile_type).
 
 * Methods:
-  * getPlayer() - Returns the player involved in this event.
+  * getPlayer() - Returns the Player involved in this event.
   * getProjectile() - Returns the fired projectile as an Entity, or null if the projectile is of the _energy_ type.
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+
+#### **WeaponDamageEntityEvent**
+This event is called when an entity is damaged by projectiles and explosions caused by _CrackShot_ weapons.
+
+* Methods:
+  * getDamager() - Returns the damager as an Entity, or null if the damage was caused by _energy_ or _splash_ projectiles.
+          * This entity could be a Projectile, Player or TNTPrimed object depending on whether or not the damage was caused by a projectile (direct impact), melee attack or explosion.
+  * getPlayer() - Returns the Player involved in this event, or null if the player is offline.
+  * getVictim() - Returns the victim as an Entity.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+  * getDamage() - Returns the amount of damage caused by this event.
+  * isBackstab() - Checks if the event was a backstab.
+  * isCancelled() - Gets the cancellation state of this event.
+  * isCritical() - Checks if the event was a critical hit.
+  * isHeadshot() - Checks if the event was a headshot.
+  * setCancelled() - Sets the cancellation state of this event.
+  * setDamage() - Sets the amount of damage caused by this event.
