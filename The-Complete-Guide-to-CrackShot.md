@@ -1010,7 +1010,7 @@ The <A HREF="#sounds">sound(s)</A> played whenever an airstrike is called.
 ## **░ Explosive devices** <A NAME="devices">
     Explosive_Devices:
         Enable: <true/false>
-        Device_Type: <landmine> OR <remote> OR <trap>
+        Device_Type: <landmine> OR <remote> OR <trap> OR <itembomb>
         Device_Info: <information>
         Sounds_Deploy: <sound>,(...)
         Remote_Place_Anywhere: <true/false>
@@ -1033,11 +1033,13 @@ If `true`, the weapon will become an explosive device. For:
     * Drop this item onto the ground; picking it up will result in an explosion.
     * Place this in an item frame; pressure-plates within 4 blocks that are stepped on will result in an explosion.
     * **Owners cannot trigger their own traps**.
- 
+
+* _item bombs_ - the act of shooting will involve throwing an item-bomb.
+
 Note: This module takes information from the _Explosions_ module to determine the nature of the explosion.
 
 #### Device_Type:
-There are currently 3 supported values:
+There are currently 4 supported values:
 
 * _landmine_ - Deploys a minecart that will explode upon contact with enemies. These mines are _permanent_ - they will be active even after server restarts - and will also explode if shot by projectiles. Given that the placer is _online_ at the time, friendly-fire checking is implemented, allowing the mine to distinguish between enemies and teammates in environments managed by other plugins, such as _Factions_ or _PVPArena_. These mines can be used to guard personal property, and can be non-lethal or deadly depending on how you configure it.
 
@@ -1045,6 +1047,8 @@ There are currently 3 supported values:
 
 * _trap_ - An item which will explode when a chest containing the item is opened, when shot out of a dispenser or when picked up by enemies. A trap will not work until a player has given it an owner by _activating_ it. Owners will not be able to trigger their own traps. As usual, friendly-fire checking is implemented as long as the owner is online at the time - allies who attempt to pick up the item or open a chest containing the item will not trigger the device. Note that traps will never run out when fired from dispensers.
     * Pressure-plate mines - _traps_ have one unique property: when placed in an item frame, all pressure-plates within 4 blocks will generate an explosion whenever they are stepped on.
+
+* _itembomb_ - Throws an item that can be remotely detonated from _any_ world, from _any_ position on the map. The thrown item-bombs despawn when the player responsible for throwing them _leaves the server_. All item-bombs are removed upon server restarts. **Compatible with the Ammo module and the One_Time_Use node.**
 
 #### Device_Info:
 The value for this node differs depending on the device type. For:
@@ -1063,7 +1067,15 @@ The value for this node differs depending on the device type. For:
     * `Reusable` - if set to _true_ will make traps _never_ run out (dropped items can be triggered more than once, and so forth). 
     * `NoItemDespawn` - if set to _true_ will cause the dropped item to _never_ despawn - useful for minefields that are composed of dropped item-traps.
 
-Example: If _Device_Type_ is set to `remote`, inputting `4-T7-Notch` will create a device that can place and store up to 4 explosives that will turn into Notch-heads upon activation.
+* _itembomb_ - This node assumes the following format: `Amount,Speed,Before,After`.
+    * `Amount` determines the maximum number of item bombs the player can throw. This limit will be impossible to exceed, even if a player has multiple instances of the same `itembomb` weapon!
+    * `Speed` determines the speed at which the item bomb is thrown.
+    * `Before` represents the <A HREF="#itemID">_item ID_</A> of the item bomb when inert.
+    * `After` represents the <A HREF="#itemID">_item ID_</A> of the item bomb when triggered.
+
+Examples: 
+* If _Device_Type_ is set to `remote`, inputting `4-T7-Notch` will create a device that can place and store up to 4 explosives that will turn into Notch-heads upon activation.
+* If _Device_Type_ is set to `itembomb`, inputting `2,10,159,159~14` will create a device that can throw up to 2 item bombs with a speed of 10. These item bombs will look like _White Stained Clay_ (159), but when triggered, will look like _Red Stained Clay_ (159:14).
 
 #### Sounds_Deploy:
 The <A HREF="#sounds">sound(s)</A> played when the device is deployed. For:
@@ -1073,6 +1085,8 @@ The <A HREF="#sounds">sound(s)</A> played when the device is deployed. For:
 * _remote_ - This sound will be played when an explosive mob-head is placed.
 
 * _trap_ - This sound will be played when the device is first activated by a player.
+
+* _itembomb_ - This sound will be played when an item bomb is thrown.
 
 #### Remote_Place_Anywhere:
 Used only for `remote`-type devices. Setting this node to `true` will allow placement of remote-detonated explosives _anywhere_, bypassing all region-protection plugins.
@@ -1095,6 +1109,8 @@ The <A HREF="#sounds">sound(s)</A> the _owner of the device_ hears when the devi
 
 * _trap_ - This sound will be played when a booby trap is triggered by either a player opening a chest containing a booby trap, a victim stepping on a pressure-plate within four blocks of an item-frame booby trap, or a player picking up a booby trap item.
 
+* _itembomb_ - This sound will be played when the item bomb is activated by the thrower.
+
 #### Sounds_Trigger:
 The <A HREF="#sounds">sound(s)</A> the device makes when triggered. For:
 
@@ -1103,6 +1119,8 @@ The <A HREF="#sounds">sound(s)</A> the device makes when triggered. For:
 * _remote_ - This sound will be emitted by the explosive when manually activated by the placer, or when an enemy tries to break it.
 
 * _trap_ - This sound will be emitted by the trap when an enemy opens a chest containing the trap, an enemy picks up a booby trap item, an enemy steps on a pressure-plate within four blocks of an item-frame booby trap, or when the trap is shot out of a dispenser.
+
+* _remote_ - This sound will be emitted by the item bomb when activated by the thrower.
 
 ## **░ Cluster bombs** <A NAME="cluster">
     Cluster_Bombs:
