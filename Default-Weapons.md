@@ -646,12 +646,38 @@
 
 ***
 
+#### Putty (Remote-detonated explosive)
+    Putty:
+        Item_Information:
+            Item_Name: "&ePutty"
+            Item_Type: 404
+            Item_Lore: "&eRemote explosives.|&eRight click to throw.|&eLeft click to detonate."
+            Sounds_Acquired: BAT_TAKEOFF-1-1-0
+        Shooting:
+            Cancel_Left_Click_Block_Damage: true
+            Cancel_Right_Click_Interactions: true
+        Explosive_Devices:
+            Enable: true
+            Device_Type: itembomb
+            Device_Info: 2,10,159,159~14
+            Sounds_Deploy: SHOOT_ARROW-1-0-0
+            Sounds_Alert_Placer: CLICK-1-1-0
+            Sounds_Trigger: SHEEP_SHEAR-1-2-0
+        Explosions:
+            Enable: true
+            Explosion_No_Grief: true
+            Explosion_Radius: 5
+            Explosion_Delay: 16
+            Sounds_Explode: ZOMBIE_WOOD-2-0-0
+
+***
+
 #### C4 (Remote-detonated explosive)
     C4:
         Item_Information:
             Item_Name: "&eC4"
             Item_Type: 69
-            Item_Lore: "&eTwo plastic explosives.|&eRight-click to place.|&eLeft-click to remotely detonate."
+            Item_Lore: "&eRemote explosives.|&eRight click to place.|&eLeft click to detonate."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
             Cancel_Left_Click_Block_Damage: true
@@ -659,12 +685,12 @@
             Enable: true
             Device_Type: remote
             Device_Info: 2-1A-TheStabbyBunny
-            Sounds_Deploy: CHICKEN_EGG_POP-2-1-0
+            Sounds_Deploy: CHICKEN_EGG_POP-1-1-0
             Message_Disarm: "&eYou have disarmed an explosive device."
             Message_Trigger_Placer: "&e<victim> has set off your C4!"
             Message_Trigger_Victim: "&eYou have set off <shooter>'s C4!"
-            Sounds_Alert_Placer: CLICK-2-1-0
-            Sounds_Trigger: SHEEP_SHEAR-2-1-0
+            Sounds_Alert_Placer: CLICK-1-1-0
+            Sounds_Trigger: SHEEP_SHEAR-1-1-0
         Explosions:
             Enable: true
             Explosion_No_Grief: true
