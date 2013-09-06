@@ -1070,8 +1070,8 @@ The value for this node differs depending on the device type. For:
 * _itembomb_ - This node assumes the following format: `Amount,Speed,Before,After`.
     * `Amount` determines the maximum number of item bombs the player can throw. This limit will be impossible to exceed, even if a player has multiple instances of the same `itembomb` weapon!
     * `Speed` determines the speed at which the item bomb is thrown.
-    * `Before` represents the <A HREF="#itemID">_item ID_</A> of the item bomb when inert.
-    * `After` represents the <A HREF="#itemID">_item ID_</A> of the item bomb when triggered.
+    * `Before` represents the <A HREF="#itemID">_item ID_</A> of the item bomb when inert. Secondary data values are supported.
+    * `After` represents the <A HREF="#itemID">_item ID_</A> of the item bomb when triggered. Secondary data values are supported.
 
 Examples: 
 * If _Device_Type_ is set to `remote`, inputting `4-T7-Notch` will create a device that can place and store up to 4 explosives that will turn into Notch-heads upon activation.
