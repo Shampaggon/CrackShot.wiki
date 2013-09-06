@@ -25,7 +25,7 @@ You can generate a _CrackShot_ weapon using the function:
 Returns the ItemStack of the given weapon or null if the given weapon does not exist in the configuration.
 
 #### **WeaponShootEvent**
-This event is called when a player uses a _CrackShot_ weapon to fire any of the [9 supported projectiles](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#projectile_type).
+This event is called when a player uses a _CrackShot_ weapon to fire any of the [9 supported projectiles](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#projectile_type), or when an [item bomb](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-devices) is thrown.
 
 * Methods:
   * getPlayer() - Returns the Player involved in this event.
