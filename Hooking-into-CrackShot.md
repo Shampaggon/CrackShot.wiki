@@ -40,7 +40,7 @@ This event is called when an entity is damaged by a melee attack, projectile or 
   * This entity could be of the type:
           * Projectile, if the damage was caused by a projectile (direct impact).
           * TNTPrimed, if the damage was caused by an explosion.
-  * getPlayer() - Returns the Player who caused this event, or null if the player is offline.
+  * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
   * getVictim() - Returns the victim as an Entity.
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
   * getDamage() - Returns the amount of damage caused by this event.
