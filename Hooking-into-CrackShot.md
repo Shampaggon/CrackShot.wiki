@@ -31,3 +31,22 @@ This event is called when a player uses a _CrackShot_ weapon to fire any of the 
   * getPlayer() - Returns the Player involved in this event.
   * getProjectile() - Returns the fired projectile as an Entity, or null if the projectile is of the _energy_ type.
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+
+#### **WeaponDamageEntityEvent**
+This event is called when an entity is damaged by a melee attack, projectile or explosion caused by a _CrackShot_ weapon.
+
+* Methods:
+  * getDamager() - Returns the damager as an Entity, or null if the damage was caused by an energy/splash projectile or a melee attack.
+  * This entity could be of the type:
+          * Projectile, if the damage was caused by a projectile (direct impact).
+          * TNTPrimed, if the damage was caused by an explosion.
+  * getPlayer() - Returns the Player who caused this event, or null if the player is offline.
+  * getVictim() - Returns the victim as an Entity.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+  * getDamage() - Returns the amount of damage caused by this event.
+  * isBackstab() - Checks if the event was a backstab.
+  * isCancelled() - Gets the cancellation state of this event.
+  * isCritical() - Checks if the event was a critical hit.
+  * isHeadshot() - Checks if the event was a headshot.
+  * setCancelled() - Sets the cancellation state of this event.
+  * setDamage() - Sets the amount of damage caused by this event.
