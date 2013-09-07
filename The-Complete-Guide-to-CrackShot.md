@@ -1590,7 +1590,7 @@ The <A HREF="#sounds">sound(s)</A> played at the victim's position upon being hi
 #### One_Time_Use:
 Highly recommended for grenades and the like. If `true`, each time the weapon is used, one will be taken out of the player's hand. For ordinary firearms, setting this node to `true` will destroy the weapon after a single shot.
 
-For **remote-type** explosive devices, setting this node to `true` will:
+For **remote-type** and **itembomb-type** explosive devices, setting this node to `true` will:
 * prevent the device from recharging its ammo after each detonation and
 * destroy the device after its ammo reaches zero
 
