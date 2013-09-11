@@ -1278,7 +1278,7 @@ The <A HREF="#delay">delay</A> in ticks before the actual explosion occurs. For 
 By default, the projectile will only trigger an explosion when it strikes a living entity. If this node is set to `true`, the projectile will explode upon impact with _anything_, which includes blocks and entities. This node does not apply to _grenades_.
 
 #### Projectile_Activation_Time:
-Only works if `On_Impact_With_Anything:` is set to `true`. This node represents the <A HREF="#delay">time</A> in ticks that the projectile has to be airborne before it is primed to explode upon impact.
+This node represents the <A HREF="#delay">time</A> in ticks that the projectile has to be airborne before it is primed to explode upon impact.
 
 Trivia: Grenade launchers from FPS games such as _Call of Duty_ fire grenades that explode upon impact after traveling in the air for a certain amount of time. Firing one straight down at your feet _will not_ cause an explosion.
 
