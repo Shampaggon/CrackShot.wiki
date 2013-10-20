@@ -1,8 +1,12 @@
-## **░ CrackShot API**
+## **░ CrackShot Utility Functions**
 #### **Getting started**
+The CSUtility class offers a few functions that some may find useful. In order to access them:
+
 * Import _CrackShot_ into your libraries.
-* Import the CSDirector class: `import com.shampaggon.crackshot.CSDirector;`
-* `CSDirector CrackShotAPI = (CSDirector) Bukkit.getServer().getPluginManager().getPlugin("CrackShot");` and so forth.
+* Import the CSUtility class: `import com.shampaggon.crackshot.CSUtility;`
+* Create an instance of CSUtility and assign it to a field.
+
+You will now be able to use the functions described below.
 
 #### **Spawning weapons**
 You can give _CrackShot_ weapons directly to players using the function:
@@ -24,14 +28,16 @@ You can generate a _CrackShot_ weapon using the function:
 
 Returns the ItemStack of the given weapon or null if the given weapon does not exist in the configuration.
 
-#### **WeaponShootEvent**
-This event is called when a player uses a _CrackShot_ weapon to fire any of the [9 supported projectiles](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#projectile_type), or when an [item bomb](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-devices) is thrown.
+#### **Generating explosions**
+You can generate a _CrackShot_ explosion at a given location using the function:
 
-* Methods:
-  * getPlayer() - Returns the Player involved in this event.
-  * getProjectile() - Returns the fired projectile as an Entity, or null if the projectile is of the _energy_ type.
-  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+    generateExplosion(Player player, Location loc, String weaponTitle)
 
+* `player` - the player who will be identified as the causer of the explosion.
+* `loc` - the location the explosion will be generated at.
+* `weaponName` - the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) that the explosion will use.
+
+## **░ CrackShot Events**
 #### **WeaponDamageEntityEvent**
 This event is called when an entity is damaged by a melee attack, projectile or explosion caused by a _CrackShot_ weapon.
 
@@ -50,3 +56,49 @@ This event is called when an entity is damaged by a melee attack, projectile or 
   * isHeadshot() - Checks if the event was a headshot.
   * setCancelled() - Sets the cancellation state of this event.
   * setDamage() - Sets the amount of damage caused by this event.
+
+#### **WeaponExplodeEvent**
+This event is called whenever a CrackShot weapon creates an explosion, splits or calls an airstrike.
+
+* Methods:
+  * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
+  * getLocation() - Returns the Location of the explosion.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+  * isSplit() - Checks if the event was a cluster bomb _split_.
+  * isAirstrike() - Checks if the event was an airstrike call.
+
+#### **WeaponHitBlockEvent**
+This event is called whenever a CrackShot projectile strikes a solid block. Applies only to arrows, eggs and snowballs.
+
+* Methods:
+  * getAirBlock() - Returns the Block that the projectile traveled through before impact.
+  * getBlock() - Returns the Block that the projectile struck.
+  * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
+  * getProjectile() - Returns the fired projectile as an Entity, or null if the projectile is of the _energy_ type.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+
+#### **WeaponTriggerEvent**
+This event is called whenever a landmine is triggered by an entity walking through it.
+
+* Methods:
+  * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
+  * getVictim() - Returns the victim as a LivingEntity.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+  * isCancelled() - Gets the cancellation state of this event.
+  * setCancelled() - Sets the cancellation state of this event.
+
+#### **WeaponScopeEvent**
+This event is called whenever a player zooms in or out with a _CrackShot_ weapon.
+
+* Methods:
+  * getPlayer() - Returns the Player involved in this event.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+  * isZoomIn() - Checks if the player was zooming in.
+
+#### **WeaponShootEvent**
+This event is called when a player uses a _CrackShot_ weapon to fire any of the [9 supported projectiles](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#projectile_type), or when an [item bomb](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-devices) is thrown.
+
+* Methods:
+  * getPlayer() - Returns the Player involved in this event.
+  * getProjectile() - Returns the fired projectile as an Entity, or null if the projectile is of the _energy_ type.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
