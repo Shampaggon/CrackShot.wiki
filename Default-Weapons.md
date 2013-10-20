@@ -3,7 +3,7 @@
     Gauss:
         Item_Information:
             Item_Name: "&eGauss Shotgun"
-            Item_Type: 104
+            Item_Type: 417
             Item_Lore: "&eAdvanced pump-action shotgun.|&eFires metal slugs that penetrate|&eall targets within 40 blocks.|&eDeals 200% damage to Zombies."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
@@ -42,7 +42,7 @@
     Carbine:
         Item_Information:
             Item_Name: "&eCarbine"
-            Item_Type: 104
+            Item_Type: 417
             Item_Lore: "&eDeals crits with a 10% chance.|&eSwitch to the grenade launcher|&ewith right click. Fired grenades|&earm themselves in 0.25 seconds."
             Attachments:
                 Type: main
@@ -133,7 +133,7 @@
     Deagle:
         Item_Information:
             Item_Name: "&eDesert Eagle"
-            Item_Type: 104
+            Item_Type: 417
             Item_Lore: "&eDual pistols.|&eLeft/right click to shoot.|&eShoot enemies in the back|&efor bonus backstab damage."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
@@ -181,7 +181,7 @@
     Bazooka:
         Item_Information:
             Item_Name: "&eBazooka"
-            Item_Type: 104
+            Item_Type: 417
             Item_Lore: "&eRocket launcher.|&eFire down at your|&efeet to rocket-jump.|&eNegates fall damage."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
             Inventory_Control: Group_Bazookas
@@ -225,7 +225,7 @@
     Python:
         Item_Information:
             Item_Name: "&ePython &l/&e Knife"
-            Item_Type: 104
+            Item_Type: 417
             Item_Lore: "&eRevolver with high power.|&eLeft click to melee enemies|&ewith the tactical knife."
             Melee_Attachment: Tactical_Knife
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
@@ -289,6 +289,7 @@
             Item_Type: 402
             Item_Lore: "&eExplodes three seconds after launch."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
+            Remove_Unused_Tag: true
         Shooting:
             Right_Click_To_Shoot: true
             Cancel_Right_Click_Interactions: true
@@ -315,6 +316,7 @@
             Item_Type: 267
             Item_Lore: "&eHold right-click to raise the shield.|&eBlocks all melee and ranged attacks.|&eIneffective against attacks from behind."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
+            Remove_Unused_Tag: true
         Riot_Shield:
             Enable: true
             Durability_Loss_Per_Hit: 10
@@ -327,7 +329,7 @@
     Olympia:
         Item_Information:
             Item_Name: "&eOlympia"
-            Item_Type: 104
+            Item_Type: 417
             Item_Lore: "&eDouble-barreled shotgun.|&eDeadly at close range.|&eIneffective at longer ranges.|&eFires incendiary ammo."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
@@ -383,7 +385,7 @@
     Hunting:
         Item_Information:
             Item_Name: "&eHunting Rifle"
-            Item_Type: 104
+            Item_Type: 417
             Item_Lore: "&eBolt-action rifle with high accuracy.|&eEquipped with a night vision scope.|&eDeals double damage on headshots."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
@@ -440,7 +442,7 @@
     Type95:
         Item_Information:
             Item_Name: "&eType 95"
-            Item_Type: 104
+            Item_Type: 417
             Item_Lore: "&eSemi-automatic with three round burst fire.|&eGhast Tears are required for reloads."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         SignShops:
@@ -498,7 +500,7 @@
     AK-47:
         Item_Information:
             Item_Name: "&eAK-47"
-            Item_Type: 104
+            Item_Type: 417
             Item_Lore: "&eFully automatic with high power.|&eEffective at medium range.|&eControls are inverted."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
         Shooting:
@@ -552,6 +554,7 @@
             Item_Type: 351~8
             Item_Lore: "&eDisorientates the target upon detonation."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
+            Remove_Unused_Tag: true
         Shooting:
             Right_Click_To_Shoot: true
             Cancel_Right_Click_Interactions: true
@@ -582,13 +585,14 @@
             Item_Type: 343
             Item_Lore: "&eAnti-personnel mine.|&eTriggers a fiery explosion when:|&e- walked into by mobs or players|&e- struck with fists or items|&e- shot by projectiles"
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
+            Remove_Unused_Tag: true
         Shooting:
             Right_Click_To_Shoot: true
             Cancel_Right_Click_Interactions: true
         Explosive_Devices:
             Enable: true
             Device_Type: landmine
-            Device_Info: 51
+            Device_Info: 46,MINECART
             Sounds_Deploy: ORB_PICKUP-2-2-0
             Message_Trigger_Placer: "&e<victim> has triggered your mine!"
             Message_Trigger_Victim: "&eYou have triggered <shooter>'s mine!"
@@ -609,9 +613,10 @@
     Airstrike:
         Item_Information:
             Item_Name: "&eHarrier Strike"
-            Item_Type: 75
+            Item_Type: 76
             Item_Lore: "&eCalls in an airstrike at the|&eposition of the thrown flare."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
+            Remove_Unused_Tag: true
         Shooting:
             Right_Click_To_Shoot: true
             Cancel_Right_Click_Interactions: true
@@ -731,21 +736,22 @@
     CocoPops:
         Item_Information:
             Item_Name: "&eCocoPops"
-            Item_Type: 127
+            Item_Type: 351~3
             Item_Lore: "&eA cluster bomb that releases|&e10 bomblets upon detonation."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
+            Remove_Unused_Tag: true
         Shooting:
             Right_Click_To_Shoot: true
             Cancel_Right_Click_Interactions: true
             Projectile_Amount: 1
             Projectile_Type: grenade
-            Projectile_Subtype: 127
+            Projectile_Subtype: 351~3
             Projectile_Speed: 12
             Sounds_Projectile: EAT-2-1-28,EAT-2-1-32,EAT-2-1-36
             Sounds_Shoot: FIRE_IGNITE-2-0-0
         Cluster_Bombs:
             Enable: true
-            Bomblet_Type: 351~3
+            Bomblet_Type: 362
             Delay_Before_Split: 40
             Number_Of_Splits: 1
             Number_Of_Bomblets: 10
