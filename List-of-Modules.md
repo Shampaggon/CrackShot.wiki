@@ -1,4 +1,4 @@
-## **░ All modules for CrackShot v0.96**
+## **░ All modules for CrackShot v0.97**
 Take a deep breath. This is the _complete list of modules_ and should only be used as a reference. You would _never_ use all of these modules for a single weapon! Pick the modules and respective nodes that you desire, slap them together like blocks of _Lego_, and that will form your final weapon.
 
 Any particular node or module you would like to read more about? Visit the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot" target="_blank">_complete guide to CrackShot_</a> for information on everything that exists in the configuration file.
@@ -19,6 +19,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Enchantment_To_Check:
             Skip_Name_Check:
             Sounds_Acquired:
+            Remove_Unused_Tag:
             Hidden_From_List:
         SignShops:
             Enable:
@@ -26,6 +27,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Sign_Gun_ID:
         Crafting:
             Enable:
+            Quantity:
             Shaped:
             Ingredients:
         Shooting:
@@ -206,7 +208,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Device_Type:
             Device_Info:
             Sounds_Deploy:
-            Remote_Place_Anywhere:
+            Remote_Bypass_Regions:
             Message_Disarm:
             Message_Trigger_Placer:
             Message_Trigger_Victim:
