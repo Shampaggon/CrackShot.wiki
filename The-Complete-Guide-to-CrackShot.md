@@ -175,6 +175,7 @@ Example: To spawn the weapon above, one would type `/shot get my_little_friend`.
         Enchantment_To_Check: <ENCHANTMENT-LEVEL>
         Skip_Name_Check: <true/false>
         Sounds_Acquired: <sound>,(...)
+        Remove_Unused_Tag: <true/false>
         Hidden_From_List: <true/false>
 
 #### Item_Name:
@@ -292,6 +293,9 @@ Note: Try to use _unused_ secondary data values to avoid converting ordinary ite
 
 #### Sounds_Acquired:
 The <A HREF="#sounds">sound(s)</A> heard whenever a player either _spawns_ this item using `/shot get`, or purchases it through a sign shop.
+
+#### Remove_Unused_Tag:
+If true, any unused tags `«×»` will be removed from the weapon's item name.
 
 #### Hidden_From_List:
 If true, the weapon will be hidden from the list that appears whenever `/shot list` is called.
@@ -702,11 +706,15 @@ Given that the creation was successful, this will be the final result.
 ## **░ Custom crafting recipes** <A NAME="crafting">
     Crafting:
         Enable: <true/false>
+        Quantity: <amount>
         Shaped: <true/false>
         Ingredients: <ingredients>
 
 #### Enable:
 If `true`, allows the weapon to be crafted using the custom recipe provided by the user. Remember, players will still need permission `crackshot.craft.<weapon>` to craft the weapon.
+
+#### Quantity:
+The number of items that this crafting recipe will _output_. Defaults to 1.
 
 #### Shaped:
 Do the items need to be placed in certain slots for this to work (shaped)? Or can they be placed anywhere (not shaped)? If `Shaped: true`, you _must_ provide all 9 values.
@@ -1013,7 +1021,7 @@ The <A HREF="#sounds">sound(s)</A> played whenever an airstrike is called.
         Device_Type: <landmine> OR <remote> OR <trap> OR <itembomb>
         Device_Info: <information>
         Sounds_Deploy: <sound>,(...)
-        Remote_Place_Anywhere: <true/false>
+        Remote_Bypass_Regions: <true/false>
         Message_Disarm: <message>
         Message_Trigger_Placer: <message>
         Message_Trigger_Victim: <message>
@@ -1053,7 +1061,9 @@ There are currently 4 supported values:
 #### Device_Info:
 The value for this node differs depending on the device type. For:
 
-* _landmine_ - Assumes the following format: `<itemID>` or `<itemID~data>`. This node represents the <A HREF="#itemID">_item ID_</A> of the _fuse_ (the passenger of the minecart). All mines must carry a valid fuse, so a value is required if the landmine is to function correctly. Supports secondary data values - a value of `35` would represent _Wool_, while a value of `35~6` would represent _Pink Wool_.
+* _landmine_ - Assumes the following format: `<itemID-minecartType>`.
+    * `itemID` represents the <A HREF="#itemID">_item ID_</A> of the _fuse_ (the passenger of the minecart). All mines must carry a valid fuse, so a value is required. Supports secondary data values - a value of _35_ would represent _Wool_, while a value of _35~6_ would represent _Pink Wool_.
+    * `minecartType` represents the minecart type. The following types are currently supported: MINECART, MINECART_CHEST, MINECART_FURNACE, MINECART_HOPPER, MINECART_MOB_SPAWNER and MINECART_TNT.
 
 * _remote_ - This node assumes the following format: `Amount-UniqueID-Headname`.
     * `Amount` determines the maximum number of remote-detonated explosives the weapon can handle.
@@ -1088,8 +1098,8 @@ The <A HREF="#sounds">sound(s)</A> played when the device is deployed. For:
 
 * _itembomb_ - This sound will be played when an item bomb is thrown.
 
-#### Remote_Place_Anywhere:
-Used only for `remote`-type devices. Setting this node to `true` will allow placement of remote-detonated explosives _anywhere_, bypassing all region-protection plugins.
+#### Remote_Bypass_Regions:
+Used only for `remote`-type devices. Setting this node to `true` will bypass all region-protection plugins and allow the placement and removal of remote-detonated explosives _anywhere_.
 
 #### Message_Disarm:
 Used only for `remote`-type devices. This will represent the message the _placer_ of the device will receive when breaking and disarming devices that he himself has placed. Supports no <A HREF="#variables">special variables</A>.
