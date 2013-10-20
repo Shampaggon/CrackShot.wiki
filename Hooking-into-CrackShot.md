@@ -58,7 +58,7 @@ This event is called when an entity is damaged by a melee attack, projectile or 
   * setDamage() - Sets the amount of damage caused by this event.
 
 #### **WeaponExplodeEvent**
-This event is called whenever a CrackShot weapon creates an explosion, splits or calls an airstrike.
+This event is called whenever a _CrackShot_ weapon creates an explosion, splits or calls an airstrike.
 
 * Methods:
   * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
@@ -68,7 +68,7 @@ This event is called whenever a CrackShot weapon creates an explosion, splits or
   * isAirstrike() - Checks if the event was an airstrike call.
 
 #### **WeaponHitBlockEvent**
-This event is called whenever a CrackShot projectile strikes a solid block. Applies only to arrows, eggs and snowballs.
+This event is called whenever a _CrackShot_ projectile strikes a solid block. Applies only to arrows, eggs and snowballs.
 
 * Methods:
   * getAirBlock() - Returns the Block that the projectile traveled through before impact.
