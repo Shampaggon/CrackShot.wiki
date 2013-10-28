@@ -205,16 +205,16 @@ Example: `Item_Name: "&eThis is line one.|&eThis is line two.|&eThis is line thr
 #### Inventory_Control:
 The _Inventory Control_ feature is used to limit the amount of specific weapons that can be in the hot bar in order for a weapon to be used, preventing players from having a whole arsenal of weapons that they can switch to and from.
 
-This node represents the group(s) that the weapon belongs to, if any. Use this node with the _Inventory_Control_ section in the _general.yml_ configuration file.
+This node represents the group(s) that the weapon belongs to, if any. Use this node with the *Inventory_Control* section in the _general.yml_ configuration file.
 
-Example: A weapon named _Peacekeeper_ has `Inventory_Control: primary_weapons`. In the _Inventory_Control_ section of the _general.yml_ file:
+Example: A weapon named _Peacekeeper_ has `Inventory_Control: primary_weapons`. In the *Inventory_Control* section of the _general.yml_ file:
 
         primary_weapons:
             Limit: 2
             Message_Exceeded: "&eYou cannot have more than two primary weapons in the hot bar!"
             Sounds_Exceeded: LAVA_POP-1-1-0
 
-This means that the _Peacekeeper_ can only be used if there are no more than two weapons in the hot bar that belong to the _primary_weapons_ group. The sounds and messages are optional.
+This means that the _Peacekeeper_ can only be used if there are no more than two weapons in the hot bar that belong to the *primary_weapons* group. The sounds and messages are optional.
 
 #### Melee_Mode:
 If set to true, **hitting an entity with this weapon would be the same as hitting the entity with a projectile fired from this weapon**. Remember the bolded text very carefully; you should be able to filter out the irrelevant nodes on your own.
@@ -223,13 +223,13 @@ If melee-mode is enabled:
 * The weapon will no longer fire any projectiles.
 * The weapon can be used as a melee attachment by other weapons.
 * The weapon will still support the Ammo and Reload modules, but not the Firearm_Action module. Ammo will be taken _per hit_.
-* The _Delay_Between_Shots_ node will represent the delay between each time the weapon can hit someone.
+* The *Delay_Between_Shots* node will represent the delay between each time the weapon can hit someone.
 * Headshots are ignored, as they cannot be detected via a melee attack.
-* The _Damage_Based_On_Flight_Time_ module will be ignored, as there _is_ no projectile.
+* The *Damage_Based_On_Flight_Time* module will be ignored, as there _is_ no projectile.
 
 For more advanced melee weapons - delays between each _swing_ of the weapon, chainsaws and so forth - consider using the _energy_ projectile type instead.
 
-Trivia: Did you know that weapons using _Melee_Mode_ or _Melee_Attachment_ can be used as ordinary attachments (`Type: accessory`)?
+Trivia: Did you know that weapons using *Melee_Mode* or *Melee_Attachment* can be used as ordinary attachments (`Type: accessory`)?
 
 #### Melee_Attachment:
 Represents the <A HREF="#title">weapon-title</A> of a melee weapon. Use this node to make the weapon inherit the melee properties of _another_ weapon. The weapon that you provide must be a valid melee weapon - i.e. have `Melee_Mode: true`.
@@ -239,7 +239,7 @@ Slightly confused? You are encouraged to look at the default weapons [Python](ht
 #### Attachments:
 Mains (weapons with `Type: main`) will use the attachment specified in the `Info:` node. These weapons can switch to their attachments with right click (or left click, if `Right_Click_To_Shoot: true`). For obvious reasons, such weapons will not have proper access to _scoping_ or _dual wield_.
 
-Attachments (weapons with `Type: accessory`) do not require any other nodes in the _Item_Information_ module except for the ones in the _Attachments_ section. They are inaccessible using the list and get commands, and do not support the _Explosive_Devices_ and _Firearm_Action_ modules. They _can_, however, be used alongside weapons that use the _Firearm_Action_ module.
+Attachments (weapons with `Type: accessory`) do not require any other nodes in the *Item_Information* module except for the ones in the _Attachments_ section. They are inaccessible using the list and get commands, and do not support the *Explosive_Devices* and *Firearm_Action* modules. They _can_, however, be used alongside weapons that use the *Firearm_Action* module.
 
 Slightly confused? You are encouraged to look at the default weapons [Carbine (main)](https://github.com/Shampaggon/CrackShot/wiki/Default-weapons#carbine-assault-rifle-w-grenade-launcher) and [M320 (attachment)](https://github.com/Shampaggon/CrackShot/wiki/Default-weapons#m320-attachment---grenade-launcher).
 
@@ -359,20 +359,20 @@ There are nine values that you can input: `snowball`, `egg`, `arrow`, `grenade`,
 
 * _Snowballs_ are highly recommended for ordinary projectiles.
 * _Eggs_ are just as recommended as snowballs. Eggs fired from CrackShot weapons do not spawn chickens.
-* _Arrows_ are just as recommended as snowballs. When using arrows, you may want to enable the _Remove_Arrows_On_Impact_ node.
+* _Arrows_ are just as recommended as snowballs. When using arrows, you may want to enable the *Remove_Arrows_On_Impact* node.
 * _Grenades_ will launch a grenade in the form of a dropped item, which will explode after a specified amount of time. They do _not_ explode on impact. When a grenade _explodes_, it will use the settings defined in the `Explosions:` and `Lightning:` modules.
 * _Flares_ are similar to grenades. Instead of exploding, however, they will <A HREF="#airstrikes">_call in an airstrike_</A> after a certain period of time.
 * _Fireballs_ travel in a relatively straight line and explode upon impact. The explosion created is determined by the settings defined in the `Explosions:` module.
 * _Wither skulls_ are exactly the same as fireballs. The only differences are: [1] wither skulls look cooler, [2] they do not get deflected when punched and [3] they do not explode when hit by other projectiles. Due to a _Bukkit_ bug, wither skulls that score direct-hits on enemies may trigger a "Reach" violation in anti-cheat plugins. Aside from being a nuisance, this has no other effect.
-* _Splash potions_ are thrown potions that hit all enemies in a splash radius. These projectiles do not support the `Headshot` or `Damage_Based_On_Flight_Time` modules. You can change the color of the splash, and only the splash, by providing a valid splash potion in the _Projectile_Subtype_ node.
+* _Splash potions_ are thrown potions that hit all enemies in a splash radius. These projectiles do not support the `Headshot` or `Damage_Based_On_Flight_Time` modules. You can change the color of the splash, and only the splash, by providing a valid splash potion in the *Projectile_Subtype* node.
 
 Note that `fireball` and `witherskull` can never be truly accurate, and do not take the `Bullet_Spread:` nodes very effectively.
 
 **Energy**  
 _Energy_ is an advanced projectile type that hits all enemies in a specified _cuboid region_ in front the player. Think of it as a **giant laser-beam**.  
-In the _Projectile_Subtype_ node, you will need to define its size (`RADIUS`), how far it travels _in blocks_ (`RANGE`), how many blocks it can pass through before stopping (`WALLS`) and how many victims it can pass through before stopping (`VICTIMS`).
+In the *Projectile_Subtype* node, you will need to define its size (`RADIUS`), how far it travels _in blocks_ (`RANGE`), how many blocks it can pass through before stopping (`WALLS`) and how many victims it can pass through before stopping (`VICTIMS`).
 
-If you are using the `energy` projectile type, the _Projectile_Subtype_ node will follow this format:
+If you are using the `energy` projectile type, the *Projectile_Subtype* node will follow this format:
 * `Projectile_Subtype: RANGE-RADIUS-WALLS-VICTIMS`
 
 Note that:
@@ -523,7 +523,7 @@ Whether or not reloading should be enabled for this weapon. When this node is en
 If set to true, the weapon will be reloaded with the left or right click, depending on whichever mouse button you are using to fire the weapon. `Q`, or the button you use to drop your weapon, will not longer be used to reload the weapon and you will be able to drop it normally.
 
 #### Starting_Amount:
-The amount of ammo the weapon starts with when it is first spawned. For example, if _Reload_Amount_ is set to 30, and _Starting_Amount_ is set to 15, then the weapon will start off with 15 out of 30 ammo.
+The amount of ammo the weapon starts with when it is first spawned. For example, if *Reload_Amount* is set to 30, and *Starting_Amount* is set to 15, then the weapon will start off with 15 out of 30 ammo.
 
 This node is optional. If no value is provided, the weapon will spawn with full ammo.
 
@@ -749,7 +749,7 @@ If you are interested in using _CrackShot_ weapons as viable ingredients, you wi
             Shaped: false
             Ingredients: 280~1,280~2
 
-From the simplified example above, you will be able to craft an _Uber_Hunting_Rifle_ using _Hunting_Rifle_Part_ and _Hunting_Rifle_.
+From the simplified example above, you will be able to craft an *Uber_Hunting_Rifle* using *Hunting_Rifle_Part* and *Hunting_Rifle*.
 
 ⚠ Note: When using secondary data values to individualize weapons, avoid _block items_ (unless you know what you are doing) and _durability items_. You will find information about those types of items in the <A HREF="#item_info">_Item Information_</A> section of the guide.
 
@@ -764,7 +764,7 @@ If true, the **weapon and its projectiles** will only be functional if the playe
 
 Clarification: Weapons will not function if it does not pass the region check. Its _projectiles_ will also fail to function. For example, if you fired a _Bazooka_ or threw a _Grenade_ from outside of a restricted region, the projectile will not explode if it lands inside the restricted region.
 
-Note: Projectiles using the _Break_Blocks_ node will fail to destroy blocks inside a restricted region.
+Note: Projectiles using the *Break_Blocks* node will fail to destroy blocks inside a restricted region.
 
 #### World_And_Coordinates:
 Specify the world name. This is generally the name of the world's folder (e.g. The End is usually world_the_end). Follow this by the X,Y,Z coordinates of point 1 and point 2. Finally, specify whether or not the region is a blacklist with _true_ or _false_. You may specify _multiple regions_ by separating each region with a vertical bar `|`.
@@ -1009,8 +1009,8 @@ The degree of horizontal variation, in blocks, between the bombs. This node serv
 
 #### Multiple_Strikes:
 * _Enable:_ - Whether or not there will be _multiple_ strikes.
-* _Number_Of_Strikes:_ - The number of strikes.
-* _Delay_Between_Strikes:_ - The <A HREF="#delay">delay</A> in ticks between each strike.
+* *Number_Of_Strikes:* - The number of strikes.
+* *Delay_Between_Strikes:* - The <A HREF="#delay">delay</A> in ticks between each strike.
 
 #### Sounds_Airstrike:
 The <A HREF="#sounds">sound(s)</A> played whenever an airstrike is called.
@@ -1051,7 +1051,7 @@ There are currently 4 supported values:
 
 * _landmine_ - Deploys a minecart that will explode upon contact with enemies. These mines are _permanent_ - they will be active even after server restarts - and will also explode if shot by projectiles. Given that the placer is _online_ at the time, friendly-fire checking is implemented, allowing the mine to distinguish between enemies and teammates in environments managed by other plugins, such as _Factions_ or _PVPArena_. These mines can be used to guard personal property, and can be non-lethal or deadly depending on how you configure it.
 
-* _remote_ - Places an explosive mob-head (Steve) that can be remotely detonated from _any_ world, from _any_ position on the map. Friendly-fire checking is implemented - enemies attempting to break the device will set it off, while allies will not be able to break the device at all. These devices will be disarmed when broken by the person who placed it. Inherits the building properties of the item specified in the _Item_Type_ node of the _Item_Information_ module, so make sure it's a placeable block! **Compatible with the Ammo module and the One_Time_Use node.**
+* _remote_ - Places an explosive mob-head (Steve) that can be remotely detonated from _any_ world, from _any_ position on the map. Friendly-fire checking is implemented - enemies attempting to break the device will set it off, while allies will not be able to break the device at all. These devices will be disarmed when broken by the person who placed it. Inherits the building properties of the item specified in the *Item_Type* node of the *Item_Information* module, so make sure it's a placeable block! **Compatible with the Ammo module and the One_Time_Use node.**
 
 * _trap_ - An item which will explode when a chest containing the item is opened, when shot out of a dispenser or when picked up by enemies. A trap will not work until a player has given it an owner by _activating_ it. Owners will not be able to trigger their own traps. As usual, friendly-fire checking is implemented as long as the owner is online at the time - allies who attempt to pick up the item or open a chest containing the item will not trigger the device. Note that traps will never run out when fired from dispensers.
     * Pressure-plate mines - _traps_ have one unique property: when placed in an item frame, all pressure-plates within 4 blocks will generate an explosion whenever they are stepped on.
@@ -1084,8 +1084,8 @@ The value for this node differs depending on the device type. For:
     * `After` represents the <A HREF="#itemID">_item ID_</A> of the item bomb when triggered. Secondary data values are supported.
 
 Examples: 
-* If _Device_Type_ is set to `remote`, inputting `4-T7-Notch` will create a device that can place and store up to 4 explosives that will turn into Notch-heads upon activation.
-* If _Device_Type_ is set to `itembomb`, inputting `2,10,159,159~14` will create a device that can throw up to 2 item bombs with a speed of 10. These item bombs will look like _White Stained Clay_ (159), but when triggered, will look like _Red Stained Clay_ (159:14).
+* If *Device_Type* is set to `remote`, inputting `4-T7-Notch` will create a device that can place and store up to 4 explosives that will turn into Notch-heads upon activation.
+* If *Device_Type* is set to `itembomb`, inputting `2,10,159,159~14` will create a device that can throw up to 2 item bombs with a speed of 10. These item bombs will look like _White Stained Clay_ (159), but when triggered, will look like _Red Stained Clay_ (159:14).
 
 #### Sounds_Deploy:
 The <A HREF="#sounds">sound(s)</A> played when the device is deployed. For:
@@ -1159,7 +1159,7 @@ This node represents the <A HREF="#delay">delay</A> in ticks before a cluster bo
 #### Number_Of_Splits:
 This node represents the number of times the cluster bomb will split.
 
-Note: The amount of bomblets released is calculated by _Number_Of_Bomblets_ to the power of _Number_Of_Splits_. This means having a value of 6 for `Number_Of_Splits` and a value of 5 for `Number_Of_Bomblets` will equate to a total of 15,625 (5⁶) bomblets and consequent explosions!
+Note: The amount of bomblets released is calculated by *Number_Of_Bomblets* to the power of *Number_Of_Splits*. This means having a value of 6 for `Number_Of_Splits` and a value of 5 for `Number_Of_Bomblets` will equate to a total of 15,625 (5⁶) bomblets and consequent explosions!
 
 For your own safety, CrackShot will reject cluster bombs that release over 1000 bomblets in total.
 
@@ -1480,7 +1480,7 @@ The firework effect(s) spawned at the victim when a backstab is delivered.
 #### Super_Effective:
 Use this node to increase or decrease the damage dealt to players and certain mobs. This applies to the entire weapon, even explosions caused by it. The multiplier value supports _decimal places_.
 
-List of accepted values for entity type (differs from [this list](https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Mobs), which is only used for the _Spawn_Entity_On_Hit_ module):
+List of accepted values for entity type (differs from [this list](https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Mobs), which is only used for the *Spawn_Entity_On_Hit* module):
 
     Bat
     Blaze
