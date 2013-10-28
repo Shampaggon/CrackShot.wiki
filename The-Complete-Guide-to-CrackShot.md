@@ -205,16 +205,16 @@ Example: `Item_Name: "&eThis is line one.|&eThis is line two.|&eThis is line thr
 #### Inventory_Control:
 The _Inventory Control_ feature is used to limit the amount of specific weapons that can be in the hot bar in order for a weapon to be used, preventing players from having a whole arsenal of weapons that they can switch to and from.
 
-This node represents the group(s) that the weapon belongs to, if any. Use this node with the _Inventory_Control_ section in the _general.yml_ configuration file.
+This node represents the group(s) that the weapon belongs to, if any. Use this node with the Inventory_Control section in the _general.yml_ configuration file.
 
-Example: A weapon named _Peacekeeper_ has `Inventory_Control: primary_weapons`. In the _Inventory_Control_ section of the _general.yml_ file:
+Example: A weapon named _Peacekeeper_ has `Inventory_Control: primary_weapons`. In the Inventory_Control section of the _general.yml_ file:
 
         primary_weapons:
             Limit: 2
             Message_Exceeded: "&eYou cannot have more than two primary weapons in the hot bar!"
             Sounds_Exceeded: LAVA_POP-1-1-0
 
-This means that the _Peacekeeper_ can only be used if there are no more than two weapons in the hot bar that belong to the _primary_weapons_ group. The sounds and messages are optional.
+This means that the _Peacekeeper_ can only be used if there are no more than two weapons in the hot bar that belong to the `primary_weapons` group. The sounds and messages are optional.
 
 #### Melee_Mode:
 If set to true, **hitting an entity with this weapon would be the same as hitting the entity with a projectile fired from this weapon**. Remember the bolded text very carefully; you should be able to filter out the irrelevant nodes on your own.
