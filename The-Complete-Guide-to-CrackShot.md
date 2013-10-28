@@ -239,7 +239,7 @@ Slightly confused? You are encouraged to look at the default weapons [Python](ht
 #### Attachments:
 Mains (weapons with `Type: main`) will use the attachment specified in the `Info:` node. These weapons can switch to their attachments with right click (or left click, if `Right_Click_To_Shoot: true`). For obvious reasons, such weapons will not have proper access to _scoping_ or _dual wield_.
 
-Attachments (weapons with `Type: accessory`) do not require any other nodes in the _Item_Information_ module except for the ones in the _Attachments_ section. They are inaccessible using the list and get commands, and do not support the Explosive_Devices and Firearm_Action modules. They _can_, however, be used alongside weapons that use the Firearm_Action module.
+Attachments (weapons with `Type: accessory`) do not require any other nodes in the Item_Information module except for the ones in the _Attachments_ section. They are inaccessible using the list and get commands, and do not support the Explosive_Devices and Firearm_Action modules. They _can_, however, be used alongside weapons that use the Firearm_Action module.
 
 Slightly confused? You are encouraged to look at the default weapons [Carbine (main)](https://github.com/Shampaggon/CrackShot/wiki/Default-weapons#carbine-assault-rifle-w-grenade-launcher) and [M320 (attachment)](https://github.com/Shampaggon/CrackShot/wiki/Default-weapons#m320-attachment---grenade-launcher).
 
