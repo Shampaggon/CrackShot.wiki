@@ -223,13 +223,13 @@ If melee-mode is enabled:
 * The weapon will no longer fire any projectiles.
 * The weapon can be used as a melee attachment by other weapons.
 * The weapon will still support the Ammo and Reload modules, but not the Firearm_Action module. Ammo will be taken _per hit_.
-* The Delay_Between_Shots node will represent the delay between each time the weapon can hit someone.
+* The `Delay_Between_Shots` node will represent the delay between each time the weapon can hit someone.
 * Headshots are ignored, as they cannot be detected via a melee attack.
-* The Damage_Based_On_Flight_Time module will be ignored, as there _is_ no projectile.
+* The `Damage_Based_On_Flight_Time` module will be ignored, as there _is_ no projectile.
 
 For more advanced melee weapons - delays between each _swing_ of the weapon, chainsaws and so forth - consider using the _energy_ projectile type instead.
 
-Trivia: Did you know that weapons using _Melee_Mode_ or _Melee_Attachment_ can be used as ordinary attachments (`Type: accessory`)?
+Trivia: Did you know that weapons using `Melee_Mode` or `Melee_Attachment` can be used as ordinary attachments (`Type: accessory`)?
 
 #### Melee_Attachment:
 Represents the <A HREF="#title">weapon-title</A> of a melee weapon. Use this node to make the weapon inherit the melee properties of _another_ weapon. The weapon that you provide must be a valid melee weapon - i.e. have `Melee_Mode: true`.
