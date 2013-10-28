@@ -205,16 +205,16 @@ Example: `Item_Name: "&eThis is line one.|&eThis is line two.|&eThis is line thr
 #### Inventory_Control:
 The _Inventory Control_ feature is used to limit the amount of specific weapons that can be in the hot bar in order for a weapon to be used, preventing players from having a whole arsenal of weapons that they can switch to and from.
 
-This node represents the group(s) that the weapon belongs to, if any. Use this node with the Inventory_Control section in the _general.yml_ configuration file.
+This node represents the group(s) that the weapon belongs to, if any. Use this node with the _Inventory_Control_ section in the _general.yml_ configuration file.
 
-Example: A weapon named _Peacekeeper_ has `Inventory_Control: primary_weapons`. In the Inventory_Control section of the _general.yml_ file:
+Example: A weapon named _Peacekeeper_ has `Inventory_Control: primary_weapons`. In the _Inventory_Control_ section of the _general.yml_ file:
 
         primary_weapons:
             Limit: 2
             Message_Exceeded: "&eYou cannot have more than two primary weapons in the hot bar!"
             Sounds_Exceeded: LAVA_POP-1-1-0
 
-This means that the _Peacekeeper_ can only be used if there are no more than two weapons in the hot bar that belong to the `primary_weapons` group. The sounds and messages are optional.
+This means that the _Peacekeeper_ can only be used if there are no more than two weapons in the hot bar that belong to the _primary_weapons_ group. The sounds and messages are optional.
 
 #### Melee_Mode:
 If set to true, **hitting an entity with this weapon would be the same as hitting the entity with a projectile fired from this weapon**. Remember the bolded text very carefully; you should be able to filter out the irrelevant nodes on your own.
@@ -223,13 +223,13 @@ If melee-mode is enabled:
 * The weapon will no longer fire any projectiles.
 * The weapon can be used as a melee attachment by other weapons.
 * The weapon will still support the Ammo and Reload modules, but not the Firearm_Action module. Ammo will be taken _per hit_.
-* The `Delay_Between_Shots` node will represent the delay between each time the weapon can hit someone.
+* The _Delay_Between_Shots_ node will represent the delay between each time the weapon can hit someone.
 * Headshots are ignored, as they cannot be detected via a melee attack.
-* The `Damage_Based_On_Flight_Time` module will be ignored, as there _is_ no projectile.
+* The _Damage_Based_On_Flight_Time_ module will be ignored, as there _is_ no projectile.
 
 For more advanced melee weapons - delays between each _swing_ of the weapon, chainsaws and so forth - consider using the _energy_ projectile type instead.
 
-Trivia: Did you know that weapons using `Melee_Mode` or `Melee_Attachment` can be used as ordinary attachments (`Type: accessory`)?
+Trivia: Did you know that weapons using _Melee_Mode_ or _Melee_Attachment_ can be used as ordinary attachments (`Type: accessory`)?
 
 #### Melee_Attachment:
 Represents the <A HREF="#title">weapon-title</A> of a melee weapon. Use this node to make the weapon inherit the melee properties of _another_ weapon. The weapon that you provide must be a valid melee weapon - i.e. have `Melee_Mode: true`.
@@ -239,7 +239,7 @@ Slightly confused? You are encouraged to look at the default weapons [Python](ht
 #### Attachments:
 Mains (weapons with `Type: main`) will use the attachment specified in the `Info:` node. These weapons can switch to their attachments with right click (or left click, if `Right_Click_To_Shoot: true`). For obvious reasons, such weapons will not have proper access to _scoping_ or _dual wield_.
 
-Attachments (weapons with `Type: accessory`) do not require any other nodes in the Item_Information module except for the ones in the _Attachments_ section. They are inaccessible using the list and get commands, and do not support the Explosive_Devices and Firearm_Action modules. They _can_, however, be used alongside weapons that use the Firearm_Action module.
+Attachments (weapons with `Type: accessory`) do not require any other nodes in the _Item_Information_ module except for the ones in the _Attachments_ section. They are inaccessible using the list and get commands, and do not support the _Explosive_Devices_ and _Firearm_Action_ modules. They _can_, however, be used alongside weapons that use the _Firearm_Action_ module.
 
 Slightly confused? You are encouraged to look at the default weapons [Carbine (main)](https://github.com/Shampaggon/CrackShot/wiki/Default-weapons#carbine-assault-rifle-w-grenade-launcher) and [M320 (attachment)](https://github.com/Shampaggon/CrackShot/wiki/Default-weapons#m320-attachment---grenade-launcher).
 
@@ -364,15 +364,15 @@ There are nine values that you can input: `snowball`, `egg`, `arrow`, `grenade`,
 * _Flares_ are similar to grenades. Instead of exploding, however, they will <A HREF="#airstrikes">_call in an airstrike_</A> after a certain period of time.
 * _Fireballs_ travel in a relatively straight line and explode upon impact. The explosion created is determined by the settings defined in the `Explosions:` module.
 * _Wither skulls_ are exactly the same as fireballs. The only differences are: [1] wither skulls look cooler, [2] they do not get deflected when punched and [3] they do not explode when hit by other projectiles. Due to a _Bukkit_ bug, wither skulls that score direct-hits on enemies may trigger a "Reach" violation in anti-cheat plugins. Aside from being a nuisance, this has no other effect.
-* _Splash potions_ are thrown potions that hit all enemies in a splash radius. These projectiles do not support the `Headshot` or `Damage_Based_On_Flight_Time` modules. You can change the color of the splash, and only the splash, by providing a valid splash potion in the `Projectile_Subtype` node.
+* _Splash potions_ are thrown potions that hit all enemies in a splash radius. These projectiles do not support the `Headshot` or `Damage_Based_On_Flight_Time` modules. You can change the color of the splash, and only the splash, by providing a valid splash potion in the _Projectile_Subtype_ node.
 
 Note that `fireball` and `witherskull` can never be truly accurate, and do not take the `Bullet_Spread:` nodes very effectively.
 
 **Energy**  
 _Energy_ is an advanced projectile type that hits all enemies in a specified _cuboid region_ in front the player. Think of it as a **giant laser-beam**.  
-In the `Projectile_Subtype` node, you will need to define its size (`RADIUS`), how far it travels _in blocks_ (`RANGE`), how many blocks it can pass through before stopping (`WALLS`) and how many victims it can pass through before stopping (`VICTIMS`).
+In the _Projectile_Subtype_ node, you will need to define its size (`RADIUS`), how far it travels _in blocks_ (`RANGE`), how many blocks it can pass through before stopping (`WALLS`) and how many victims it can pass through before stopping (`VICTIMS`).
 
-If you are using the `energy` projectile type, the `Projectile_Subtype` node will follow this format:
+If you are using the `energy` projectile type, the _Projectile_Subtype_ node will follow this format:
 * `Projectile_Subtype: RANGE-RADIUS-WALLS-VICTIMS`
 
 Note that:
