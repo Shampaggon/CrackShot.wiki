@@ -6,8 +6,8 @@
 * <A HREF="#pls">Can you please add 〈insert weapon name here〉?</A>
 
 ## **░ Using CrackShot weapons with other plugins** <A NAME="flexibility">
-#### Method 1 - The *Skip_Name_Check* node
-You can use the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#skip_name_check" target="_blank">*Skip_Name_Check*</a> node to convert items with particular item IDs into _CrackShot_ weapons.
+#### Method 1 - The Skip_Name_Check node
+You can use the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#skip_name_check" target="_blank">Skip_Name_Check</a> node to convert items with particular item IDs into _CrackShot_ weapons.
 
 Example usage:
 
@@ -16,8 +16,8 @@ Example usage:
 
 All items on the server with an item ID of `264:10` will be automatically converted into that particular _CrackShot_ weapon. Hence, you can now simply give your players `264:10` via other plugins.
 
-#### Method 2 - The *Enchantment_To_Check* node
-You can use the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#enchantment_to_check" target="_blank">*Enchantment_To_Check*</a> node to convert items with particular enchantments into _CrackShot_ weapons.
+#### Method 2 - The Enchantment_To_Check node
+You can use the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#enchantment_to_check" target="_blank">Enchantment_To_Check</a> node to convert items with particular enchantments into _CrackShot_ weapons.
 
 Example usage:
 
@@ -26,11 +26,11 @@ Example usage:
 
 All items on the server with an item ID of `264` as well as a _Silk Touch II_ enchantment will be automatically converted into that particular _CrackShot_ weapon. Hence, you can now simply give your players a _Diamond_ (ID: 264) with _Silk Touch II_.
 
-#### Method 3 - The _CrackShot API_
+#### Method 3 - The CrackShot API
 If you are a plugin developer who wishes to add direct support for _CrackShot_ weapons, you can [hook into _CrackShot_](https://github.com/Shampaggon/CrackShot/wiki/Hooking-into-CrackShot) and give weapons directly to players using the _giveWeapon_ function.
 
-#### Method 4 - The _CrackShot_ commands
-If the plugin you are using to spawn _CrackShot_ weapons supports commands, such as _BuyCraft_ or _CommandSigns_, then you can simply utilize the [_give_ and _get_ commands of _CrackShot_](https://github.com/Shampaggon/CrackShot/wiki/Commands-and-Permissions) to grant weapons to players.
+#### Method 4 - The CrackShot commands
+If the plugin you are using to spawn _CrackShot_ weapons supports commands, such as _BuyCraft_ or _CommandSigns_, then you can simply utilize the [give and get commands of _CrackShot_](https://github.com/Shampaggon/CrackShot/wiki/Commands-and-Permissions) to grant weapons to players.
 
 ## **░ Setting up your permissions** <A NAME="permissions">
 As stated in the [commands and permissions](https://github.com/Shampaggon/CrackShot/wiki/Commands-and-Permissions) page, the following permission nodes are granted to _all_ users by default:
