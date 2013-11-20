@@ -6,8 +6,8 @@
 * <A HREF="#pls">Can you please add 〈insert weapon name here〉?</A>
 
 ## **░ Using CrackShot weapons with other plugins** <A NAME="flexibility">
-#### Method 1 - The _Skip_Name_Check_ node
-You can use the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#skip_name_check" target="_blank">_Skip_Name_Check_</a> node to convert items with particular item IDs into _CrackShot_ weapons.
+#### Method 1 - The *Skip_Name_Check* node
+You can use the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#skip_name_check" target="_blank">*Skip_Name_Check*</a> node to convert items with particular item IDs into _CrackShot_ weapons.
 
 Example usage:
 
@@ -16,8 +16,8 @@ Example usage:
 
 All items on the server with an item ID of `264:10` will be automatically converted into that particular _CrackShot_ weapon. Hence, you can now simply give your players `264:10` via other plugins.
 
-#### Method 2 - The _Enchantment_To_Check_ node
-You can use the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#enchantment_to_check" target="_blank">_Enchantment_To_Check_</a> node to convert items with particular enchantments into _CrackShot_ weapons.
+#### Method 2 - The *Enchantment_To_Check* node
+You can use the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#enchantment_to_check" target="_blank">*Enchantment_To_Check*</a> node to convert items with particular enchantments into _CrackShot_ weapons.
 
 Example usage:
 
