@@ -1063,7 +1063,7 @@ The value for this node differs depending on the device type. For:
 
 * _landmine_ - Assumes the following format: `<itemID-minecartType>`.
     * `itemID` represents the <A HREF="#itemID">_item ID_</A> of the _fuse_ (the passenger of the minecart). All mines must carry a valid fuse, so a value is required. Supports secondary data values - a value of _35_ would represent _Wool_, while a value of _35~6_ would represent _Pink Wool_.
-    * `minecartType` represents the minecart type. The following types are currently supported: MINECART, MINECART_CHEST, MINECART_FURNACE, MINECART_HOPPER, MINECART_MOB_SPAWNER and MINECART_TNT.
+    * `minecartType` represents the minecart type. The following types are currently supported: MINECART, MINECART_CHEST, MINECART_FURNACE, MINECART_HOPPER, MINECART_MOB_SPAWNER and MINECART_TNT. This setting should be used by plugin developers only; the inherent properties of other minecart types are not blocked.
 
 * _remote_ - This node assumes the following format: `Amount-UniqueID-Headname`.
     * `Amount` determines the maximum number of remote-detonated explosives the weapon can handle.
