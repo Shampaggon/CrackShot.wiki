@@ -505,6 +505,7 @@ Example: A player trying to shoot a weapon while having no ammunition in his inv
         Take_Ammo_On_Reload: <true/false>
         Take_Ammo_As_Magazine: <true/false>
         Reload_Duration: <ticks>
+        Destroy_When_Empty: <true/false>
         Sounds_Out_Of_Ammo: <sound>,(...)
         Sounds_Reloading: <sound>,(...)
         Dual_Wield:
@@ -547,6 +548,9 @@ Note: This node depends on the information provided in the `Ammo` module.
 
 #### Reload_Duration:
 The amount of time in <A HREF="#delay">ticks</A> it will take to completely reload the weapon.
+
+#### Destroy_When_Empty:
+If set to true, reloading the weapon will not be possible and the weapon will destroy itself as soon as its ammo-reading hits 0.
 
 #### Sounds_Out_Of_Ammo:
 The <A HREF="#sounds">sound(s)</A> played as soon as the ammo-reading on the weapon hits 0. 
