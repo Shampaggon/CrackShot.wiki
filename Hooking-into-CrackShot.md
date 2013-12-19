@@ -35,7 +35,25 @@ You can generate a _CrackShot_ explosion at a given location using the function:
 
 * `player` - the player who will be identified as the causer of the explosion.
 * `loc` - the location the explosion will be generated at.
-* `weaponName` - the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) that the explosion will use.
+* `weaponTitle` - the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) that the explosion will use.
+
+#### **Spawning mines**
+You can spawn a _CrackShot_ mine at a given location using the function:
+
+    spawnMine(Player player, Location loc, String weaponTitle)
+
+* `player` - the player who will be identified as the placer of the mine.
+* `loc` - the location the mine will be spawned at.
+* `weaponTitle` - the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the mine.
+
+#### **CrackShot projectiles**
+You can convert ordinary projectiles into _CrackShot_ projectiles. Applies only to snowballs, eggs, arrows, fireballs and wither skulls.
+
+    setProjectile(Player player, Projectile proj, String weaponTitle)
+
+* `player` - the player who will be identified as the shooter of the projectile.
+* `proj` - the projectile to convert.
+* `weaponTitle` - the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) to convert the projectile into.
 
 ## **░ CrackShot Events**
 #### **WeaponDamageEntityEvent**
