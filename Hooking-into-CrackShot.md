@@ -44,7 +44,7 @@ You can spawn a _CrackShot_ mine at a given location using the function:
 
 * `player` - the player who will be identified as the placer of the mine.
 * `loc` - the location the mine will be spawned at.
-* `weaponTitle` - the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the mine.
+* `weaponTitle` - the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) that the mine will use.
 
 #### **CrackShot projectiles**
 You can convert ordinary projectiles into _CrackShot_ projectiles. Applies only to snowballs, eggs, arrows, fireballs and wither skulls.
@@ -95,15 +95,13 @@ This event is called whenever a _CrackShot_ projectile strikes a solid block. Ap
   * getProjectile() - Returns the fired projectile as an Entity, or null if the projectile is of the _energy_ type.
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
 
-#### **WeaponTriggerEvent**
-This event is called whenever a landmine is triggered by an entity walking through it.
+#### **WeaponPlaceMineEvent**
+This event is called whenever a _CrackShot_ landmine is placed.
 
 * Methods:
-  * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
-  * getVictim() - Returns the victim as a LivingEntity.
-  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
-  * isCancelled() - Gets the cancellation state of this event.
-  * setCancelled() - Sets the cancellation state of this event.
+  * getPlayer() - Returns the Player that placed the mine.
+  * getMine() - Returns the placed mine as an Entity.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the placed mine.
 
 #### **WeaponScopeEvent**
 This event is called whenever a player zooms in or out with a _CrackShot_ weapon.
@@ -120,3 +118,13 @@ This event is called when a player uses a _CrackShot_ weapon to fire any of the 
   * getPlayer() - Returns the Player involved in this event.
   * getProjectile() - Returns the fired projectile as an Entity, or null if the projectile is of the _energy_ type.
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+
+#### **WeaponTriggerEvent**
+This event is called whenever a landmine is triggered by an entity walking through it.
+
+* Methods:
+  * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
+  * getVictim() - Returns the victim as a LivingEntity.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+  * isCancelled() - Gets the cancellation state of this event.
+  * setCancelled() - Sets the cancellation state of this event.
