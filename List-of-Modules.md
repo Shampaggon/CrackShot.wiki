@@ -82,6 +82,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Take_Ammo_On_Reload:
             Take_Ammo_As_Magazine:
             Reload_Duration:
+            Destroy_When_Empty:
             Sounds_Out_Of_Ammo:
             Sounds_Reloading:
             Dual_Wield:
