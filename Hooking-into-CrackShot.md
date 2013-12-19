@@ -51,9 +51,9 @@ You can convert ordinary projectiles into _CrackShot_ projectiles. Applies only 
 
     setProjectile(Player player, Projectile proj, String weaponTitle)
 
-* `player` - the player who will be identified as the shooter of the projectile.
+* `player` - the player who will be identified as the shooter of the projectile. Cannot be **null**.
 * `proj` - the projectile to convert.
-* `weaponTitle` - the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) to convert the projectile into.
+* `weaponTitle` - the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the converted projectile.
 
 ## **░ CrackShot Events**
 #### **WeaponDamageEntityEvent**
