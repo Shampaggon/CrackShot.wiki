@@ -1289,7 +1289,7 @@ Note: This node is _not_ to be confused with `Ignite_Victims:`, which sets victi
 The <A HREF="#delay">delay</A> in ticks before the actual explosion occurs. For ordinary projectiles, this can be used for sticky grenades, which explode in a certain amount of time after hitting a victim. For `grenade` however, this delay determines _when_ the grenade will explode after being thrown.
 
 #### On_Impact_With_Anything:
-By default, the projectile will only trigger an explosion when it strikes a living entity. If this node is set to `true`, the projectile will explode upon impact with _anything_, which includes blocks and entities. This node does not apply to _grenades_.
+By default, the projectile will only trigger an explosion when it strikes a living entity. If this node is set to `true`, the projectile will explode upon impact with _anything_, which includes blocks and entities. This node _does not_ apply to grenades.
 
 #### Projectile_Activation_Time:
 This node represents the <A HREF="#delay">time</A> in ticks that the projectile has to be airborne before it is primed to explode upon impact.
