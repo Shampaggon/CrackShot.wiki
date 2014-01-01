@@ -1564,6 +1564,8 @@ Examples:
 * `Break_Blocks: false-18,20,102` will cause the projectile to destroy all _Leaves_ `18`, _Glass_ `20` and _Glass Pane_ `102`.
 * `Break_Blocks: true-1,12` will cause the projectile to destroy _all blocks_ except for _Stone_ `1` and _Sand_ `12`.
 
+Supports secondary data values - `160:4` would represent _Stained Glass Pane (Yellow)_.
+
 ## **░ Hit events** <A NAME="hit_events">
     Hit_Events:
         Enable: <true/false>
