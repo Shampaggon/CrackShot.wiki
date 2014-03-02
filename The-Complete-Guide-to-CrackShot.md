@@ -1564,7 +1564,7 @@ If `true`, the recoil from the weapon will only launch the player upwards or dow
 Tip: For actual _jets_, do not use this node. Instead, simply give weapons a negative recoil.
 
 #### Break_Blocks:
-This node causes projectiles to destroy the blocks they hit. Applies only to arrows, snowballs and eggs. Note that this node will completely ignore other region protection plugins! Only _CrackShot's_ built-in `Region_Check` module considers projectiles using this node.
+This node causes projectiles to destroy the blocks they hit, except for blocks protected by _CrackShot's_ built-in <A HREF="#regions">Region_Check</A> module. Applies only to arrows, snowballs and eggs.
 
 Format: `<whitelist-blockID,(...)>`
 
