@@ -313,9 +313,11 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
         Projectile_Type: <snowball/arrow/egg/grenade/flare/fireball/witherskull/energy/splash>
         Projectile_Subtype: <itemID> OR <itemID~data> OR <energy info>
         Remove_Arrows_On_Impact: <true/false>
+        Remove_Bullet_Drop: <true/false>
         Removal_Or_Drag_Delay: <delay-removal>
         Projectile_Speed: <amount>
         Projectile_Damage: <amount>
+        Projectile_Flames: <true/false>
         Projectile_Incendiary:
             Enable: <true/false>
             Duration: <ticks>
@@ -393,6 +395,11 @@ Note: Secondary data values are supported. Simply separate the primary and secon
 #### Remove_Arrows_On_Impact:
 If `Projectile_Type:` is set to `arrow`, arrows will be removed _immediately_ upon impact. After all, nobody likes swimming in arrows, especially if a machine-gun has been customized to fire them.
 
+#### Remove_Bullet_Drop:
+If true, the fired projectile will travel in a _straight line_ and will not be affected by gravity. Affects only `snowball`, `egg` and `arrow`.
+
+Note: Due to a Minecraft visual bug, slow projectiles using this node may appear to _bounce_ in mid-air.
+
 #### Removal_Or_Drag_Delay:
 The <A HREF="#delay">delay</A> in ticks before the projectile is either _removed_ (`true`) or _dragged_ (`false`).  
 When a projectile is _dragged_, its speed is significantly reduced.
@@ -406,6 +413,9 @@ The speed of the fired projectile(s). A value from 0-40 is recommended. Projecti
 
 #### Projectile_Damage:
 The amount of <A HREF="#damage">damage</A> each bullet will deal.
+
+#### Projectile_Flames:
+If true, the projectile will appear to be set on fire. Affects only `snowball`, `egg`, `arrow` and `splash`.
 
 #### Projectile_Incendiary:
 Incendiary projectiles will light victims on fire. Provide a <A HREF="#delay">duration</A> that determines how long the victims should stay alight for, given that `Enable:` is set to `true`.
@@ -1565,6 +1575,8 @@ Examples:
 * `Break_Blocks: true-1,12` will cause the projectile to destroy _all blocks_ except for _Stone_ `1` and _Sand_ `12`.
 
 Secondary data values are supported - `160~4` would represent _Stained Glass Pane (Yellow)_.
+
+Flexibility: Blocks broken by this feature can be recorded and rolled back by external plugins (i.e. [LogBlock](http://dev.bukkit.org/bukkit-plugins/logblock/), [MobArena](http://dev.bukkit.org/bukkit-plugins/mobarena/), [Minigames](http://dev.bukkit.org/bukkit-plugins/minigames/)).
 
 ## **░ Hit events** <A NAME="hit_events">
     Hit_Events:
