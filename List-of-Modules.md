@@ -42,9 +42,11 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Projectile_Type:
             Projectile_Subtype:
             Remove_Arrows_On_Impact:
+            Remove_Bullet_Drop:
             Removal_Or_Drag_Delay:
             Projectile_Speed:
             Projectile_Damage:
+            Projectile_Flames:
             Projectile_Incendiary:
                 Enable:
                 Duration:
