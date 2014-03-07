@@ -398,7 +398,7 @@ If `Projectile_Type:` is set to `arrow`, arrows will be removed _immediately_ up
 #### Remove_Bullet_Drop:
 If true, the fired projectile will travel in a _straight line_ and will not be affected by gravity. Affects only `snowball`, `egg` and `arrow`.
 
-Note: Due to a Minecraft visual bug, slow projectiles using this node may appear to _bounce_ in mid-air, while fast projectiles may appear to curve away from the direction they are being fired at. A [Projectile_Speed](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-projectile_speed) of 20 is recommended.
+Note: Due to a Minecraft visual bug, slow projectiles using this node may appear to _bounce_ in mid-air, while fast projectiles may appear to curve away from the direction they are being fired at. If this node is enabled, a [Projectile_Speed](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-projectile_speed) of 20 is recommended.
 
 #### Removal_Or_Drag_Delay:
 The <A HREF="#delay">delay</A> in ticks before the projectile is either _removed_ (`true`) or _dragged_ (`false`).  
