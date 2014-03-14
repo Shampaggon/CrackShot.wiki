@@ -297,6 +297,8 @@ The <A HREF="#sounds">sound(s)</A> heard whenever a player either _spawns_ this 
 #### Remove_Unused_Tag:
 If true, any unused tags `«×»` will be removed from the weapon's item name.
 
+Note: The tag cannot be removed from weapons that use the <A HREF="#firearm">Firearm_Action</A> module.
+
 #### Hidden_From_List:
 If true, the weapon will be hidden from the list that appears whenever `/shot list` is called.
 
