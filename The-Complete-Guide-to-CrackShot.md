@@ -313,7 +313,7 @@ If true, the weapon will be hidden from the list that appears whenever `/shot li
         Recoil_Amount: <amount>
         Projectile_Amount: <amount>
         Projectile_Type: <snowball/arrow/egg/grenade/flare/fireball/witherskull/energy/splash>
-        Projectile_Subtype: <itemID> OR <itemID~data> OR <energy info>
+        Projectile_Subtype: <itemID> OR <itemID~data> OR <energy info> OR <true/false>
         Remove_Arrows_On_Impact: <true/false>
         Remove_Bullet_Drop: <true/false>
         Removal_Or_Drag_Delay: <delay-removal>
@@ -366,7 +366,7 @@ There are nine values that you can input: `snowball`, `egg`, `arrow`, `grenade`,
 * _Arrows_ are just as recommended as snowballs. When using arrows, you may want to enable the *Remove_Arrows_On_Impact* node.
 * _Grenades_ will launch a grenade in the form of a dropped item, which will explode after a specified amount of time. They do _not_ explode on impact. When a grenade _explodes_, it will use the settings defined in the `Explosions:` and `Lightning:` modules.
 * _Flares_ are similar to grenades. Instead of exploding, however, they will <A HREF="#airstrikes">_call in an airstrike_</A> after a certain period of time.
-* _Fireballs_ travel in a relatively straight line and explode upon impact. The explosion created is determined by the settings defined in the `Explosions:` module.
+* _Fireballs_ travel in a relatively straight line and explode upon impact. The explosion created is determined by the settings defined in the `Explosions:` module. You can prevent this projectile from being deflected by setting the *Projectile_Subtype* node to true.
 * _Wither skulls_ are exactly the same as fireballs. The only differences are: [1] wither skulls look cooler, [2] they do not get deflected when punched and [3] they do not explode when hit by other projectiles. Due to a _Bukkit_ bug, wither skulls that score direct-hits on enemies may trigger a "Reach" violation in anti-cheat plugins. Aside from being a nuisance, this has no other effect.
 * _Splash potions_ are thrown potions that hit all enemies in a splash radius. These projectiles do not support the `Headshot` or `Damage_Based_On_Flight_Time` modules. You can change the color of the splash, and only the splash, by providing a valid splash potion in the *Projectile_Subtype* node.
 
@@ -386,10 +386,11 @@ Note that:
 This projectile type can be used to mimic melee weapons such as chainsaws, area-of-effect weapons such as flamethrowers and highly-penetrative weapons that can pierce through multiple enemies and/or walls.
 
 #### Projectile_Subtype:
-A value is only necessary if `Projectile_Type:` is set to `grenade`, `flare`, `energy` or `splash`.
+A value is only necessary if `Projectile_Type:` is set to `grenade`, `flare`, `fireball`, `energy` or `splash`.
 
 * For `grenade` and `flare` - This node represents the <A HREF="#itemID">item-ID</A> of the thrown item-drop.
 * For `splash` - (Optional) This node represents the <A HREF="#itemID">item-ID</A> of the thrown splash potion. This will only change the _color_ of the splash and must be a valid splash potion.
+* For `fireball` - (Optional) If this node is set to **true**, then the fireball cannot be deflected.
 * For `energy` - This node will represent the information required for the weapon to fire an _energy-type_ projectile.
 
 Note: Secondary data values are supported. Simply separate the primary and secondary value with the tilde symbol (~). For example, if you would like an item to be a _Red Wool_, you would put `Item_Type: 35~14`.
