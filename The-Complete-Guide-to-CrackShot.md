@@ -1641,6 +1641,6 @@ Makes the victim say something upon getting hit. Reminder: <A HREF="#variables">
 Example: `Make_Victim_Speak: "Ow. <shooter> just shot me!"` will make the victim say "Ow. (shooter's name) just shot me!" upon being hit.
 
 #### Run_Console_Command:
-Runs a console command. Works in the same way as `Make_Victim_Run_Commmand:`, except this time the commands are run by the console. Reminder: <A HREF="#variables">special variables</A> are supported.
+Runs a console command when the weapon successfully damages a target. Works in the same way as `Make_Victim_Run_Commmand:`, except this time the commands are run by the console. Reminder: <A HREF="#variables">special variables</A> are supported.
 
 Example: A weapon with `Run_Console_Command: ban <victim> You've been slapped with the Ban Hammer!` will ban anyone that gets shot by this weapon.
