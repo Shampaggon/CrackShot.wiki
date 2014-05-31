@@ -55,6 +55,20 @@ You can convert ordinary projectiles into _CrackShot_ projectiles. Applies only 
 * `proj` - the projectile to convert.
 * `weaponTitle` - the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the converted projectile.
 
+#### **Getting the weapon title of an item**
+You can get the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of an item. Returns the weapon title of the item as a String. Returns **null** if one could not be found.
+
+    getWeaponTitle(ItemStack item)
+
+* `item` - the item you would like to identify. Cannot be **null**.
+
+#### **Getting the weapon title of a projectile**
+You can get the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of a projectile. Returns the weapon title of the projectile as a String. Returns **null** if one could not be found.
+
+    getWeaponTitle(Projectile proj)
+
+* `proj` - the projectile you would like to identify. Cannot be **null**.
+
 ## **░ CrackShot Events**
 #### **WeaponDamageEntityEvent**
 This event is called when an entity is damaged by a melee attack, projectile or explosion caused by a _CrackShot_ weapon.
