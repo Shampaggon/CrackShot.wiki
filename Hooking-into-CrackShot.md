@@ -117,6 +117,25 @@ This event is called whenever a _CrackShot_ landmine is placed.
   * getMine() - Returns the placed mine as an Entity.
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the placed mine.
 
+#### **WeaponPreShootEvent**
+This event is called right before a weapon launches any projectiles.
+
+* Methods:
+  * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+  * isCancelled() - Gets the cancellation state of this event.
+  * setCancelled() - Sets the cancellation state of this event.
+
+#### **WeaponReloadEvent**
+This event is called whenever a player reloads a weapon. The reload speed can be scaled, and is a **double** ranging from **0-1**, where **0** is instantaneous and **1** is normal.
+
+* Methods:
+  * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
+  * getReloadSpeed() - Gets the reload speed of this event.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+  * setCancelled() - Sets the cancellation state of this event.
+  * setReloadSpeed() - Sets the cancellation state of this event.
+
 #### **WeaponScopeEvent**
 This event is called whenever a player zooms in or out with a _CrackShot_ weapon.
 
