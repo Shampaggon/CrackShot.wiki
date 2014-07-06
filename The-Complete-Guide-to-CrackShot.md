@@ -94,8 +94,13 @@ Quiz: How many seconds would 120 ticks equate to? If you answered with anything 
 Whenever a node asks about _damage_, you must remember that 2 units of damage equates to _one heart_. If your mathematics is sub-par, that means healthy players can take 20 units of damage before dying.
 
 #### **Customizable sounds** <A NAME="sounds">
-_All sounds_ follow this format `SOUND-VOLUME-PITCH-DELAY`, where `SOUND` is the type of sound, `VOLUME` is a value from 0-2 that determines how loud the sound is, `PITCH` is a value from 0-2 that determines the pitch of the sound, and `DELAY` is the delay in ticks before the sound is played. By default, sounds have a `PITCH` and `VOLUME` of 1.
+_All sounds_ follow the format: `SOUND-VOLUME-PITCH-DELAY`.
+* `SOUND` is the type of sound.
+* `VOLUME` is a value from 0-1 that determines how loud the sound is. Any value greater than 1 increases the **range** of the sound.
+* `PITCH` is a value from 0-2 that determines the pitch of the sound.
+* `DELAY` is the delay in ticks before the sound is played.
 
+By default, sounds have a `PITCH` and `VOLUME` of 1.  
 View the <a href="https://github.com/Shampaggon/CrackShot/wiki/List-of-Accepted-Sounds" target="_blank">_complete list of sounds_</a> to determine which sound is right for you.
 
 #### **Strings | Special variables** <A NAME="variables">
