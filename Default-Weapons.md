@@ -630,7 +630,7 @@
             Flare_Activation_Delay: 60
             Particle_Call_Airstrike: lightning
             Message_Call_Airstrike: "&eFriendly airstrike on the way."
-            Block_Type: 144
+            Block_Type: 85
             Area: 4
             Distance_Between_Bombs: 4
             Height_Dropped: 90
