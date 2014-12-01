@@ -84,6 +84,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Take_Ammo_On_Reload:
             Take_Ammo_As_Magazine:
             Reload_Duration:
+            Reload_Shoot_Delay:
             Destroy_When_Empty:
             Sounds_Out_Of_Ammo:
             Sounds_Reloading:
@@ -96,6 +97,8 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Open_Duration:
             Close_Duration:
             Close_Shoot_Delay:
+            Reload_Open_Delay:
+            Reload_Close_Delay:
             Sound_Open:
             Sound_Close:
         Riot_Shield:
