@@ -623,7 +623,7 @@ Note: Selecting _pump_, _bolt_, or _lever_ will use the <A HREF="#delay">delays<
 #### Open_Duration:
 The <A HREF="#delay">duration</A> of the (bolt/lever/pump/...) opening.
 
-(Advanced) For the _HK slap_ method of reloading, this node _can_ used by `slide` weapons.
+Note: For the _HK slap_ method of reloading, this node _can_ used by `slide` weapons.
 
 #### Close_Duration:
 The <A HREF="#delay">duration</A> of the (bolt/lever/pump/slide/...) closing.
