@@ -523,6 +523,7 @@ Example: A player trying to shoot a weapon while having no ammunition in his inv
         Take_Ammo_On_Reload: <true/false>
         Take_Ammo_As_Magazine: <true/false>
         Reload_Duration: <ticks>
+        Reload_Shoot_Delay: <ticks>
         Destroy_When_Empty: <true/false>
         Sounds_Out_Of_Ammo: <sound>,(...)
         Sounds_Reloading: <sound>,(...)
@@ -567,6 +568,9 @@ Note: This node depends on the information provided in the `Ammo` module.
 #### Reload_Duration:
 The amount of time in <A HREF="#delay">ticks</A> it will take to completely reload the weapon.
 
+#### Reload_Shoot_Delay:
+The amount of time in <A HREF="#delay">ticks</A> before the player can fire the weapon _after_ the reload has been successfully completed.
+
 #### Destroy_When_Empty:
 If set to true, reloading the weapon will not be possible and the weapon will destroy itself as soon as its ammo-reading hits 0.
 
@@ -594,6 +598,8 @@ There is a special case for reloading _dual wielded_ weapons. For example: if bo
         Open_Duration: <ticks>
         Close_Duration: <ticks>
         Close_Shoot_Delay: <ticks>
+        Reload_Open_Delay: <ticks>
+        Reload_Close_Delay: <ticks>
         Sound_Open: <sound>,(...)
         Sound_Close: <sound>,(...)
 
@@ -622,6 +628,12 @@ The <A HREF="#delay">duration</A> of the (bolt/lever/pump/slide/...) closing.
 
 #### Close_Shoot_Delay:
 The <A HREF="#delay">delay</A> until the weapon can be fired again _after_ the bolt, lever, pump or slide closes.
+
+#### Reload_Open_Delay:
+(Optional) This node represents the <A HREF="#delay">delay</A> before the [reloading](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#reload) of the weapon begins _after_ the weapon is readied `■ ➙ □`.
+
+#### Reload_Close_Delay:
+(Optional) This node represents the <A HREF="#delay">delay</A> before the closing `□ ➙ ■` of the weapon begins _after_ the completion of a successful [reload](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#reload).
 
 #### Sound_Open:
 The <A HREF="#sounds">sound(s)</A> of the (...) opening.
