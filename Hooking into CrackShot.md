@@ -122,6 +122,17 @@ This event is called right before a weapon launches any projectiles.
 
 * Methods:
   * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
+  * getBulletSpread() - Returns the [bullet spread](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#bullet_spread) value to be used in this event.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+  * isCancelled() - Gets the cancellation state of this event.
+  * setBulletSpread() - Sets the [bullet spread](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#bullet_spread) value to be used in this event.
+  * setCancelled() - Sets the cancellation state of this event.
+
+#### **WeaponPrepareShootEvent**
+This event is called at the very start of the _shooting_ process. Its intention is to provide finer control over which players are allowed to use particular weapons.
+
+* Methods:
+  * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
   * isCancelled() - Gets the cancellation state of this event.
   * setCancelled() - Sets the cancellation state of this event.
