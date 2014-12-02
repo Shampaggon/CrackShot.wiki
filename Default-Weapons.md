@@ -342,6 +342,7 @@
             Removal_Or_Drag_Delay: 4-false
             Projectile_Speed: 30
             Projectile_Damage: 5
+            Projectile_Flames: true
             Projectile_Incendiary:
                 Enable: true
                 Duration: 80
