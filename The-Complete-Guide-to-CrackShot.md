@@ -1103,7 +1103,7 @@ The value for this node differs depending on the device type. For:
 
 * _remote_ - This node assumes the following format: `Amount-UniqueID-Headname`.
     * `Amount` determines the maximum number of remote-detonated explosives the weapon can handle.
-    * `UniqueID` must be two characters long, and must contain a value _unique_ to the weapon - no other `remote`-type weapon should share the same value. `UniqueID` can contain numbers as well as uppercase and lowercase letters of the alphabet.
+    * `UniqueID` must be two characters long, and must contain a value _unique_ to the weapon - no other `remote`-type weapon should share the same value. `UniqueID` can contain numbers as well as letters of the alphabet. Not that letters are case insensitive; _1A_ is the same as _1a_.
     * `Headname` is the player-name that the mob-head will use upon being triggered. It is not possible to specify the player-name of the mob-head _before_ it is triggered; it will always be a _Steve_ head.
 
 * _trap_ - This node assumes the following format: `Chest-Pickup-DispenserAndPressurePlate-Reusable-NoItemDespawn`. Each value requires a simple _true_ or _false_.
