@@ -69,6 +69,13 @@ You can get the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-
 
 * `proj` - the projectile you would like to identify. Cannot be **null**.
 
+#### **Getting the weapon title of a TNTPrimed entity**
+You can get the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of a TNTPrimed entity. Returns the weapon title of the projectile as a String. Returns **null** if one could not be found.
+
+    getWeaponTitle(TNTPrimed tnt)
+
+* `tnt` - the TNTPrimed entity you would like to identify. Cannot be **null**.
+
 ## **░ CrackShot Events**
 #### **WeaponDamageEntityEvent**
 This event is called when an entity is damaged by a melee attack, projectile or explosion caused by a _CrackShot_ weapon.
