@@ -70,7 +70,7 @@ You can get the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-
 * `proj` - the projectile you would like to identify. Cannot be **null**.
 
 #### **Getting the weapon title of a TNTPrimed entity**
-You can get the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of a TNTPrimed entity. Returns the weapon title of the projectile as a String. Returns **null** if one could not be found.
+You can get the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of a TNTPrimed entity. Returns the weapon title of the entity as a String. Returns **null** if one could not be found.
 
     getWeaponTitle(TNTPrimed tnt)
 
