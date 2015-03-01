@@ -140,8 +140,8 @@ This event is called whenever a _CrackShot_ landmine is placed.
 This event is called right before a weapon launches any projectiles.
 
 * Methods:
-  * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
   * getBulletSpread() - Returns the [bullet spread](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#bullet_spread) value to be used in this event.
+  * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
   * getSounds() - Gets the reload [sounds](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#sounds).
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
   * isCancelled() - Gets the cancellation state of this event.
