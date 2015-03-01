@@ -160,7 +160,7 @@ This event is called at the very start of the _shooting_ process. Its intention 
   * setCancelled() - Sets the cancellation state of this event.
 
 #### **WeaponReloadEvent**
-This event is called whenever a player reloads a weapon. The reload speed can be scaled by a **double** ranging from zero to infinity. For example, **0** is instantaneous, **1** is normal and **2** will double the reload time.
+This event is called whenever a player reloads a weapon. The reload speed can be scaled with a **double** ranging from zero to infinity. For example, **0** is instantaneous, **1** is normal and **2** will double the reload time.
 
 * Methods:
   * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
