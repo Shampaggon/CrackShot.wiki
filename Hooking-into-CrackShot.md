@@ -130,10 +130,13 @@ This event is called right before a weapon launches any projectiles.
 * Methods:
   * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
   * getBulletSpread() - Returns the [bullet spread](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#bullet_spread) value to be used in this event.
+  * getSounds() - Gets the reload [sounds](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#sounds).
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
   * isCancelled() - Gets the cancellation state of this event.
+  * isLeftClick() - Check whether this was a left click.
   * setBulletSpread() - Sets the [bullet spread](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#bullet_spread) value to be used in this event.
   * setCancelled() - Sets the cancellation state of this event.
+  * setSounds() - Sets the reload [sounds](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#sounds).
 
 #### **WeaponPrepareShootEvent**
 This event is called at the very start of the _shooting_ process. Its intention is to provide finer control over which players are allowed to use particular weapons.
@@ -145,13 +148,22 @@ This event is called at the very start of the _shooting_ process. Its intention 
   * setCancelled() - Sets the cancellation state of this event.
 
 #### **WeaponReloadEvent**
-This event is called whenever a player reloads a weapon. The reload speed can be scaled, and is a **double** ranging from **0-1**, where **0** is instantaneous and **1** is normal.
+This event is called whenever a player reloads a weapon. The reload speed can be scaled by a **double** ranging from zero to infinity. For example, **0** is instantaneous, **1** is normal and **2** will double the reload time.
 
 * Methods:
   * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
   * getReloadSpeed() - Gets the reload speed of this event.
+  * getSounds() - Gets the reload [sounds](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#sounds).
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
-  * setReloadSpeed() - Sets the cancellation state of this event.
+  * setReloadSpeed() - Sets the reload speed of this event.
+  * setSounds() - Sets the reload [sounds](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#sounds).
+
+#### **WeaponReloadCompleteEvent**
+This event is called whenever a player successfully completes a reload.
+
+* Methods:
+  * getPlayer() - Returns the Player that caused this event, or null if the player is offline.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
 
 #### **WeaponScopeEvent**
 This event is called whenever a player zooms in or out with a _CrackShot_ weapon.
@@ -160,6 +172,8 @@ This event is called whenever a player zooms in or out with a _CrackShot_ weapon
   * getPlayer() - Returns the Player involved in this event.
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
   * isZoomIn() - Checks if the player was zooming in.
+  * isCancelled() - Gets the cancellation state of this event.
+  * setCancelled() - Sets the cancellation state of this event.
 
 #### **WeaponShootEvent**
 This event is called when a player uses a _CrackShot_ weapon to fire any of the [9 supported projectiles](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#projectile_type), or when an [item bomb](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-devices) is thrown.
