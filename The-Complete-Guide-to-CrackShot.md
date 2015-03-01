@@ -504,7 +504,7 @@ Note: Secondary data values are supported. For example, if you would like the it
 #### Ammo_Name_Check:
 (Optional) The name of the item being used as ammunition.
 
-Example: A weapon has `Ammo_Item_ID: 264`, `Ammo_Name_Check: "&eGun Ammo"` and `Take_Ammo_Per_Shot: true`. On each shot, 1 _Diamond_ with the name **&eGun Ammo** (where "&e" is the [color-code](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot/_edit#colors) for yellow) will be taken from the shooter's inventory.
+Example: A weapon has `Ammo_Item_ID: 264`, `Ammo_Name_Check: "&eGun Ammo"` and `Take_Ammo_Per_Shot: true`. On each shot, 1 _Diamond_ with the name _&eGun Ammo_ (where "&e" is the [color-code](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot/_edit#colors) for yellow) will be taken from the shooter's inventory.
 
 #### Take_Ammo_Per_Shot:
 Whether or not ammunition should be taken from the shooter's inventory after each shot.
