@@ -488,6 +488,7 @@ The <A HREF="#delay">delay</A> between each shot in the burst.
     Ammo:
         Enable: <true/false>
         Ammo_Item_ID: <itemID> OR <itemID~data>
+        Ammo_Name_Check: <name>
         Take_Ammo_Per_Shot: <true/false>
         Sounds_Out_Of_Ammo: <sound>,(...)
         Sounds_Shoot_With_No_Ammo: <sound>,(...)
@@ -499,6 +500,11 @@ Whether or not ammunition should be taken into account.
 The <A HREF="#itemID">ID</A> of the type of item being used as ammunition.
 
 Note: Secondary data values are supported. For example, if you would like the item to be a _Pink Dye_, you would put `Ammo_Item_ID: 351~9`.
+
+#### Ammo_Name_Check:
+(Optional) The name of the item being used as ammunition.
+
+Example: If a weapon has `Ammo_Item_ID: 264`, `Ammo_Name_Check: "&eAmmunition" and `Take_Ammo_Per_Shot: true`. On each shot, 1 _Diamond_ with the name _&eAmmunition_ (where "&e" is the [color-code](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot/_edit#colors) for yellow) will be taken from the shooter's inventory.
 
 #### Take_Ammo_Per_Shot:
 Whether or not ammunition should be taken from the shooter's inventory after each shot.
