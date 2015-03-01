@@ -183,8 +183,8 @@ This event is called whenever a player zooms in or out with a _CrackShot_ weapon
 * Methods:
   * getPlayer() - Returns the Player involved in this event.
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
-  * isZoomIn() - Checks if the player was zooming in.
   * isCancelled() - Gets the cancellation state of this event.
+  * isZoomIn() - Checks if the player was zooming in.
   * setCancelled() - Sets the cancellation state of this event.
 
 #### **WeaponShootEvent**
