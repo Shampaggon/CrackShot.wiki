@@ -81,8 +81,8 @@ You can get the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-
 This event is called whenever a player toggles an attachment on a _CrackShot_ weapon.
 
 * Methods:
-  * getPlayer() - Returns the Player involved in this event.
   * getItemStack() - Returns the ItemStack involved in this event.
+  * getPlayer() - Returns the Player involved in this event.
   * getToggleDelay() - Returns the [toggle delay](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#attachments) of this event.
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
   * isCancelled() - Gets the cancellation state of this event.
