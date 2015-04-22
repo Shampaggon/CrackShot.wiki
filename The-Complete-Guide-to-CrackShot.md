@@ -475,13 +475,9 @@ If set to `true`, the player must _crouch_ by sneaking before being able to shoo
         Fire_Rate: <fire-rate>
 
 #### Enable:
-If enabled, restricts the weapon to a specific rate of fire.
+If enabled, restricts the weapon to a specific rate of fire. If you use this module, it is highly recommended that you also enable [Right_Click_To_Shoot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#right_click_to_shoot). This is because in Minecraft, holding down right-click allows the player to shoot repeatedly, but holding down left-click does not. For an example of how this module is used, see the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">default</a> AK-47.
 
 Note: This module and the [Burst_Fire](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#burst) module cannot be used together.
-
-Note: If you enable this module, it is recommended that you also enable [Right_Click_To_Shoot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#right_click_to_shoot). In Minecraft, holding down right-click allows the player to shoot repeatedly, but holding down left-click does not!
-
-Example: See the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">default</a> AK-47.
 
 #### Fire_Rate:
 This is a value from 1-16 that determines how many shots the weapon can shoot per minute.
