@@ -485,7 +485,7 @@ In order to use this module:
 Example: See the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">default</a> AK-47.
 
 #### Fire_Rate:
-This is a value from 1-16 that determines how many shots the weapon can shoot per minute.
+This is a value from 1-16 that determines how many quickly the weapon can shoot.
 
         Fire rate    Rounds per minute (RPM)
         
