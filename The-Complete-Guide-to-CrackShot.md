@@ -478,7 +478,7 @@ If set to `true`, the player must _crouch_ by sneaking before being able to shoo
 If enabled, restricts the weapon to a specific rate of fire. It is highly recommended that you use this module with [Right_Click_To_Shoot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#right_click_to_shoot) enabled. This is because in _Minecraft_, holding down right-click allows the player to shoot repeatedly, but holding down left-click does not.
 
 In order to use this module:
-* The <A HREF="#burst">Burst_Fire</A> module must be disabled.
+* The <A HREF="#burst">Burstfire</A> module must be disabled.
 * The [Delay_Between_Shots](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#delay_between_shots) node must be removed or set to `1` or `0`.
 * The value for [Fire_Rate](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#fire_rate) must range from 1-16.
 
