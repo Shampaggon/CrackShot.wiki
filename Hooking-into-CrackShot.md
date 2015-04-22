@@ -126,7 +126,7 @@ This event is called when a player fires a _CrackShot_ weapon that is using the 
   * getItemStack() - Returns the ItemStack of the weapon involved in this event.
   * getPlayer() - Returns the Player involved in this event.
   * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
-  * setFireRate() - Sets the [Fire_Rate](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#fire_rate) value being used in this event.
+  * setFireRate() - Sets the [Fire_Rate](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#fire_rate) value to be used by this event.
 
 #### **WeaponHitBlockEvent**
 This event is called whenever a _CrackShot_ projectile strikes a solid block. Applies only to arrows, eggs and snowballs.
