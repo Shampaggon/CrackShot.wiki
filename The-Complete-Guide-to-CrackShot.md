@@ -28,6 +28,7 @@
 * <A HREF="#item_info">Item information</A>
 * <A HREF="#shooting">Shooting</A>
 * <A HREF="#sneak">Sneak</A>
+* <A HREF="#spray_and_pray">Fully automatic</A>
 * <A HREF="#burst">Burst fire</A>
 * <A HREF="#ammo">Ammunition</A>
 * <A HREF="#reload">Reloads</A>
@@ -468,6 +469,44 @@ Trivia: In games like _Left 4 Dead 2_, you cannot aim down the sights of most we
 #### Sneak_Before_Shooting:
 If set to `true`, the player must _crouch_ by sneaking before being able to shoot. Sneaking while airborne does not count.
 
+## **░ Fully automatic** <A NAME="spray_and_pray">
+    Fully_Automatic:
+        Enable: <true/false>
+        Fire_Rate: <fire-rate>
+
+#### Enable:
+If enabled, restricts the weapon to a specific rate of fire.
+
+Note: This module and the [Burst_Fire](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#burst) module cannot be used together.
+
+Note: If you enable this module, it is recommended that you also enable [Right_Click_To_Shoot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#right_click_to_shoot). In Minecraft, holding down right-click allows the player to shoot repeatedly, but holding down left-click does not!
+
+Example: See the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">default</a> AK-47.
+
+#### Fire_Rate:
+This is a value from 1-16 that determines how many shots the weapon can shoot per minute.
+
+        Fire rate    Rounds per minute (RPM)
+        
+        1            300
+        2            360
+        3            420
+        4            480
+        5            540
+        6            600
+        7            660
+        8            720
+        9            780
+        10           840
+        11           900
+        12           960
+        13           1020
+        14           1080
+        15           1140
+        16           1200
+
+Note: With `Fire_Rate: 16`, the weapon will shoot once every <A HREF="#delay">tick</A>. This is twenty shots per second, and is the _highest possible_ rate of fire in Minecraft.
+
 ## **░ Burst fire** <A NAME="burst">
     Burstfire:
         Enable: <true/false>
@@ -477,7 +516,7 @@ If set to `true`, the player must _crouch_ by sneaking before being able to shoo
 #### Enable:
 If enabled, allows multiple shots to be fired with a _single_ pull of the trigger.
 
-Note: Burst fire will need to be used for weapons with a very high rate of fire. See the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">default</a> AK-47.
+Note: This module and the [Fully_Automatic](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#spray_and_pray) module cannot be used together.
 
 #### Shots_Per_Burst:
 The amount of shots fired per burst.
