@@ -118,6 +118,16 @@ This event is called whenever a _CrackShot_ weapon creates an explosion, splits 
   * isSplit() - Checks if the event was a cluster bomb _split_.
   * isAirstrike() - Checks if the event was an airstrike call.
 
+#### **WeaponFireRateEvent**
+This event is called when a player fires a _CrackShot_ weapon that is using the [Fully_Automatic](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#spray_and_pray) module.
+
+* Methods:
+  * getFireRate() - Returns the [Fire_Rate](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#fire_rate) value being used in this event.
+  * getItemStack() - Returns the ItemStack of the weapon involved in this event.
+  * getPlayer() - Returns the Player involved in this event.
+  * getWeaponTitle() - Returns the [weapon title](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#wiki-title) of the weapon involved in this event.
+  * setFireRate() - Sets the [Fire_Rate](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#fire_rate) value being used in this event.
+
 #### **WeaponHitBlockEvent**
 This event is called whenever a _CrackShot_ projectile strikes a solid block. Applies only to arrows, eggs and snowballs.
 
