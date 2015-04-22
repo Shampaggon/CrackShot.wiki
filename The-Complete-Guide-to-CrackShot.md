@@ -379,6 +379,7 @@ Note that `fireball` and `witherskull` can never be truly accurate, and do not t
 
 **Energy**  
 _Energy_ is an advanced projectile type that hits all enemies in a specified _cuboid region_ in front the player. Think of it as a **giant laser-beam**.  
+
 In the *Projectile_Subtype* node, you will need to define its size (`RADIUS`), how far it travels _in blocks_ (`RANGE`), how many blocks it can pass through before stopping (`WALLS`) and how many victims it can pass through before stopping (`VICTIMS`).
 
 If you are using the `energy` projectile type, the *Projectile_Subtype* node will follow this format:
@@ -1642,6 +1643,9 @@ The <A HREF="#sounds">sound(s)</A> played at the victim's position upon being hi
         Make_Victim_Run_Commmand: <command>|(...)
         Make_Victim_Speak: <message>
         Run_Console_Command: <command>|(...)
+        Run_Command:
+            - <command>
+            - (...)
 
 #### One_Time_Use:
 Highly recommended for grenades and the like. If `true`, each time the weapon is used, one will be taken out of the player's hand. For ordinary firearms, setting this node to `true` will destroy the weapon after a single shot.
@@ -1669,3 +1673,30 @@ Example: `Make_Victim_Speak: "Ow. <shooter> just shot me!"` will make the victim
 Runs a console command when the weapon successfully damages a victim. Works in the same way as `Make_Victim_Run_Commmand:`, except this time the commands are run by the console. Reminder: <A HREF="#variables">special variables</A> are supported.
 
 Example: A weapon with `Run_Console_Command: ban <victim> You've been slapped with the Ban Hammer!` will ban anyone that gets shot by this weapon.
+
+#### Run_Command:
+Runs a command when the weapon is shot. Do _not_ provide the slash `/`, and _always_ surround each command with quotes `"`. Commands that start with `@` will be a _console command_. Only the `<shooter>` <A HREF="#variables">special variable</A> is supported.
+
+**Example 1: Single Command**
+
+        Run_Command:
+            - "me is running a command"
+
+Whenever this weapon is shot, the shooter will execute `/me is running a command`.
+
+**Example 2: Single Console Command**
+
+        Run_Command:
+            - "@kick <shooter>"
+
+A shooter named _SomePlayer_ shoots this weapon. The console will execute `kick SomePlayer`.
+
+**Example 3: Multiple Commands**
+
+        Run_Command:
+            - "command_1"
+            - "command_2"
+            - "@console_command_1"
+            - "@console_command_2"
+
+Whenever this weapon is shot, the shooter will execute `/command_1` and `/command_2`, and the console will execute `console_command_1` and `console_command_2`. You can list as many commands as you want.
