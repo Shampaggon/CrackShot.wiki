@@ -482,7 +482,7 @@ In order to use this module:
 * The [Delay_Between_Shots](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#delay_between_shots) node must be removed or set to `1` or `0`.
 * The value for [Fire_Rate](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#fire_rate) must range from 1-16.
 
-Example: See the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">default</a> AK-47.
+Example: See the [default AK-47](https://github.com/Shampaggon/CrackShot/wiki/Default-weapons#ak-47-assault-rifle).
 
 #### Fire_Rate:
 This is a value ranging from `1-16` that determines how quickly the weapon can shoot, measured in rounds (or shots) per minute.
