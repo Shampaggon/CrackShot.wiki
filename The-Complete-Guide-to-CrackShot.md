@@ -1689,7 +1689,7 @@ Whenever this weapon is shot, the shooter will execute `/me is running a command
         Run_Command:
             - "@kick <shooter>"
 
-A shooter named _SomePlayer_ shoots this weapon. The console will execute `kick SomePlayer`.
+A player named _Doge_ shoots this weapon. The console will execute `kick Doge`.
 
 **Example 3: Multiple Commands**
 
