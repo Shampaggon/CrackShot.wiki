@@ -59,6 +59,9 @@ Any particular node or module you would like to read more about? Visit the <a hr
             No_Recoil:
             Bullet_Spread:
             Sneak_Before_Shooting:
+        Fully_Automatic:
+            Enable:
+            Fire_Rate:
         Burstfire:
             Enable:
             Shots_Per_Burst:
@@ -268,3 +271,4 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Make_Victim_Run_Commmand:
             Make_Victim_Speak:
             Run_Console_Command:
+            Run_Command:
