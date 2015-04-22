@@ -1,4 +1,4 @@
-## **░ All default weapons of CrackShot v0.97 and above**
+## **░ All default weapons of CrackShot v0.98 and above**
 #### Gauss Shotgun (Advanced pump-action shotgun)
     Gauss:
         Item_Information:
@@ -468,7 +468,7 @@
         Burstfire:
             Enable: true
             Shots_Per_Burst: 3
-            Delay_Between_Shots_In_Burst: 2
+            Delay_Between_Shots_In_Burst: 1
         Ammo:
             Enable: true
             Ammo_Item_ID: 370
@@ -508,7 +508,6 @@
             Right_Click_To_Shoot: true
             Cancel_Left_Click_Block_Damage: true
             Cancel_Right_Click_Interactions: true
-            Delay_Between_Shots: 4
             Recoil_Amount: 1
             Projectile_Amount: 1
             Projectile_Type: snowball
@@ -520,10 +519,9 @@
             Enable: true
             No_Recoil: true
             Bullet_Spread: 1
-        Burstfire:
+        Fully_Automatic:
             Enable: true
-            Shots_Per_Burst: 2
-            Delay_Between_Shots_In_Burst: 3
+            Fire_Rate: 6
         Reload:
             Enable: true
             Reload_Amount: 30
