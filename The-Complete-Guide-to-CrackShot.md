@@ -1700,9 +1700,9 @@ Example: _MrDerp_ is holding onto 6 _Frag Grenades_ that have `One_Time_Use:` se
 If `true`, and the player is submerged in water, the weapon will be disabled. However, if the player is _not_ in water, the weapon will be functional. Please note that this does not _break_ the weapon as soon as the player is underwater.
 
 #### Make_Victim_Run_Commmand:
-Makes the victim run a command upon getting hit. Do _not_ provide the slash `/`. Reminder: <A HREF="#variables">special variables</A> are supported.
+Makes the victim run a command upon getting hit. Do _not_ provide the slash `/`, and surround your command(s) with quotes `"`. Reminder: <A HREF="#variables">special variables</A> are supported.
 
-Example: `Make_Victim_Run_Commmand: clear|me I'm getting out of here|quit` will make the victim execute `/clear`, `/me I'm getting out of here` and `/quit` upon being hit.
+Example: `Make_Victim_Run_Commmand: "clear|me I'm getting out of here|quit"` will make the victim execute `/clear`, `/me I'm getting out of here` and `/quit` upon being hit.
 
 #### Make_Victim_Speak:
 Makes the victim say something upon getting hit. Reminder: <A HREF="#variables">special variables</A> are supported.
@@ -1712,7 +1712,7 @@ Example: `Make_Victim_Speak: "Ow. <shooter> just shot me!"` will make the victim
 #### Run_Console_Command:
 Runs a console command when the weapon successfully damages a victim. Works in the same way as `Make_Victim_Run_Commmand:`, except this time the commands are run by the console. Reminder: <A HREF="#variables">special variables</A> are supported.
 
-Example: A weapon with `Run_Console_Command: ban <victim> You've been slapped with the Ban Hammer!` will ban anyone that gets shot by this weapon.
+Example: A weapon with `Run_Console_Command: "ban <victim> You've been slapped with the Ban Hammer!"` will ban anyone that gets shot by this weapon.
 
 #### Run_Command:
 Runs a command when the weapon is shot. Do _not_ provide the slash `/`, and _always_ surround each command with quotes `"`. Commands that start with `@` will be a _console command_. Only the `<shooter>` <A HREF="#variables">special variable</A> is supported.
