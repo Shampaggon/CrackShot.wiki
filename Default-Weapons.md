@@ -417,7 +417,7 @@
             Enable: true
             Bonus_Damage: 12
             Sounds_Shooter: NOTE_PLING-1-2-0
-            Sounds_Victim: HURT-1-1-0
+            Sounds_Victim: VILLAGER_DEATH-1-1-0
         Abilities:
             Reset_Hit_Cooldown: true
             Knockback: 3
