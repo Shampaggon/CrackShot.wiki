@@ -733,7 +733,7 @@ The <A HREF="#sounds">sound(s)</A> played when the player zooms in.
         Sounds_Break: <sound>,(...)
 
 #### Enable:
-If `true`, allows riot shields to be used. Riot shields are swords that can completely block certain attacks when raised (by holding right-click). Thus, this module only works if the weapon is a _sword_.
+If `true`, allows riot shields to be used. Riot shields are shields that can completely block certain attacks when raised (by holding right-click). Thus, this module only works if the weapon is a _shield_.
 
 #### Do_Not_Block_Projectiles:
 If `true`, the shield will not block ranged attacks when raised.
