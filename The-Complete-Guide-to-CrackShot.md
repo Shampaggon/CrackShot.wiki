@@ -780,11 +780,11 @@ Simply place a sign. In the first line, type `[CS]<number>`, where `<number>` is
 
 Note: Players in creative-mode cannot purchase from stores. In order to remove a shop sign, you must be in creative-mode, and you must have the permission to do so - `crackshot.store.<weapon>/all`.
 
-![alt text](http://img199.imageshack.us/img199/4600/csshopbef.bmp "Before")
+![alt text](http://i.imgur.com/1Zz1dJG.png "Before")
 
 This sign will use the shop configured in the <a href="https://github.com/Shampaggon/CrackShot/wiki/Default-weapons" target="_blank">default weapon</a> _Type 95_. Note that "&e" is the <A HREF="#colors">color code</A> for _yellow_. You can only color your lines if you have a plugin that handles colored-signs.
 
-![alt text](http://img21.imageshack.us/img21/6946/csshopaft.png "After")
+![alt text](http://i.imgur.com/vN7zFQi.png "After")
 
 Given that the creation was successful, this will be the final result.
 
