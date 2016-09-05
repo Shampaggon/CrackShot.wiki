@@ -807,11 +807,11 @@ Do the items need to be placed in certain slots for this to work (shaped)? Or ca
 #### Ingredients:
 The ingredients, with each slot (from 1-9) containing a certain amount of an <A HREF="#itemID">item</A>.
 
-![alt text](http://img593.imageshack.us/img593/5431/craftdem.png "Custom crafting recipe")
+![alt text](http://i.imgur.com/Lwz1O73.png "Custom crafting recipe")
 
 Example 1: Assume that `Shaped:` is `true` for this recipe. Keep in mind that **30** is the <A HREF="#itemID">_item ID_</A> for _Web_, and **98~2** is the <A HREF="#itemID">_item ID_</A> for _Cracked Stone Bricks_. The recipe for the image above would be: `Ingredients: 30,0,98~2,0,30,0,98~2,98~2,30`. All 9 values must be provided, as it is a _shaped_ recipe. The value of an empty slot is `0`.
 
-![alt text](http://img839.imageshack.us/img839/8607/craftexam2.png "Custom crafting recipe")
+![alt text](http://i.imgur.com/oRISnnD.png "Custom crafting recipe")
 
 Example 2: Assume that `Shaped:` is `false` for this recipe. The recipe for the image above would be: `Ingredients: 30,30,1`. You do not need to provide all 9 values, and the order of the items placed on the crafting grid _does not_ matter, as it is an _unshaped_ recipe. Furthermore, `Ingredients: 1,30,30` is the same as `Ingredients: 30,30,1` is the same as `Ingredients: 30,1,30` and so on.
 
