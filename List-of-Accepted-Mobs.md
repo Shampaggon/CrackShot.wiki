@@ -1,4 +1,4 @@
-## **░ All accepted values for mob-type**
+## **░ All accepted values for mob-type (Minecraft 1.8)**
 ```Bat
 Blaze
 Cave_Spider
