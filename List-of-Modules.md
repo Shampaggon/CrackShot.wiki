@@ -1,4 +1,4 @@
-## **░ All modules for CrackShot v0.98**
+## **░ All modules for CrackShot v0.98.8**
 Take a deep breath. This is the _complete list of modules_ and should only be used as a reference. You would _never_ use all of these modules for a single weapon! Pick the modules and respective nodes that you desire, slap them together like blocks of _Lego_, and that will form your final weapon.
 
 Any particular node or module you would like to read more about? Visit the <a href="https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot" target="_blank">_complete guide to CrackShot_</a> for information on everything that exists in the configuration file.
@@ -112,6 +112,7 @@ Any particular node or module you would like to read more about? Visit the <a hr
             Durablity_Based_On_Damage:
             Durability_Loss_Per_Hit:
             Forcefield_Mode:
+            Only_Works_While_Blocking:
             Sounds_Blocked:
             Sounds_Break:
         Headshot:
