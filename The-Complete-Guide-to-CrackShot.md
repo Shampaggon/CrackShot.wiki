@@ -729,11 +729,12 @@ The <A HREF="#sounds">sound(s)</A> played when the player zooms in.
         Durability_Based_On_Damage: <true/false>
         Durability_Loss_Per_Hit: <amount>
         Forcefield_Mode: <true/false>
+        Only_Works_While_Blocking: <true/false>
         Sounds_Blocked: <sound>,(...)
         Sounds_Break: <sound>,(...)
 
 #### Enable:
-If `true`, allows riot shields to be used. Riot shields are shields that can completely block certain attacks when raised (by holding right-click). Thus, this module only works if the weapon is a _shield_.
+If `true`, allows riot shields to be used. Riot shields are shields that can completely block certain attacks under certain conditions.
 
 #### Do_Not_Block_Projectiles:
 If `true`, the shield will not block ranged attacks when raised.
@@ -751,6 +752,9 @@ The amount of durability that will be deducted from the shield per _hit_ or _uni
 
 #### Forcefield_Mode:
 If `true`, the riot shield will block attacks from every direction when raised, including attacks directed towards the back of the player. The player will no longer need to face the threat.
+
+#### Only_Works_While_Blocking:
+If `true`, the riot shield will only block attacks when the player is _blocking_. In Minecraft 1.8, blocking is performed by right-clicking with a sword. In Minecraft 1.9 and above, blocking is performed by right-clicking with a shield.
 
 #### Sounds_Blocked:
 The <A HREF="#sounds">sound(s)</A> played whenever the shield successfully blocks an attack.
