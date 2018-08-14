@@ -81,8 +81,7 @@ Unsure of what the ID of a particular item is? I like to refer this <a href="htt
 
 Note: Some nodes support _secondary data values_. For example, `98~2` will represent the item ID of _Cracked Stone Bricks_.
 
-> For **Minecraft 1.13 or higher**, use _names_ instead of _numbers_. Refer to [this website](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) for item names.  
-Example: The item ID of _Cracked Stone Bricks_ (as a name) is `CRACKED_STONE_BRICKS`.
+> For **Minecraft 1.13 or higher**, use _names_ instead of _numbers_. Refer to [_this website_](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html) for item names.  For example, the item ID of _Cracked Stone Bricks_ (as a name) would be `CRACKED_STONE_BRICKS`.
 
 #### **Integers for values** <A NAME="intsplz">
 Whenever a node requires a number for a value, the number must be an _integer_ or a _whole number_. In other words: `5` or `32` is supported, but `0.024` or `1.243` is not. Only **some** nodes support decimal values, such as bullet spread.
