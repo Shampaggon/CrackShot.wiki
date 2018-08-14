@@ -314,7 +314,7 @@
         Item_Information:
             Item_Name: "&eRiot Shield"
             Item_Type: 267
-            Item_Lore: "&eHold right-click to raise the shield.|&eBlocks all melee and ranged attacks.|&eIneffective against attacks from behind."
+            Item_Lore: "&eBlocks all melee and ranged attacks.|&eIneffective against attacks from behind."
             Sounds_Acquired: BAT_TAKEOFF-1-1-0
             Remove_Unused_Tag: true
         Riot_Shield:
