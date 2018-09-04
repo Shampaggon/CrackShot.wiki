@@ -199,9 +199,9 @@ Note: Secondary data values are supported. Simply separate the primary and secon
 > Important note - If you are using a _block item_, the secondary data value you provide must be valid, or _Bukkit_ will set it to zero. _Block items_ are items with an ID from 1-255. Here are some examples:
 
 > * `Item_Type: 98~2` - 98:2 are _Cracked Stone Bricks_, so this is valid.
-* `Item_Type: 98~66` - 98:66 does not exist, so this is invalid and _Bukkit_ will change the item into 98:0.
-* `Item_Type: 104~23` - 104:23 does not exist, so this is invalid and _Bukkit_ will change the item into 104:0.
-* `Item_Type: 294~23` - This is valid. 294 is _not_ a block item, so you can have whatever secondary data value you want!
+> * `Item_Type: 98~66` - 98:66 does not exist, so this is invalid and _Bukkit_ will change the item into 98:0.
+> * `Item_Type: 104~23` - 104:23 does not exist, so this is invalid and _Bukkit_ will change the item into 104:0.
+> * `Item_Type: 294~23` - This is valid. 294 is _not_ a block item, so you can have whatever secondary data value you want!
 
 > If you provide an invalid secondary data value for a _block item_, the weapon will not function when used.
 
