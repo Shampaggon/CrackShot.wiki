@@ -1,3 +1,7 @@
+## **░ All accepted sounds of Minecraft (latest)**
+
+For a list of all sounds in the latest version of Minecraft, visit the **[Spigot API documentation for Sound](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)**.
+
 ## **░ All accepted sounds of Minecraft 1.13**
 
 ```AMBIENT_CAVE
