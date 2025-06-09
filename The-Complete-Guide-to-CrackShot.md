@@ -712,6 +712,8 @@ Whether or not the scope is a night-vision scope.
 #### Zoom_Amount:
 The amount of zoom the scope offers. A value between 1-5 is recommended.
 
+> Looks best in **Minecraft 1.16 or older**. In newer versions, the zoom effect is less noticeable.
+
 #### Zoom_Bullet_Spread:
 The amount of spread the fired projectile should have upon being fired.
 
