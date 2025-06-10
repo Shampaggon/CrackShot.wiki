@@ -706,8 +706,6 @@ The <A HREF="#sounds">sound(s)</A> of the (...) closing.
 #### Enable:
 Whether or not scopes or iron sights should be enabled on the weapon.
 
-> Looks best in **Minecraft 1.16 or older**. In newer versions, the zoom effect is less noticeable.
-
 #### Night_Vision:
 Whether or not the scope is a night-vision scope.
 
